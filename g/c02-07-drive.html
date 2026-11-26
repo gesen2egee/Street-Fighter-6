@@ -40,8 +40,9 @@
 </ul>
 <h3>2. 完美撥擋（Perfect Parry）：逆轉神技</h3>
 <ul>
-<li><strong>判定窗口</strong>：按下撥擋的最前面 <strong><code>2 幀</code></strong>（部分影片口述會有 1～2 幀或 3～4 幀的誤差說法，暗轉凍結時間改版後由 <code>8 幀</code> 調整為 <code>12 幀</code>）。</li>
-<li><strong>幀數效果</strong>：成功觸發畫面變灰暗並凍結時，<strong>你自己只有 <code>1 幀</code> 收招硬直</strong>，對手招式剩下的恢復時間全部變成你的有利幀！若不繼續按住撥擋鍵，收招後還會獲得 <code>5 幀</code> 完全無敵，所以幾乎都能直接反打或抓起來摔（注意完美撥擋後的傷害補正為 <code>50%</code> 起跳，後面章節會講）。</li>
+<li><strong>判定窗口</strong>：按下撥擋的最前面 <strong><code>2 幀</code></strong>（部分影片口述會有 1～2 幀或 3～4 幀的誤差說法，暗轉凍結時間改版後由 <code>8 幀</code> 調整為 <code>12 幀</code>）。注意若手動按「中拳＋中腳」沒完全同步（例如先按到中腳、第二幀才出現雙鍵），系統第一幀會先判定為中腳再取消進撥擋，導致撥擋延後 1 幀才出來，極限 2 幀完美撥擋就會失敗或被打中，因此建議綁定單鍵快捷鍵。</li>
+<li><strong>幀數效果</strong>：成功觸發畫面變灰暗並凍結時，<strong>你自己只有 <code>1 幀</code> 收招硬直</strong>，對手招式剩下的恢復時間全部變成你的有利幀！若不繼續按住撥擋鍵，收招後還會獲得 <code>5 幀</code> 完全無敵，所以幾乎都能直接反打或抓起來摔（注意完美撥擋後的傷害補正為 <code>50%</code> 起跳，後面章節會講）。此外高階實戰有個重要應用：<strong>當自己出招被防後處於 <code>-3 幀</code> 時</strong>（例如傑米 <code>5HP</code> 或 4 杯酒流醉拳），由於遊戲中最快的普通技為 <code>4 幀</code>，對手若想用 4 幀輕拳搶招，中間剛好存在 <strong>1 幀空檔</strong>能按出完美撥擋反制！</li>
+<li><strong>完美撥擋飛行道具的「<code>11</code> 幀硬直」與連續免消耗機制</strong>：完美撥擋打擊後幾乎無硬直，但完美撥擋<strong>飛行道具</strong>後仍有 <code>11</code> 幀硬直（且所有多段飛行道具第一段被完美撥擋後，後續判定會自動延後至完美撥擋動畫的 <code>11</code> 幀後，如豪鬼三段波原間隔僅 <code>4</code> 幀也會配合延後）。只要在 <code>11</code> 幀硬直結束後緊接著再次完美撥擋（無空隙幀），就免除第二次 <code>0.5</code> 格的初始發動消耗——例如緊接完美撥擋「單段波＋綠衝拳腳」（Parry 拳腳恢復 <code>1</code> 格）可淨補 <code>1</code> 格（未緊接則淨補 <code>0.5</code> 格）；反之若多段波兩段間隔過大（如不知火舞集氣扇子），兩下共扣 <code>1</code> 格卻只補 <code>0.5</code> 格（倒虧 <code>0.5</code> 格）。</li>
 </ul>
 <hr />
 <h2>二、動力衝擊（DI）與動力箭步（DR）</h2>
@@ -54,14 +55,14 @@
 <h3>2. 動力箭步（Drive Rush / DR，綠衝）</h3>
 <ul>
 <li><strong>綠衝 <code>+4 幀</code> 鐵則</strong>：經由動力箭步發動的地面一般技／特殊技（無論是生綠衝耗 <code>1 格</code> 動力，還是取消綠衝耗 <code>3 格</code> 動力），<strong>擊中與被防禦都固定 <code>+4 幀</code></strong>！原本 <code>-2</code> 的中拳綠衝過去會變成 <code>+2</code>；原本 <code>+1</code> 的招會變成 <code>+5</code>（直接能連本來連不上的重拳或蹲中腳）。部分大破綻的目標連段被防禦後若取消必殺技會被輕拳搶斷，此時取消進 <strong>綠衝接最速輕拳</strong> 形成無縫連防（True Block String），也是常見的保命解法。</li>
-<li><strong>生綠衝最快出手</strong>：撥擋動力箭步（生綠衝，耗 <code>1 格</code>）總長 <code>45 幀</code>，第 <code>9 幀</code> 起可取消攻擊；以最快的 <code>4 幀</code> 輕拳推算，約第 <code>13 幀</code> 碰到人（推算值，實測請確認）。取消動力箭步（耗 <code>3 格</code>）總長 <code>46 幀</code>，第 <code>10 幀</code> 起可取消攻擊。</li>
+<li><strong>生綠衝最快出手與防禦時間</strong>：撥擋動力箭步（生綠衝，耗 <code>1 格</code>）總長 <code>45 幀</code>，第 <code>9 幀</code> 起可取消攻擊；以最快的 <code>4 幀</code> 輕拳推算，約第 <code>13 幀</code> 碰到人（推算值，實測請確認）；而全角色共通約到第 <strong><code>27</code> 幀</strong> 才可拉防，因此起身壓制想靠生綠衝拉防擋住 <code>6</code>～<code>7</code> 幀無敵凹技，需要 <code>+21</code>～<code>+22</code> 幀以上有利幀。取消動力箭步（耗 <code>3 格</code>）總長 <code>46 幀</code>，第 <code>10 幀</code> 起可取消攻擊。</li>
 </ul>
 <hr />
 <h2>三、動力反攻（Drive Reversal）與燒盡（Burnout）</h2>
 <h3>1. 動力反攻（Drive Reversal）：花 2 格買平安</h3>
 <ul>
 <li><strong>用途</strong>：防禦中按 <code>前 + 重拳重腳（DI 鍵）</code>，或起身時直接按，花 <strong><code>2 格</code> 動力</strong>把對手推開。發生為 <code>20 幀</code>（防禦中，第 <code>1～22 幀</code> 完全無敵）、<code>18 幀</code>（起身，第 <code>1～20 幀</code> 完全無敵），無敵包含對任何類型投技無敵；本身造成 <strong><code>500</code> 可回復傷害（白血）</strong>，不造成一般傷害。</li>
-<li><strong>風險</strong>：被防禦為 <strong><code>-6 幀</code></strong>（官方），只吃輕攻擊／部分中攻擊確反，依然不安全，不能無腦亂按！但要注意：<strong>如果防禦方本身處於燒盡（Burnout）狀態</strong>，擋下對手的動力反攻會因燒盡額外 <code>+4 幀</code> 防禦硬直而變成 <strong><code>-2 幀</code></strong>，此時沒有確定反擊。</li>
+<li><strong>風險與使用難點</strong>：被防禦為 <strong><code>-6 幀</code></strong>（官方），只吃輕攻擊／部分中攻擊確反，依然不安全，不能無腦亂按！且因為防禦中發生要 <code>20 幀</code>，<strong>無法在看到對方出中拳或下中腳後才「反應確認」發動</strong>（會來不及而被防住），必須事先預判對手要按這類中／重招式時直接最速輸入。另外防禦住不同角色的動力反攻後<strong>推開距離不同</strong>（例如凱爾與迪傑推得特別遠，<code>2MP</code>／<code>5MP</code> 會揮空，須改用 <code>2HP</code> 等長距招確反；肯則會往前移動幾乎都能打到）。要注意：<strong>如果防禦方本身處於燒盡（Burnout）狀態</strong>，擋下對手的動力反攻會因燒盡額外 <code>+4 幀</code> 防禦硬直而變成 <strong><code>-2 幀</code></strong>，此時沒有確定反擊。</li>
 </ul>
 <h3>2. 燒盡（Burnout）：為什麼一直被壓到死？</h3>
 <ul>
