@@ -108,7 +108,495 @@
 <li><strong>DI 懲罰反擊大連段</strong>：<code>垂直跳 &gt; 跳重 &gt; 蓄力輔助重 &gt; 下＋SP</code>（或直接長按蓄力輔助重打完整輔助連段）。</li>
 <li><strong>無 SA 量表時的「蓄力輔助重」分歧</strong>：</li>
 <li><code>蓄力輔助重 &gt; 輔助重</code> 後可依情況變換：接 <strong><code>後中（斜向踩踏）</code></strong> 傷害高且能繼續壓起身；接 <strong><code>後＋SP</code></strong> 會改進指令投派生（會換邊）；按 <strong><code>後＋輔助＋SP</code></strong> 則升級為 OD 指令投（後續有 2 格氣時還可接特殊 SA2 爆發）。</li>
+<li><strong>壓起身安全小撇步</strong>：綠衝後直接用重拳或蓄力重拳觸碰對手都非常有效；若想用發生較慢的招式壓制，建議先用輕拳點一下保平安，就算對手突然反擊也來得及防禦。</li>
 </ul>
+<hr />
+<h2>關鍵招式幀數數據</h2>
+<blockquote>
+<p><strong>系統加值公式</strong>：所有經由<strong>動力箭步（綠衝）</strong>發動的地面一般技／特殊技命中與被防固定 <strong><code>+4</code> 幀</strong>；對手處於<strong>燒盡（Burnout）</strong>狀態時，被防同樣固定 <strong><code>+4</code> 幀</strong>；<strong>截擊（Counter Hit）</strong>命中 <strong><code>+2</code> 幀</strong>、一般<strong>懲罰反擊（Punish Counter）</strong>命中 <strong><code>+4</code> 幀</strong>；<strong>壓持續（Meaty）</strong>最多可額外增加 <code>+(持續幀數 - 1)</code> 幀（例如 <code>2HP</code> 持續 6 幀，壓最末端被防可從 -6 變為 -1）。</p>
+</blockquote>
+<h3>1. 一般攻擊與獨立特殊技幀數表</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">招式名稱</th>
+<th style="text-align: left;">指令</th>
+<th style="text-align: left;">發生</th>
+<th style="text-align: left;">持續</th>
+<th style="text-align: left;">硬直</th>
+<th style="text-align: left;">命中</th>
+<th style="text-align: left;">被防</th>
+<th style="text-align: left;">取消</th>
+<th style="text-align: left;">傷害</th>
+<th style="text-align: left;">實戰換算與備註</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>站輕拳</strong></td>
+<td style="text-align: left;"><code>5LP</code></td>
+<td style="text-align: left;">4F</td>
+<td style="text-align: left;">4–5</td>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><strong>+5</strong></td>
+<td style="text-align: left;"><strong>-1</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;">最速 4F 搶招；可連按取消；綠衝被防 +3／命中 +9</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站輕腳</strong></td>
+<td style="text-align: left;"><code>5LK</code></td>
+<td style="text-align: left;">6F</td>
+<td style="text-align: left;">6–7</td>
+<td style="text-align: left;">13</td>
+<td style="text-align: left;"><strong>+1</strong></td>
+<td style="text-align: left;"><strong>-5</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;">遠距 6F 輕腳；<code>5HP</code> 截擊（+6）可目押接此招</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站中拳</strong></td>
+<td style="text-align: left;"><code>5MP</code></td>
+<td style="text-align: left;">7F</td>
+<td style="text-align: left;">7–10</td>
+<td style="text-align: left;">14</td>
+<td style="text-align: left;"><strong>+4</strong></td>
+<td style="text-align: left;"><strong>0</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">600</td>
+<td style="text-align: left;">近距壓制主力；綠衝被防 +4／命中 +8</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站中腳</strong></td>
+<td style="text-align: left;"><code>5MK</code></td>
+<td style="text-align: left;">9F</td>
+<td style="text-align: left;">9–11</td>
+<td style="text-align: left;">19</td>
+<td style="text-align: left;"><strong>+3</strong></td>
+<td style="text-align: left;"><strong>-4</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">700</td>
+<td style="text-align: left;">中距離牽制用</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站重拳</strong></td>
+<td style="text-align: left;"><code>5HP</code></td>
+<td style="text-align: left;">12F</td>
+<td style="text-align: left;">12–16</td>
+<td style="text-align: left;">19</td>
+<td style="text-align: left;"><strong>+4</strong></td>
+<td style="text-align: left;"><strong>-3</strong></td>
+<td style="text-align: left;">SA</td>
+<td style="text-align: left;">900</td>
+<td style="text-align: left;">截擊 +6 可目押 <code>5LK</code>；長按超 16F 轉蓄力版</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蓄力站重拳</strong></td>
+<td style="text-align: left;"><code>Hold 5HP</code></td>
+<td style="text-align: left;">23F</td>
+<td style="text-align: left;">23–25</td>
+<td style="text-align: left;">22</td>
+<td style="text-align: left;"><strong>+5</strong></td>
+<td style="text-align: left;"><strong>+2</strong></td>
+<td style="text-align: left;">C*</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">可取消進破壞者架勢；PC 額外 <strong>+13F</strong>；燒盡被防 <strong>+6</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站重腳</strong></td>
+<td style="text-align: left;"><code>5HK</code></td>
+<td style="text-align: left;">16F</td>
+<td style="text-align: left;">16–18</td>
+<td style="text-align: left;">23</td>
+<td style="text-align: left;"><strong>+1</strong></td>
+<td style="text-align: left;"><strong>-4</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">900</td>
+<td style="text-align: left;">PC 造成 <strong>23F 崩潰</strong>；長按超 16F 轉蓄力版</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蓄力站重腳</strong></td>
+<td style="text-align: left;"><code>Hold 5HK</code></td>
+<td style="text-align: left;">25F</td>
+<td style="text-align: left;">25–27</td>
+<td style="text-align: left;">20</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>+2</strong></td>
+<td style="text-align: left;">*</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">命中擊倒；可取消進破壞者架勢；PC 延長浮空</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲輕拳 / 蹲輕腳</strong></td>
+<td style="text-align: left;"><code>2LP</code> / <code>2LK</code></td>
+<td style="text-align: left;">5F / 5F</td>
+<td style="text-align: left;">5–7</td>
+<td style="text-align: left;">8 / 11</td>
+<td style="text-align: left;"><strong>+5 / +2</strong></td>
+<td style="text-align: left;"><strong>-2 / -2</strong></td>
+<td style="text-align: left;">C / —</td>
+<td style="text-align: left;">300 / 200</td>
+<td style="text-align: left;">皆可連按取消；<code>2LK</code> 為下段（無法取消必殺）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲中拳</strong></td>
+<td style="text-align: left;"><code>2MP</code></td>
+<td style="text-align: left;">8F</td>
+<td style="text-align: left;">8–9</td>
+<td style="text-align: left;">16</td>
+<td style="text-align: left;"><strong>+1</strong></td>
+<td style="text-align: left;"><strong>-2</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">600</td>
+<td style="text-align: left;">複合取消綠衝主力（綠衝被防 +2／命中 +5）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲中腳</strong></td>
+<td style="text-align: left;"><code>2MK</code></td>
+<td style="text-align: left;">8F</td>
+<td style="text-align: left;">8–10</td>
+<td style="text-align: left;">18</td>
+<td style="text-align: left;"><strong>+5</strong></td>
+<td style="text-align: left;"><strong>-2</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">600</td>
+<td style="text-align: left;">下段不可取消；生綠衝命中高達 <strong>+9</strong>（被防 +2）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲重拳</strong></td>
+<td style="text-align: left;"><code>2HP</code></td>
+<td style="text-align: left;">9F</td>
+<td style="text-align: left;">9–14</td>
+<td style="text-align: left;">22</td>
+<td style="text-align: left;"><strong>-3</strong></td>
+<td style="text-align: left;"><strong>-6</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;">強制站立；可取消進破壞者架勢；PC 強制浮空</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲重腳（掃腿）</strong></td>
+<td style="text-align: left;"><code>2HK</code></td>
+<td style="text-align: left;">10F</td>
+<td style="text-align: left;">10–12</td>
+<td style="text-align: left;">26</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-11</strong></td>
+<td style="text-align: left;">*</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">僅命中轉破壞者架勢；PC 強制倒地</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>跳輕拳 / 跳輕腳</strong></td>
+<td style="text-align: left;"><code>j.LP</code> / <code>j.LK</code></td>
+<td style="text-align: left;">5F / 6F</td>
+<td style="text-align: left;">5–12 / 6–14</td>
+<td style="text-align: left;">落地 3F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;"><code>j.LK</code> 具<strong>逆向（Cross-up）</strong>判定</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>跳中拳 / 跳中腳</strong></td>
+<td style="text-align: left;"><code>j.MP</code> / <code>j.MK</code></td>
+<td style="text-align: left;">7F / 8F</td>
+<td style="text-align: left;">7–10 / 8–14</td>
+<td style="text-align: left;">落地 3F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">* / —</td>
+<td style="text-align: left;">700</td>
+<td style="text-align: left;"><code>j.MP</code> 空對空強制浮空，前跳可取消飛身交叉劈</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>跳重拳 / 跳重腳</strong></td>
+<td style="text-align: left;"><code>j.HP</code> / <code>j.HK</code></td>
+<td style="text-align: left;">9F / 10F</td>
+<td style="text-align: left;">9–14 / 10–16</td>
+<td style="text-align: left;">落地 3F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;"><code>j.HP</code> 對空拍地倒地；<code>j.HK</code> 主力跳入</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>閃光手刀（特殊技）</strong></td>
+<td style="text-align: left;">前＋中拳</td>
+<td style="text-align: left;">22F</td>
+<td style="text-align: left;">22–23</td>
+<td style="text-align: left;">19</td>
+<td style="text-align: left;"><strong>+3</strong></td>
+<td style="text-align: left;"><strong>-3</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;">綠衝命中 +7／被防 +1；安全無確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>斜向踩踏</strong></td>
+<td style="text-align: left;">後＋中腳</td>
+<td style="text-align: left;">7F</td>
+<td style="text-align: left;">7–9</td>
+<td style="text-align: left;">15</td>
+<td style="text-align: left;"><strong>+5</strong></td>
+<td style="text-align: left;"><strong>+2</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">600</td>
+<td style="text-align: left;">綠衝被防 +6／命中 +9；CH/PC 轉 2200 傷投技</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>飛身交叉劈</strong></td>
+<td style="text-align: left;">前跳中 <code>H</code></td>
+<td style="text-align: left;">21F</td>
+<td style="text-align: left;">21–落地</td>
+<td style="text-align: left;">落地 36F</td>
+<td style="text-align: left;"><strong>+2～+13</strong></td>
+<td style="text-align: left;"><strong>-12～-1</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;">依打點高度決定幀數：極低打腳尖才可壓至 -1</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>掌擊 / 扭轉摔目標連段</strong></td>
+<td style="text-align: left;"><code>5MP~HP</code> / <code>L~H</code></td>
+<td style="text-align: left;">15F</td>
+<td style="text-align: left;">15–17</td>
+<td style="text-align: left;">21 / 30</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-3 / -15</strong></td>
+<td style="text-align: left;">*</td>
+<td style="text-align: left;">1200 / 1000</td>
+<td style="text-align: left;">僅命中可轉破壞者架勢；<code>L~H</code> 被防 -15</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 破壞者架勢、必殺技與超必殺幀數表</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">招式名稱</th>
+<th style="text-align: left;">指令 / 版本</th>
+<th style="text-align: left;">發生</th>
+<th style="text-align: left;">持續 / 總長</th>
+<th style="text-align: left;">硬直</th>
+<th style="text-align: left;">命中</th>
+<th style="text-align: left;">被防</th>
+<th style="text-align: left;">取消</th>
+<th style="text-align: left;">傷害</th>
+<th style="text-align: left;">實戰重點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>破壞者架勢 / 低身前衝 / 後退</strong></td>
+<td style="text-align: left;">架勢移動</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">18F / 28F / 31F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;"><strong>架勢中無法防禦</strong>；前衝第 1F 可出肘擊</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>戰術小跳</strong></td>
+<td style="text-align: left;">架勢中 <code>L</code></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">總長 39F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">7–36F 空中狀態，21F 起可出空中攻擊</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>掌刺</strong></td>
+<td style="text-align: left;">架勢中 <code>L</code></td>
+<td style="text-align: left;">4F</td>
+<td style="text-align: left;">4–6</td>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><strong>+7</strong></td>
+<td style="text-align: left;"><strong>+1</strong></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">300</td>
+<td style="text-align: left;">架勢中最速 4F 技，被防 +1；可連按取消</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>肩膀頂擊</strong></td>
+<td style="text-align: left;">架勢中 <code>M</code></td>
+<td style="text-align: left;">7F</td>
+<td style="text-align: left;">7–13</td>
+<td style="text-align: left;">17</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-6</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">800</td>
+<td style="text-align: left;">CH/PC 轉 <code>Falling Moon</code>（2200 傷／SA+2000）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>重型拉里亞特（一般 / 蓄力）</strong></td>
+<td style="text-align: left;">架勢中 <code>H</code></td>
+<td style="text-align: left;">12F / 21F</td>
+<td style="text-align: left;">12–14 / 21–23</td>
+<td style="text-align: left;">19</td>
+<td style="text-align: left;"><strong>+6</strong></td>
+<td style="text-align: left;"><strong>+3 / +5</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">1000 / 1200</td>
+<td style="text-align: left;">蓄力 6–23F <strong>2 次霸體</strong>；燒盡被防 +9</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>劈砍肘擊（L/M/H）</strong></td>
+<td style="text-align: left;"><code>Low Rush</code> 中 <code>L/M/H</code></td>
+<td style="text-align: left;">12/15/18F</td>
+<td style="text-align: left;">4F 持續</td>
+<td style="text-align: left;">18</td>
+<td style="text-align: left;"><strong>+3</strong></td>
+<td style="text-align: left;"><strong>-1</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">1000</td>
+<td style="text-align: left;">三版被防皆 -1（燒盡 +3）；CH/PC 強制浮空</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>空中踐踏（踩踏）</strong></td>
+<td style="text-align: left;">架勢中 <code>M</code></td>
+<td style="text-align: left;">30F</td>
+<td style="text-align: left;">30–31</td>
+<td style="text-align: left;">17</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>+2</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">1100</td>
+<td style="text-align: left;">9–30F 空中狀態；被防 <strong>+2</strong> 貼臉進投距</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>超強抱摔 / 危險十字固</strong></td>
+<td style="text-align: left;">架勢近距 <code>L&gt;L</code> / 對站 <code>L&gt;L</code></td>
+<td style="text-align: left;">5F / 21F</td>
+<td style="text-align: left;">5–7 / 21–23</td>
+<td style="text-align: left;">23 / 32</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">1200 / 2000</td>
+<td style="text-align: left;">CH/PC 轉 <code>2200</code>／<code>2300</code> 傷強投</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>閃光手斧（L / M）</strong></td>
+<td style="text-align: left;"><code>L</code> / <code>M</code> 版</td>
+<td style="text-align: left;">13F / 17F</td>
+<td style="text-align: left;">13–15 / 17–20</td>
+<td style="text-align: left;">21 / 23</td>
+<td style="text-align: left;"><strong>+3 / D</strong></td>
+<td style="text-align: left;"><strong>-4 / -6</strong></td>
+<td style="text-align: left;">SA3 / SA3*</td>
+<td style="text-align: left;">800 / 1000</td>
+<td style="text-align: left;">M 版僅命中進架勢，擊退較遠需長距 5–6F 確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>閃光手刀（H / OD）</strong></td>
+<td style="text-align: left;"><code>H</code> / <code>OD</code> 版</td>
+<td style="text-align: left;">26F / 15F</td>
+<td style="text-align: left;">26–29 / 15–18</td>
+<td style="text-align: left;">19 / 25</td>
+<td style="text-align: left;"><strong>+5 / D</strong></td>
+<td style="text-align: left;"><strong>+2 / -4</strong></td>
+<td style="text-align: left;">SA3 / SA2*</td>
+<td style="text-align: left;">1100 / 1300</td>
+<td style="text-align: left;">H 版被防 <strong>+2</strong>、命中轉背；OD 僅命中進架勢</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>飛天膝擊（L / M / H / OD）</strong></td>
+<td style="text-align: left;"><code>L/M/H/OD</code></td>
+<td style="text-align: left;">6/8/14/10F</td>
+<td style="text-align: left;">8F 持續</td>
+<td style="text-align: left;">43/42/49/53</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>—/—/-42/-46</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">1200–1700</td>
+<td style="text-align: left;">L/M 不打站立地面對手；全版本具對空無敵</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>炸彈摔（L / M / H / OD）</strong></td>
+<td style="text-align: left;">指令投</td>
+<td style="text-align: left;">9/7/5/5F</td>
+<td style="text-align: left;">3F 持續</td>
+<td style="text-align: left;">50/52/54/54</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">2500 / OD 2900</td>
+<td style="text-align: left;">L 距最遠；H/OD 5F（OD PC 經典 3335／現代 2668）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>背向炸彈摔（一般 / OD）</strong></td>
+<td style="text-align: left;">對背向對手</td>
+<td style="text-align: left;">5F</td>
+<td style="text-align: left;">5–7</td>
+<td style="text-align: left;">54</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">*</td>
+<td style="text-align: left;">2800 / 3000</td>
+<td style="text-align: left;">OD 可派生 <code>Hyper Bomb（3200）</code> 或 <code>SA2 終極斷翅</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA1 憤怒突刺</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">9F</td>
+<td style="text-align: left;">9–13</td>
+<td style="text-align: left;">55</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-38</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">2000</td>
+<td style="text-align: left;"><strong>1–8F 防打/防投無敵（怕波）</strong>；最低保證 30%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA2 十字大榔頭</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">13F</td>
+<td style="text-align: left;">13–16</td>
+<td style="text-align: left;">50</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-29</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">3000</td>
+<td style="text-align: left;"><strong>1–16F 完全無敵（可穿波）</strong>；最低保證 40%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA3 / CA 終結俘虜摔</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">12F</td>
+<td style="text-align: left;">12–16</td>
+<td style="text-align: left;">53</td>
+<td style="text-align: left;"><strong>D</strong></td>
+<td style="text-align: left;"><strong>-38</strong></td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">4000 / 4500</td>
+<td style="text-align: left;"><strong>1–16F 完全無敵</strong>；最低保證 50%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>普通投 / 墊步 / DI / 防禦反擊</strong></td>
+<td style="text-align: left;">共通系統</td>
+<td style="text-align: left;">投 5F / DI 26F</td>
+<td style="text-align: left;">前 22F / 後 23F</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">DI -3 / 反擊 -6</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">投 1200</td>
+<td style="text-align: left;">後墊步 1–15F 防投無敵；動力反攻防 20F/起 18F</td>
+</tr>
+</tbody>
+</table></div>
 <hr />
 <h2>實戰情境與流派差異提醒</h2>
 <ol>
