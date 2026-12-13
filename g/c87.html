@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>沙加特對策｜快打旋風 6 實戰指南</title>
+<title>隆（Ryu）對策｜快打旋風 6 實戰指南</title>
 <link rel="stylesheet" href="../style.css">
 <script>try{var t=localStorage.getItem('sf6-guides-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
@@ -19,196 +19,396 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C87 Sagat（sagat） 對策</div><header class="ph"><span class="pnum">C87</span><h1>沙加特對策</h1></header><p>這篇是給「打沙加特（Sagat）總是被他遠距離的猛虎波跟長手腳磨到心煩、或是老是被猛虎膝踢進來後一套中下段猜拳帶走」的玩家看的。沙加特雖然手腳極長、單發火力高，但他的移動步速慢、欠缺下段取消綠衝的強行追擊能力，而且很多看似無解的強壓制手段，其實都能靠「看清上下波、提早站防猛虎膝、蹲躲上段派生、抓破綻按動力衝擊（DI）或動力反攻（Drive Reversal）」來破解。</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / 角色對策（C60–C91）</div><header class="ph"><span class="pnum">C87</span><h1>隆（Ryu）對策</h1></header><p>面對隆（Ryu）的時候，最讓人煩躁的就是他遠遠丟波動拳消耗你的耐心、抓你跳入就用昇龍拳打下來，一不小心被摸到進了角落，血條直接少一半。這篇指南會帶你拆解隆的波動拳節奏、電刃練氣後的強化電刃波動拳與波掌擊，以及他在中距離最愛按的拳腳與特殊技陷阱，適合經常被隆壓著打、想突破龜波節奏的玩家。</p>
 <blockquote>
-<p><strong>⚡ 一分鐘懶人包</strong></p>
-<ul>
-<li><strong>遠距離看清上下波別慌</strong>：上段的<strong>中／重猛虎波（236MP/HP，總長 42 幀）直接蹲著就能完全躲過</strong>，不用一直狂按撥擋浪費時間；看到<strong>下段猛虎波（236LP，總長長達 50 幀、近距被防 -7）</strong>再用撥擋往前走，或算準距離前跳／完美撥擋大確反。</li>
-<li><strong>看到猛虎膝（236K）先站起來防禦</strong>：死按蹲防吃猛虎膝會因持續幀後段接觸或重版第二段揮空，讓沙加特拿到 <strong>+1 ～ +4 幀</strong>大有利；看到起手時<strong>提早站防或按動力撥擋</strong>，就能把他的有利幀壓回負幀！</li>
-<li><strong>猛虎連結（Tiger Nexus，214K）別讓他白壓</strong>：第一段不派生時，<strong>輕／中版（214LK/MK）被防皆為 -5 幀</strong>（貼身可直接用 4～5 幀輕攻擊確反，僅重版／OD 版為 -3 幀）；第二段派生若出中／重上段踢（<strong>猛虎貪饕 +4／猛虎新星 +2</strong>）<strong>完全踢不到蹲姿</strong>，蹲下躲過直接大確反！嫌猜拳太煩，防住第一段直接按 <strong>動力反攻（Drive Reversal，6HP+HK）</strong> 或延遲蹲輕拳最省事。</li>
-<li><strong>長距離牽制用垂直跳＋看動作按動力衝擊（DI）或 D 反</strong>：面對他大量的長距離拳腳與<strong>踏前下踢（前輕腳 6LK，18 幀）</strong>，中距離偶爾放<strong>垂直跳</strong>或練習「看到他揮大招再按 DI」；看到他中距離普通技取消綠衝時，直接看綠光按 <strong>動力反攻（Drive Reversal）</strong> 反打懲罰反擊。</li>
-</ul>
+<p><strong>⚡ 一分鐘懶人包</strong><br />
+1. <strong>別留在遠距離跟隆耗</strong>：用<strong>動力撥擋（Drive Parry）</strong>邊擋邊往前走（普通防禦會損耗較多動力量表且擊退距離較大），進到「能跳入打完整連段」的中距離給他壓力。<br />
+2. <strong>區分波動強度，善用垂直跳與向後受身</strong>：輕波動（16 幀發生、彈速慢）有安全波動距離套路，可於近距離垂直跳（沒動力槽時特別推薦）或抓完美撥擋瞬間微緩衝前跳；重波動（12 幀發生、彈速快）多靠撥擋前走或近距離拚完美撥擋反打。場中被普通投摔倒記得長按兩顆以上攻擊鍵<strong>向後受身（Back Rise）</strong>拉開距離蹲防化解連續摔。<br />
+3. <strong>面對電刃波動拳與波掌擊（<code>214P</code>）別誤判幀數</strong>：<code>電刃波動拳</code>貼身被防 <strong>-1 幀</strong>（<code>電刃極限（OD）波動</code> <strong>+2 幀</strong>）；<code>輕波掌擊</code>被防 <strong>-3 幀</strong>（常當波動假動作釣撥擋）；<code>中波掌擊</code>被防為 <strong>-6 幀</strong>（並非 -11，要用 <strong>4～6 幀快招</strong>確反，9 幀蹲重腳來不及！）；<code>重波掌擊</code>發生 <strong>30 幀</strong>、被防 <strong>+2 幀</strong>（可預讀或看動作按 DI／動力反攻插斷）；<code>電刃波掌擊</code>（20 幀、<strong>+3</strong>）與 <code>OD 波掌擊</code>（18 幀、<strong>+3</strong>，電刃 OD <strong>+4</strong>）防住後切勿亂伸手！<br />
+4. <strong>上段足刀、龍捲旋風腳與 OD 昇龍確反要訣</strong>：<code>輕／中／OD 上段足刀</code>被防分別為 <strong>-11 / -8 / -18 幀</strong>（中攻擊取消中足刀非真連防，可完美撥擋或 DI 插入）；<code>重上段足刀</code>發生 <strong>27 幀</strong>、被防僅 <strong>-3 幀</strong>（不會受到普通確反，改用後退差返或重拳後看動作按 DI）。<code>龍捲旋風腳（全強度 -13～-15 幀）</code>一律改用<strong>站防</strong>，看隆落地瞬間出招即可穩定確反。<br />
+5. <strong>分清「鳩尾碎擊（<code>6HP</code>）」與「鎖骨碎擊（<code>6MP</code>）」</strong>：<code>鳩尾碎擊（前重拳 6HP，大ゴス）</code>發生 20 幀、被防 <strong>+3 幀</strong>，為<strong>上段攻擊（蹲防即可擋）</strong>；近期 S4 調整縮短了其被防推開距離，近身防住後隆幾乎可直接進入投距，遠端防住則可用微延遲後跳躲摔，且搶招須防範他接 <code>7F 上突（4HP）</code>與我方 <code>4F</code> 輕拳相殺。<code>鎖骨碎擊（前中拳 6MP）</code>發生 20 幀、被防 <strong>-3 幀</strong>，才是必須站防的<strong>中段攻擊</strong>。起身多用<strong>延遲解摔（Delay Tech）</strong>化解打擊與投二擇。<br />
+6. <strong>識破「現代隆」與「消幀持續中段」破綻</strong>：現代操作隆刪除了 <code>站中腳（5MK）</code>與 <code>斧踢（4HK）</code>，且<code>輔助輕連段</code>結尾會自動接輕龍捲（被防 <strong>-15 幀</strong>直接痛打滿連段）、<code>上段雙連擊（5HP~HK）</code>被防 <strong>-8 幀</strong>；擊倒後看到隆原地空揮輕龍捲或重上段足刀，實為刻意消幀壓第 1 幀持續中段<code>鎖骨碎擊（6MP）</code>，起身務必站防。</p>
 </blockquote>
 <hr />
-<h2>一、沙加特的立回弱點與整體對局心態</h2>
-<h3>情境：被沙加特的長拳腳和猛虎波逼到不敢前進</h3>
-<ul>
-<li><strong>怎麼做</strong>：不要因為距離遠就急著無腦前跳，先穩穩往前走＋蹲下躲過上段猛虎波；如果不幸被他摔一次或推開回到氣功距離，忍住別立刻急跳，先觀察他走動與發波的節奏，等他往前走過頭或收招時再用輕中攻擊試探。</li>
-<li><strong>為什麼</strong>：沙加特的優勢在於「不靠超必殺槽就有高單發火力、不斷搶有利幀削減你的動力量表」；但他的弱點也很明顯——<strong>後退與追擊步速慢、蹲下中腳（2MK）不能取消動力箭步、缺乏免費的強力高速崩防擇</strong>，一旦被你耐心地推進貼身壓住，他其實沒有那麼容易逃脫。</li>
-<li><strong>整體戰術節奏（敵進我退與現代模式差異）</strong>：面對擅長定點防守與打迎擊的沙加特，「拉開距離等待」往往比盲目強攻更省力——你可用取消綠衝打一輪進攻，未得手就立刻後撤回復動力量表，逼移動偏慢的沙加特自己主動前進露出破綻。另外，若對手使用<strong>現代模式（Modern）沙加特</strong>，請留意<strong>現代模式沒有站立中拳（<code>5MP</code>）</strong>，少了一項核心正幀壓制鍵，立回會更依賴 <code>2MP</code>、<code>2MK</code> 與 <code>6LK</code>；進攻時可用「連防下段」抓單鍵無敵技／SA 搶招，並適時利用逆向跳打亂對方的單鍵對空判斷。</li>
-<li><strong>常見踩雷</strong>：在遠距離一看到他發波就沒耐心地狂按撥擋或盲目前跳，結果正好撞進他總長僅 42 幀的上段猛虎波對空陷阱（馬上吃一發猛虎上勾拳或踏前高踢）。</li>
-</ul>
-<hr />
-<h2>二、猛虎波（236MP/HP）與下段猛虎波（236LP）處理原則</h2>
-<ul>
-<li><strong>猛虎波（中／重版 236MP/HP，俗稱上波）</strong>：</li>
-<li>屬於上段飛行道具，<strong>蹲著完全打不到，千萬別見波就按 Parry</strong>！按 Parry 會強制站起來擋，除非按出 Perfect Parry，否則你吃到的是「防禦幀數」並不斷被推開、永遠走不近。直接原地蹲下讓波從頭頂飛過再往前走就好——此時波還在場上他不能發下一顆，反而讓他陷入負幀，中距離甚至能蹲下後直接掃堂腿（<code>2HK</code>）或用滑行／鑽地招（如春麗 <code>5HP</code>、Rashid／指令衝刺等）穿過打懲罰。</li>
-<li>注意中／重猛虎波總長僅 <strong>42 幀</strong>，在遠距離幾乎跳不進去；但如果他在<strong>近距離</strong>敢隨便取消或裸發上波，蹲下躲過後可直接用<strong>蹲下重腳（2HK，11 幀）</strong>或長距離下段直接打他懲罰反擊！</li>
-<li><strong>下段猛虎波（輕版 236LP，俗稱下波）</strong>：</li>
-<li>會打到蹲姿（必須站防或蹲防），但<strong>總幀數長達 50 幀、連在拳腳壓制裡取消接下段波被擋也是 -7 幀</strong>（破綻比上波大非常多！）。</li>
-<li>遠距離看到下波可以<strong>動力撥擋後往前走</strong>，中近距離擋住後大可直接往前走進攻、算好節奏果斷<strong>前跳</strong>直接抓他下一發或 50 幀收招硬直，多數角色甚至能直接確反；且下段猛虎波的飛行彈速固定，非常值得專門練習<strong>完美撥擋（Perfect Parry，飛行道具硬直 10 幀且無畫面凍結）接生動力箭步（綠衝）</strong>，一旦成功就能直接跨距離打出確定反擊。</li>
-<li><strong>OD 下段猛虎波（236LP+MP）</strong>：發生 12 幀、總長 44 幀、貼身被防 <strong>-1 幀</strong>，防住後已無確反，但回合權會回到你手上。</li>
-<li><strong>小提醒（起手動作辨識）</strong>：<strong>下段猛虎波（236LP）與猛虎膝（236K）的起手彎腰動作有點像</strong>，練習看動作按完美撥擋時建議在訓練場把兩招錄在一起練；在中距離若發現對手頻繁只發下段猛虎波，算準頻率前跳或按動力衝擊（DI）都能給他重懲。</li>
-</ul>
-<hr />
-<h2>三、猛虎膝（236K）與猛虎連結（214K）破解對策</h2>
-<h3>1. 猛虎膝（Tiger Knee Crush，236K）：為什麼千萬不能一直蹲著防？</h3>
-<ul>
-<li><strong>正負幀變化的真相</strong>：官方數據中，輕／中／重猛虎膝貼身第 1 持續幀被防雖然是 <strong>-8 / -7 / -5 幀</strong>（OD 版為 <strong>-2 幀</strong>），但因為輕、中版持續長達 11 幀，重版則是兩段判定（第二段位置較高），<strong>只要你蹲著防禦，就會讓他的攻擊在末端持續幀才碰到你、或是讓重版第二段揮空，導致沙加特被防反而拿到 +1 ～ +4 幀的大有利</strong>！</li>
-<li><strong>實戰怎麼破</strong>：</li>
-<li><strong>第一時間「站起來防禦」或按動力撥擋，切勿亂垂直跳</strong>：看到沙加特起跳飛出猛虎膝（尤其輕／中版）的瞬間，<strong>立刻切換成站立防禦</strong>！站姿能提早接觸到猛虎膝的前段持續幀，讓他無法賺取壓持續正幀（距離稍近時他就會變成負幀，直接輪到你搶攻或確反）；若防到持續先端破綻較小，建議以摔作為主要反擊。也<strong>千萬別像打 Bison 剪刀腳一樣想垂直跳去騙</strong>，因為猛虎膝判定很高會直接把跳躍打下來，沙加特還有前重腳（<code>6HK</code>）能補極高傷害。注意：無論站防或蹲防被虎膝搶有利（含 OD 虎膝根部 <code>+2</code>）後，對手的投技都可以靠<strong>後退走路</strong>閃掉（但需注意與下段小技的二擇）。</li>
-<li><strong>聽語音辨識輕／中猛虎膝與投技範圍</strong>：輕版被擋一定會推開到投技距離外，且沙加特會喊「<strong>Knee</strong>」；中版被擋會剛好停在投技範圍內（準備防摔），且語音會喊「<strong>Tiger Knee</strong>」，同時當他是正幀時畫面也會震動提示。</li>
-<li><strong>起身被疊持續猛虎膝的對策</strong>：原則上只能靠<strong>完美撥擋（Just Parry）</strong>（須提防對手故意打短不壓來釣魚）；若成功完美撥擋猛虎膝，對手會立刻進入空中判定而無法用摔反擊，此時除了 <code>2LP</code>（小拳）外其他打擊容易被打掉，<strong>應改用 DI 反擊</strong>！</li>
-<li><strong>中遠距離反應按動力衝擊（DI）與距離三層防線</strong>：開局或中距離看到他飛過來，熟練後可直接按 <strong>動力衝擊（DI）</strong> 吸收反殺。依距離可採三種層次應對——<strong>遠距離</strong>偶爾預置垂直跳（近距離切勿亂垂直跳，會被對空與偷步技重懲）；<strong>中距離</strong>可用<strong>後衝（Backdash）</strong>避開突進並閃過騙招陷阱（須留意輕／中／重強度落點）；<strong>不確定距離時優先按動力撥擋（Parry）</strong>，風險最低且抓到完美撥擋報酬極高。但注意：<strong>倒地被他算準時間（例如在輕／重猛虎上勾拳或 <code>5HP~K</code> 結尾後）用猛虎膝壓起身時千萬別按 DI</strong>，壓持續的猛虎膝落地來得及反按 DI 或超必殺技，壓起身時請改用站防、撥擋、預先轉好的無敵技或動力反攻。</li>
-<li><strong>防住 <code>2MK</code> 後的預置後跳牽制</strong>：中距離防住沙加特蹲下中腳（<code>2MK</code>，被防 -2 幀）後，偶爾預先輸入<strong>後跳（Up-Back）</strong>，可讓對手後續想搶出的猛虎波或猛虎膝撞落空，進而抓下落時機反打整套連段（仍須觀察對方是否刻意停手等對空，不可過度重複）。</li>
-<li><strong>用判定強的拳腳或昇龍點掉</strong>：猛虎膝飛行途中屬於空中判定，對空無敵的昇龍技（倒地時可預先轉好指令）或判定優秀的拳腳（如迪傑蹲重腳、韓蛛俐蹲中拳、豪鬼蹲重拳、桑吉爾夫拳類）可直接把它從空中打下來。</li>
-<li><strong>順帶防範「踏前下踢（前輕腳 6LK，發生 18 幀）」</strong>：沙加特常在地面混用 18 幀的踏前下踢（被防 <strong>-3 幀</strong>）；若有預讀抓到完美撥擋，或在他揮空時（揮空額外 +3 幀硬直）抓差合，他會非常難受。</li>
-</ul>
-<h3>2. 猛虎連結（Tiger Nexus，214K，俗稱虎迅雷）與二段派生拆解</h3>
-<ul>
-<li><strong>第一段不派生時的確反</strong>：</li>
-<li><strong>輕版（214LK，17 幀）與中版（214MK，20 幀）</strong>：不派生直接停下時，被防皆為 <strong>-5 幀</strong>！只要距離沒被推得太遠，立刻按 <strong>4～5 幀的輕攻擊</strong>就能確定反擊！</li>
-<li><strong>重版（214HK，28 幀）與 OD 版（214KK，23 幀）</strong>：兩段膝擊，不派生時被防為 <strong>-3 幀</strong>（安全無確反，但回合權歸你）。</li>
-<li><strong>第二段派生（214K~6K）的應對方法</strong>：</li>
-<li><strong>輕派生：猛虎威擊（214K~6LK，發生 15 幀）</strong>：<strong>超快中段攻擊</strong>（比 Ken 迅雷中段 18 幀還快，幾乎無法靠反應擋，且能打斷搶輕拳的框架陷阱），一般版被防 <strong>-5 幀</strong>（貼身可用 4～5 幀輕攻擊確反！注意 <strong>OD 版被防為 -3 幀</strong>無確反）。</li>
-<li><strong>中派生：猛虎貪饕（214K~6MK，被防 +4）與重派生：猛虎新星（214K~6HK，被防 +2）</strong>：這兩招被防雖然都是沙加特正幀，但<strong>兩招都是上段判定，完全踢不到蹲姿</strong>！只要預判他不出輕中段而維持<strong>蹲姿</strong>，他的上段踢就會直接從你頭上揮空（猛虎貪饕揮空還會再多 2 幀硬直），等他落地直接用蹲下中拳／重拳打一套<strong>懲罰反擊（Punish Counter）</strong>大連段！</li>
-<li><strong>最穩泛用解法：「延遲蹲輕拳（Fuzzy Crouch Jab）」與期望值博弈</strong>：擋住初段後停幾幀再按「<strong>蹲輕拳</strong>」——若對手立刻接 15 幀中段（猛虎威擊），你會擋住並能依版本確反；若對手改接中腳或重腳派生，蹲姿會讓上段踢直接從頭上揮空讓你反打（站輕拳會被打到，所以<strong>一定要蹲輕拳</strong>）。此外，從博弈期望值來看，防住初段後直接出 <code>4F</code> 輕技可通殺「不派生偷步／走投／中派生／重派生」等多數選項；就算剛好撞到對方輕派生（威擊），吃到的傷害與局面也遠低於你讀贏時打出的懲罰反擊大連段（僅先端防禦第 1 段時短手 <code>4F</code> 可能揮空，此時可改用較長的 <code>2LK</code> 或先穩守）。如果嫌猜拳太煩，防住第一段膝撞立刻輸入 <strong>動力反攻（Drive Reversal，6HP+HK）</strong> 把他彈飛最省心（不建議無腦按 DI，因為會被中腳派生擋住反 DI 或取消 SA3）。</li>
-<li><strong>動力衝擊（DI）插入點與分強度實戰解法</strong>：先學會區分猛虎連結（<code>214K</code>）的輕／中版（單發）與重版（兩段）初段，任何普通技取消猛虎連結都可用小技打斷。在特定讀合下（如中版猛虎連結接派生、或對手無腦接重派生時）可用 DI 截殺，但若遇到重版初段接輕派生或對方故意不派生停住，按 DI 會吃大虧，務必搭配觀察使用。實戰防住輕／中版初段時，可二擇「站防輕派生後反擊」或「用 <code>2LK</code>／4 幀技同時贏下不派生與中／重派生」；防住重版初段最好在派生出現前就打斷，否則站防輕派生或猜中／重派生用 <code>2MK</code> 搶招（但若起身被疊「持續重版猛虎連結」，重派生會變成無法打斷，只能看準完美撥擋或動力反攻）。</li>
-<li><strong>Burnout（燒盡）面對虎膝與猛虎連結的特別保命法</strong>：燒盡時千萬不要一直蹲防（否則猛虎膝變極大幅有利且猛虎連結極難處理，可將他視為「沒有 <code>2MK</code> 綠衝的 Ken」必要時後走拉開空間）；<code>2LP</code> 等招式取消虎膝若蹲防會變無限連防一路被推到版邊，必須<strong>「站防虎膝」拿 <code>+1</code> 幀並搶推開對手</strong>；面對重版猛虎連結接重派生（猛虎新星，燒盡被防無縫 <code>+6</code> 幀）可在前段取消時用 4 幀搶招打斷。因此燒盡防住 <code>2MK</code>／<code>2HK</code> 後可連按站立技同時反制重虎膝與重版猛虎連結（仍須提防對手改出 OD 版，最佳解依然是盡量別進燒盡）。反之若<strong>沙加特自己氣竭</strong>時手段有限，倒地起身只要用抓準時機的輕拳壓制就能同時打掉他所有超必殺（但對他出 DI 時要小心他用猛虎連結取消 SA3 反打）。</li>
-</ul>
-<hr />
-<h2>四、站立中拳連攜、猛虎重肘與綠衝壓制對策</h2>
-<h3>情境：被沙加特的站立中拳（5MP）＋動力箭步一直削動力量表</h3>
-<ul>
-<li><strong>怎麼做</strong>：</li>
-<li><strong>看準「第 2 次站立中拳（5MP）」之後的完整三擇破解</strong>：沙加特的站立中拳（發生 6 幀）被防是 <strong>+2 幀</strong>且擊退距離小，防住第 1 下後若立刻按 4F 輕攻擊，會與他接出的第 2 下 <code>5MP</code>（<code>6 - 2 = 4</code> 幀空隙）<strong>相打（Trade）</strong>，相打後沙加特仍處於大幅有利且能穩定接連段，因此第 1 下後千萬別亂按！（但若對方改接 <code>5MP → 蹲下中拳（2MP，發生 7 幀）</code>，中間存在 <strong>5 幀空隙</strong>，4F 輕攻擊可直接打斷這套偷幀連攜）。耐住性子<strong>防完第 2 下站立中拳</strong>後距離已拉開，你便掌握三種關鍵反制手段：
-<ul>
-<li><strong>對方固定接 <code>2MP</code> 或猛虎連結</strong>：在第 2 下 <code>5MP</code> 防住後直接<strong>後跳（Back Jump）</strong>閃出並用跳攻擊大迎擊，或<strong>後退走路</strong>同時躲開走步摔與 <code>2MP</code>（即使單發 <code>2MP</code> 擦到也無大連段，風險極低；且要確認對手真的會從 <code>2MP</code> 取消必殺技才抓 DI，單發 <code>2MP</code> 不可亂按 DI）。</li>
-<li><strong>對方選擇「觀望」或「走步摔」</strong>：若被連續 <code>5MP</code> 磨血逼近燒盡，請先在連攜中穿插 <strong>OD 無敵技</strong>或在第 2 下 <code>5MP</code> 節奏點抓<strong>完美撥擋（Just Parry）</strong>逼他停手觀望；當他開始猶豫或想走步摔時，你才有機會搶回 4F 回合或前跳脫出角落。</li>
-</ul>
-</li>
-<li><strong>針對「蹲下中拳（2MP）→ 取消動力箭步 → 中攻擊／投」的 D 反神解</strong>：只要看到他從 <code>2MP</code>（或 <code>5HP</code>）取消綠衝衝過來，最常接的是 <code>2MK</code>、猛虎重肘（<code>6MP</code>）、普通投擲或後退騙拆（Shimmy）——<strong>這四種選擇全部都會被「看見綠光瞬間按動力反攻（Drive Reversal，6HP+HK）」直接穿透打出 Punish Counter</strong>！用 2 格動力就能直接廢掉他花 3 格動力的強壓制。沙加特唯一能防住 D 反的手段是綠衝後只點輕拳（<code>2LP/5LP</code>）並拉防，但沙加特輕拳全體動作偏長（15～16 幀）不僅容易被抓，就算他被迫改點輕拳也已徹底瓦解其高傷壓制威脅（仍須留意 D 反被防為 <code>-6</code> 幀，切勿完全不觀察就盲按）。</li>
-<li><strong>對付中段技「猛虎重肘（6MP，22 幀）」與模糊防禦（Fuzzy Guard）</strong>：沙加特的地面中段肘擊發生 22 幀偏慢（被防 -3 幀），防禦時可採用「先蹲防防下段與快招，微延遲切站防擋中段／猛虎威擊」的模糊防禦，並適時後退不讓他輕鬆走過來摔（他角落前摔後無資源走過來摔是 -2 幀，沒有免氣連投循環！）。</li>
-<li><strong>被逼到快燒盡（Burnout）時千萬別省氣</strong>：沙加特在對手燒盡時擁有極恐怖的 <code>OD 猛虎膝（貼身被防 +2）</code> 削血關廁所能力；因此在動力量表見底前，請果斷使用動力反攻或無敵技（OD 昇龍／超必殺技）脫困，寧可早點交資源也不要在角落進入燒盡狀態！</li>
-</ul>
-<hr />
-<h2>五、立回垂直跳、對空死角與各角色對策補充</h2>
-<ul>
-<li><strong>立回垂直跳、重攻擊差合與 Target Combo 確反</strong>：沙加特的<strong>站立重腳（5HK，揮空 +4 幀硬直）</strong>、<strong>站立重拳（5HP，總幀數長達 43 幀、受擊判定框很大、揮空 +3 幀硬直）</strong>、<strong>蹲下中拳（2MP，揮空 +3 幀硬直）</strong>與<strong>踏前下踢（6LK，揮空 +3 幀硬直）</strong>在揮空時都有額外硬直懲罰！他最強的<strong>蹲下重拳（<code>2HP</code>）</strong>同樣有殘留很久的受擊框，加上他是「蹲姿收招」，差合打中他往往能打出比打站姿更痛的高傷連段！此外，他的<strong>蹲下重腳（<code>2HK</code>）與蹲下重拳（<code>2HP</code>）發生皆為 11 幀</strong>且沒有可取消的 <code>2MK</code>，因此像春麗、盧克或本田這類「被防禦優於 <code>-11</code> 幀」的較安全掃堂腿，對沙加特幾乎很難被有效確反。若看到他 Target Combo 沒確認到就硬按出來（<strong>重拳重腳 <code>HP~HK</code> 被擋高達 <code>-12</code> 幀、中腳重腳 <code>MK~HK</code> 被擋也有 <code>-8</code> 幀</strong>），立刻給他最痛的懲罰；中距離偶爾放<strong>垂直跳</strong>或看準他出長距離拳腳／Tiger Knee（不可取消 SA）瞬間按 <strong>動力衝擊（DI）</strong>，也能抓到極大破綻。</li>
-<li><strong>遠距離對空偏慢與跳入死角</strong>：</li>
-<li>沙加特遠距離對空昇龍速度偏慢，像豪鬼的遠距離空中波動拳或各角色的俯衝飛踢（Dive Kick）都會讓他相當難對付；對空手段雖多但不要在固定距離無腦前跳（自己被關進角落想跳出時只能<strong>前跳</strong>，原地跳會被沙加特打出超高傷害）；他的 <strong>OD 昇龍發生為 8 幀（偏慢）</strong>在緊密壓制串中較容易誘騙，中／重猛虎上勾拳（10 幀／18 幀）對正上方或微過頭的跳入有死角（必須改用 5 幀輕昇龍或 8 幀後重拳），中距離空跳也容易閃過中／重版判定，且 <strong>OD 版昇龍貼身打不到垂直跳</strong>。另外若被他貼身壓制，防住招式後建議後退一步抓他後續出招的空振，別急著亂按搶回回合。</li>
-<li>注意他的<strong>站立重腳（5HK）</strong>第一段打得到蹲姿且可取消，第二段打不到蹲姿；<strong>踏前高踢（前重腳 6HK，16 幀）</strong>被防高達 <strong>+4 幀</strong>，但<strong>完全踢不到蹲姿</strong>（蹲下閃過用 <code>2MK</code> 反擊）；<strong><code>4HP</code> 第 2 段</strong>若蹲防住可重擊確反；<code>2LP</code>／<code>2HP</code> 被取消進特殊技時若蹲防會變對手有利，至少要站防或用 DI 打斷。</li>
-<li><strong>提防超必殺技反撲</strong>：</li>
-<li><strong>SA1 猛虎炮（236236P，發生 13 幀）</strong>：對打擊與投技無敵（被防 -31 幀），但不具飛行道具無敵；因為無敵起手慢（13 幀），一旦把沙加特打進 <strong>Burnout</strong>，就能用各種普通技與壓制手段穩穩欺負他，比打其他角色更安全。</li>
-<li><strong>SA2 殘暴虎擊（214214K，發生 10 幀）</strong>：第 1～14 幀<strong>完全無敵</strong>（被防 -58 幀），共有 4 種派生，但<strong>僅前派生連段與下派生叩擊有壓起身</strong>！當你把沙加特關在角落且他有 2 格氣時，他極容易凹 SA2 並輸入後方向派生<strong>殘暴虎擺蕩（214214K~4）</strong>直接跟你換邊，壓起身時務必考慮安全跳或誘凹（Bait）！</li>
-<li><strong>SA3 猛虎潰擊（236236K，發生 12 幀）與起身的 <code>6HK</code> 陷阱</strong>：水平極長可反應火球，但發生慢可安全跳且破綻大到必吃 OD 連段。此外，沙加特在命中 SA（尤其 SA3）後，常趁你起身瞬間壓打不到蹲姿的<strong>踏前高踢（<code>6HK</code>）</strong>搶 <code>+4</code> 幀；若預判對方愛用這招壓起身，可在起身瞬間直接輸入<strong>蹲姿輕攻擊（<code>2LP/2LK</code>）</strong>從下方躲過並反打破招（仍須提防對方改出打蹲姿的壓起身招式）。</li>
-<li><strong>高個子體型弱點</strong>：沙加特屬於大體型高個子角色，容易被「即時中段（Instant Overhead）」打中，進攻壓制他時可善用這點。</li>
-</ul>
-<h3>各角色對戰沙加特實戰補充</h3>
-<ul>
-<li><strong>路克（Luke）</strong>：小優對局。路克行進速度與拳腳回收快，沙加特長招一旦揮空極易被路克抓差合（Whiff Punish）；只要推進到蹲中腳（2MK）距離內，沙加特出招較慢會很難抗衡。</li>
-<li><strong>肯（Ken）</strong>：不要只在外圍跟他互踢中腳，多利用走位逼近與命中後可確認轉迅雷腳／綠衝的拳腳切入近身戰。</li>
-<li><strong>桑吉爾夫（Zangief）</strong>：站立重拳（蓄力霸體）可處理部分中遠距離牽制，站立重腳適合打掉對手的垂直跳，搭配耐心走防與蹲躲上波一步步把他逼進版邊。</li>
-<li><strong>拉希德（Rashid）</strong>：貼身防住尖端猛虎膝時不要硬搶，但中遠距離防住輕／中／重猛虎膝或抓他站立重腳（5HK）揮空時，可用拉希德自己的站重腳或突進技確反；若騙出沙加特空放 SA2（被防 -58 幀），可直接用最大火力連段懲罰。</li>
-<li><strong>純近戰進攻型角色（嘉米、瑪濃、瑪麗莎等）</strong>：面對擅長控場的沙加特切忌急躁亂跳，先利用「蹲躲上段波＋往前走」壓縮版面，逼他出下段猛虎波（50 幀）或踏前下踢（6LK）時再抓破綻一波帶走。</li>
-<li><strong>維加（M.Bison，貝卡）</strong>：核心目標是維持在「弱雙膝先端」能碰到的距離（沙加特比弱雙膝更長的只有 <code>6LK</code> 與中／強虎膝），能壓制牽制技也能看波跳入；<strong>滑行踢（Hover Kick）</strong>途中會進入低姿勢停止，能一邊閃過中版上段虎波一邊打到沙加特！</li>
-</ul>
-<hr />
-<h2>確反懲罰速查</h2>
+<h2>一、破除波動拳節奏：別在遠距離傻傻陪他耗</h2>
+<p>先掌握隆各版本波動拳的官方幀數基準，判斷防禦後誰能先動：</p>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th style="text-align: left;">招式與版本</th>
-<th style="text-align: center;">被防幀數</th>
-<th style="text-align: left;">實戰確反建議</th>
+<th style="text-align: left;">波動拳版本（<code>236P</code>）</th>
+<th style="text-align: center;">發生</th>
+<th style="text-align: center;">總幀數</th>
+<th style="text-align: center;">命中</th>
+<th style="text-align: center;">被防（貼身基準）</th>
+<th style="text-align: center;">傷害</th>
+<th style="text-align: left;">對策重點</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>猛虎連結（214K，不派生）</strong></td>
-<td style="text-align: center;"><strong>輕/中 <code>-5</code>／重/OD <code>-3</code></strong></td>
-<td style="text-align: left;">輕中版貼身用 <strong>4～5 幀輕攻擊</strong>確反；重版與 OD 版安全。</td>
+<td style="text-align: left;">輕波動拳（<code>236LP</code>）</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">47</td>
+<td style="text-align: center;">+2</td>
+<td style="text-align: center;">-5</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">彈速最慢，容易構成安全波動，留意別隨意前跳</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>猛虎連結派生（214K~6K）</strong></td>
-<td style="text-align: center;"><strong>威擊 <code>-5</code>（OD <code>-3</code>）／貪饕 <code>+4</code>／新星 <code>+2</code></strong></td>
-<td style="text-align: left;">威擊（15F 中段）一般版 <code>-5</code> 可確反；貪饕與新星正幀但<strong>踢不到蹲姿</strong>，蹲躲後大確反（泛用解：延遲蹲輕拳）。</td>
+<td style="text-align: left;">中波動拳（<code>236MP</code>）</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">47</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">-7</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">彈速居中，撥擋前走壓縮空間</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>猛虎膝（236K）</strong></td>
-<td style="text-align: center;"><strong>輕 <code>-8</code>／中 <code>-7</code>／重 <code>-5</code>／OD <code>-2</code></strong></td>
-<td style="text-align: left;">務必<strong>站立防禦</strong>！貼身防住輕/中/重皆可確反（蹲防易變對手正幀）。</td>
+<td style="text-align: left;">重波動拳（<code>236HP</code>）</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">47</td>
+<td style="text-align: center;">-2</td>
+<td style="text-align: center;">-9</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">彈速最快；實戰中遠距因飛行時間補正，隆不利幀會減少</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>猛虎上勾拳（623P）</strong></td>
-<td style="text-align: center;"><strong>輕 <code>-37</code>／中重蓄 <code>-45</code>／OD <code>-43</code></strong></td>
-<td style="text-align: left;">全版本皆為超大破綻，直接打最大懲罰連段。</td>
+<td style="text-align: left;">電刃波動拳（電刃 <code>236P</code>）</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;"><strong>-1</strong></td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: left;">多段判定、總幀快 7 幀；貼身僅 -1 幀，遠距偏安全</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>下段猛虎波（236LP）</strong></td>
-<td style="text-align: center;"><strong>近距 <code>-7</code>（OD <code>-1</code>）</strong></td>
-<td style="text-align: left;">總長 50 幀、近距取消被防 <code>-7</code> 幀，可直接前跳或中攻擊確反。</td>
+<td style="text-align: left;">極限波動拳（OD，<code>236PP</code>）</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">40</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;"><strong>-1</strong></td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: left;">彈速快且多段，撥擋穩擋為主</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>通常技（5LP / 5LK / 5HP / 5HK / 2HP / 2HK）</strong></td>
-<td style="text-align: center;"><strong><code>5LP -3</code> / <code>5LK -4</code> / <code>5HP,5HK,2HP -5</code> / <code>2HK -12</code></strong></td>
-<td style="text-align: left;"><code>5HP/5HK/2HP</code> 貼近可用 5 幀技確反；<code>2HK</code> 掃倒 <code>-12</code> 必罰。</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>特殊技與目標連段</strong></td>
-<td style="text-align: center;"><strong><code>4HP</code> <code>-10</code> / <code>5HP~HK</code> <code>-12</code> / <code>2MP~MP</code> <code>-14</code> / <code>2MP~MK</code> <code>-10</code></strong></td>
-<td style="text-align: left;">目標連段沒確認打在防禦上全部大破綻確反（<code>6HK</code> <code>+4</code> 但踢不到蹲姿）。</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>SA1 / SA2</strong></td>
-<td style="text-align: center;"><strong><code>-31</code> / <code>-58</code></strong></td>
-<td style="text-align: left;">防住後直接大確反（SA1 啟動慢可用輕拳安全壓制）。</td>
+<td style="text-align: left;">電刃極限波動拳（電刃 OD）</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">38</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;">1200</td>
+<td style="text-align: left;">即使貼身被防隆依然 <strong>+2 幀</strong>有利，擋住後切勿亂搶招</td>
 </tr>
 </tbody>
 </table></div>
-<hr />
-<h2>近期版本變化（S4 平衡調整動態）</h2>
-<p>以下整理自 Season 4 平衡改動解析手冊，協助掌握新版沙加特的實戰強弱轉移；凡與上方標準幀數表有出入之細節，皆建議在訓練模式中實測確認：</p>
+<h3>情境：隆在遠距離一直丟波動拳，想跳又怕被昇龍拳對空</h3>
 <ul>
-<li><strong>蹲下中腳（<code>2MK</code>）空振懲罰更容易（S4 調整，建議以訓練模式實測確認）</strong>：S4 擴大了 <code>2MK</code> 揮空時的受擊判定框，同時增加被防推開距離並延後近距離防禦判定，對戰時更有機會走出他的後續壓制範圍並抓準揮空差合。</li>
-<li><strong>蹲下中拳（<code>2MP</code>）連段傷害修正加重（S4 調整，建議以訓練模式實測確認）</strong>：S4 提高了 <code>2MP</code> 起手接招的傷害衰減（取消過波系追加約 15% 傷害修正），降低了沙加特中距離靠 <code>2MP</code> 摸獎帶出的總爆發傷害。</li>
-<li><strong>猛虎連結輕派生（猛虎威擊 <code>214K~6LK</code>）與 <code>5LK</code> 調整（S4 調整，建議以訓練模式實測確認）</strong>：S4 調整指出 <code>5LK</code> 命中優勢微調且懲罰反擊可接猛虎連結追擊；猛虎威擊（前輕腳中段派生）傳出一般版被防由舊表 <code>-5</code> 調整為安全，且強化命中亂按後的追擊能力，實戰切勿再依賴肌肉記憶對威擊強搶 <code>4F</code> 確反。</li>
-<li><strong>其他微調項目（<code>5MK</code>／<code>2HK</code>／OD 氣功，S4 調整，建議以訓練模式實測確認）</strong>：S4 八月調整亦提及站立中腳（<code>5MK</code>）啟動加快、蹲下重腳（<code>2HK</code>）命中硬直變化，以及 OD 氣功波被防安全度（影片提及 <code>-5</code> 變 <code>-3</code>，與舊表數值有別）與懲罰反擊彈地追加，開打前建議進訓練場確認最新手感。</li>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>看到波動拳再按動力撥擋往前走</strong>：不要留在遠距離對峙或一直後退，用動力撥擋（Drive Parry）擋掉波動拳後往前逼近（一般而言隆需用到發生 7 幀的重昇龍拳才容易打到較遠距離的起跳，再遠一點即可勇敢前跳搶位），把距離拉近到「只要抓到他發波，就能前跳進攻打一整套連段」的範圍。</li>
+<li><strong>區分波動強度應對</strong>：<ul>
+<li><strong>輕波動拳（發生 16 幀、彈速慢）</strong>：隆在特定距離交替發「輕波動 → 重波動」會形成跳入也來得及對空的安全波動。對策一是<strong>在輕波動時狙擊完美撥擋並在成功瞬間接前跳</strong>（實戰可按 Parry 後瞬間推一下斜前跳再拉回防禦的複合指令，唯有精防成功時才會自動前跳，只要成功一次就能讓隆不敢無腦連發）；對策二是<strong>在較近距離看到就垂直跳躍</strong>，躲過後下一發波動就不再安全，且我方動力量表偏少時用垂直跳閃避更能讓動力量表自動回復。</li>
+<li><strong>重波動拳（發生 12 幀、彈速快）</strong>：重波動被防後雖然貼身基準為 -9 幀，但遠距離因彈道飛行時間補正，隆能更快恢復行動，最穩是撥擋後往前走拉近距離；若在近距離看到發波動作就按撥擋拚完美撥擋，不論是否成功都順勢按下反擊招式，成功即可用最速動力箭步（綠衝）或長距離重攻擊搶下確反。</li>
+<li><strong>破解「發波 vs 輕波掌假動作」的模糊輸入與 JPR 博弈</strong>：<ul>
+<li><strong>Option Select 模糊輸入</strong>：在中距離預估隆發波的節奏下，拉防同時微延遲輸入長距離下段或掃腿（如 <code>2MK &gt; 取消綠衝</code> 或 <code>2HK</code>）。若隆真的發波，你的招式會被防禦硬直吞掉而安全擋住；若隆改出起手相似的輕波掌假動作或想前衝偷近，你的長手腳會直接伸出來截斷他！</li>
+<li><strong>完美撥擋接綠衝（JPR）的正確觀念</strong>：綠衝本身<strong>沒有任何霸體</strong>（被任何攻擊打中都會吃截擊），JPR（完美撥擋亮白光瞬間輸入 <code>66</code>）的真正價值在於消除飛道防禦硬直後高速貼身搶先手打擊或投擲。即使知道隆可能用輕波掌假動作釣撥擋走摔，成功 JPR 後的近身連段與回合回報仍遠大於吃一次普通摔，維持 JPR 威脅才能逼隆不敢無腦發波。</li>
+</ul>
+</li>
+<li><strong>盯低動力槽搶 DI 與血量領先穩守</strong>：當隆滿 6 格動力量表時極常準備 <code>2MK → 取消綠衝</code>，場中盲凹 DI 容易被反打；但當隆只剩約 <strong>2 格動力槽以下</strong>不敢輕易取消綠衝時，在場中預判發波出 DI 不僅風險大幅下降，命中還常能直接把隆打進燒盡。反之若我方已取得血量領先，切忌在遠距急著前跳送對空，退開回復動力槽等落後的隆自己急著前壓即可。</li>
+</ul>
+</li>
+<li><strong>為什麼</strong>：<br />
+  用動力撥擋接波有兩大好處：不會像普通防禦一樣被削掉不少動力量表，而且撥擋的防禦擊退距離比普通防禦小，更容易拉近與隆的距離。另外《快打旋風 6》規定畫面上同時只能存在一發波動拳，當你垂直跳過一發波動拳時，那顆波還沒飛出畫面，隆是沒辦法連續發第二顆的，這就是你往前拉線搶空間的空檔。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li><strong>擋到輕波動拳就急著前跳</strong>：安全波動距離下隆還是來得及用昇龍拳（輕版 5 幀、重版 7 幀）對空；跳入前先確認距離與他的手勢。</li>
+<li><strong>在燒盡（Burnout）時硬扛波動</strong>：燒盡狀態下防禦所有攻擊都會<strong>額外承受 +4 幀防禦硬直</strong>且必殺技防禦會被削血，很容易被他連續壓制甚至直接用 SA（超必殺技）削血收頭，沒動力時盡量靠垂直跳閃波，避免被遠遠關在波陣裡。</li>
 </ul>
 <hr />
-<h2>訓練場對策練習菜單</h2>
-<p>若想在短時間內大幅提高對沙加特勝率，建議在訓練模式設定以下三組對策循環：</p>
+<h2>二、電刃練氣後的殺招：電刃波動拳與波掌擊（214P）對策</h2>
+<p>隆開啟<code>電刃練氣（Denjin Charge，22P）</code>後，只會在使用<strong>重版或極限（OD）版</strong>波動拳／波掌擊時消耗電刃強化，輕／中版則會保留電刃繼續牽制。先把各版本<code>波掌擊（Hashogeki，214P）</code>官方數據看清楚：</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">波掌擊版本（<code>214P</code>）</th>
+<th style="text-align: center;">發生</th>
+<th style="text-align: center;">硬直</th>
+<th style="text-align: center;">命中</th>
+<th style="text-align: center;">被防</th>
+<th style="text-align: center;">傷害</th>
+<th style="text-align: left;">實戰破解對策</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">輕波掌擊（<code>214LP</code>）</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">+2</td>
+<td style="text-align: center;"><strong>-3</strong></td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">總幀短，常混在波動拳裡釣撥擋；被防安全但輪到我方反擊</td>
+</tr>
+<tr>
+<td style="text-align: left;">中波掌擊（<code>214MP</code>）</td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">+2</td>
+<td style="text-align: center;"><strong>-6</strong></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;"><strong>有確反破綻！</strong>被防為 <strong>-6 幀</strong>，須用 <strong>4～6 幀快招</strong>懲罰（9 幀蹲重腳來不及）</td>
+</tr>
+<tr>
+<td style="text-align: left;">重波掌擊（<code>214HP</code>）</td>
+<td style="text-align: center;"><strong>30</strong></td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">發生長達 <strong>30 幀</strong>！通常技取消出來時可用 <strong>DI（26F）或動力反攻（20F）</strong>打斷；防住後隆 +2，需蹲防</td>
+</tr>
+<tr>
+<td style="text-align: left;">電刃波掌擊（電刃 <code>214P</code>）</td>
+<td style="text-align: center;"><strong>20</strong></td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;"><strong>+3</strong></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">發生加快至 <strong>20 幀</strong>，看到閃光才按 DI 容易來不及！防住後隆 +3，應以蹲防／延遲解摔應對</td>
+</tr>
+<tr>
+<td style="text-align: left;">極限波掌擊（OD，<code>214PP</code>）</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">+3</td>
+<td style="text-align: center;"><strong>+3</strong></td>
+<td style="text-align: center;">1100</td>
+<td style="text-align: left;">耗 2 格動力，發生 18 幀且被防 +3；防住後乖乖低姿勢蹲防</td>
+</tr>
+<tr>
+<td style="text-align: left;">電刃極限波掌擊</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;">D（39F崩潰）</td>
+<td style="text-align: center;"><strong>+4</strong></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">命中造成 <strong>39 幀崩潰硬直</strong>；被防高達 <strong>+4 幀</strong>，務必防穩勿搶招</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>1. 波與猛虎膝的動作辨識＋撥擋</strong>：在錄製槽分別錄入「① 下段猛虎波（<code>236LP</code>）」、「② 中／重猛虎膝（<code>236MK/HK</code>）」與「③ 上段猛虎波（<code>236HP</code>）」隨機播放；練習上波直接蹲下躲過並前走、下波抓固定彈速完美撥擋接綠衝、猛虎膝飛來瞬間切換站防或抓 DI／完美撥擋。</li>
-<li><strong>2. 看見取消綠衝按 D 反</strong>：錄製「① <code>2MP → 取消綠衝 → 2MK / 6MP / 投</code>」與「② <code>2MP → 取消綠衝 → 5LP 拉防</code>」；練習看見綠光才輸入 <code>6HP+HK</code> 打 Punish Counter，同時避免無意識盲按被對手小拳拉防反打。</li>
-<li><strong>3. 猛虎連結「延遲蹲輕拳」與確反</strong>：錄製 <code>2MP → 214MK</code> 後隨機接「① 不派生（<code>-5</code>）」、「② 猛虎威擊（<code>~6LK</code>）」與「③ 猛虎貪饕（<code>~6MK</code>）」；練習防住初段後輸入延遲蹲輕拳，建立「威擊擋住／貪饕頭頂揮空大確反／不派生抓 4F 確反」的肌肉記憶。</li>
+<li><strong>情境：隆開了電刃練氣，開始用「電刃波動拳」或「波掌擊」壓過來</strong></li>
+<li><strong>心態總則</strong>：當隆身上持有電刃練氣時，千萬別跟他對波也別急著強壓，最遠距離也要透過良好牽制壓迫，不讓他免費蓄出電刃練氣（否則他將取得全遊戲最強波權）；當他已蓄好電刃時，無論普通或 OD 電刃波動拳命中都能讓他直接獲得起身壓制並逼你猜拳，此時應稍微被動防禦，讓他把強化火球交掉再進攻（若他有電刃且握有 1 格 SA 氣，波戰中可用 EX 飛行道具誘騙他放掉強化 SA1 雷射波消耗其氣條）。</li>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>對付電刃波動拳（2 段以上判定）</strong>：遠距離瞄準時機按<strong>完美撥擋</strong>，就算沒抓到完美撥擋變成普通撥擋也不吃虧。若是在近中距離被他用多段電刃波動拳或「通常技 → 重波掌擊」壓住，另一個很乾脆的反制是在<strong>第一段防住／撥擋後，立刻按「動力反攻（Drive Reversal，6HPK，20 幀發生、1～22 幀完全無敵）」</strong>直接打斷他的後續壓制把隆彈開！</li>
+<li><strong>對付各強度波掌擊（<code>214P</code>）</strong>：<ul>
+<li><strong>輕波掌擊（<code>-3</code>）</strong>：發生最快、收招僅 18 幀，隆常拿來當成波動拳的假動作釣你按撥擋，再藉綠衝過來摔你。若被釣出撥擋，可在<strong>撥擋中立刻接動力箭步（綠衝）</strong>反潰對手的綠衝摔；若看到他用「<code>5LP &gt; 弱波掌</code>」雖理論可 DI 但看反應來不及，通常防住後確反或用完美撥擋應對，而「<code>2LP &gt; 弱波掌</code>」則完全不連防，直接搶點就能打斷！若看到他用「<strong>輕攻擊點 3 下接輕波掌擊</strong>」的抓搶招連攜，切忌在防完 3 下輕攻擊後急著搶招（一點讀可用 DI 破），防住弱波掌擊後隆為 <code>-3</code> 幀雖無確反但輪到我方進攻，比起隨便反打，隆更討厭對手直接走上來<strong>摔他</strong>，建議第一次先以投技反擊建立壓力；若想直接懲罰波動假動作誘招，不要每個波動都條件反射按撥擋，應刻意放掉普通波動、專心盯著波掌擊並用長距離攻擊（或預讀後用下重腳）打斷。</li>
+<li><strong>中波掌擊（<code>-6</code>）</strong>：常從蹲中拳、蹲中腳或 <code>5HP</code> 延遲取消出來（用來壓起身或削氣槽）。注意官方被防為 <strong><code>-6 幀</code></strong>（並非 -11 幀），要用發生 <strong>4～6 幀的輕／中攻擊連段</strong>進行確定反擊（但先端可能摸不到），切忌按發生 9 幀的蹲重腳反被防住吃大康；中波掌看反應也不會吃 DI，可改靠完美撥擋或貼近防禦前面的 <code>5HP</code>。</li>
+<li><strong>重波掌擊（30 幀、<code>+2</code>）vs 電刃／OD 波掌擊（20／18 幀、<code>+3</code>～<code>+4</code>）</strong>：若隆沒有電刃而從通常技取消<strong>重波掌擊（發生 30 幀）</strong>，一般防禦時隆會在摔距內取得 <code>+2</code> 幀優勢，但任何通常技取消強波掌都有空隙可打斷——除了「<strong>看到波掌動作延遲按 Drive Impact（DI）</strong>」（遇到弱／中波掌會先防住、只有強波掌會吃 DI，但需提防對手取消 SA3）之外，還可採用兩種高穩定解法：<ul>
+<li><strong>按住撥擋「第 1 階段動力反攻」與「<code>2MK</code> 模糊打斷」</strong>：防禦中先按住撥擋觀察，一旦看到隆雙手蓄力進重波掌擊第 1 階段抬手，<strong>立即輸入動力反攻（<code>6HP+HK</code>）必定確定命中</strong>（切勿拖到第 2 階段揮出後才按，否則隆來得及防禦）；也可在防住輕攻擊後微延遲輸入 <code>2MK &gt; 取消綠衝</code>，遇到輕波掌時還在防禦硬直裡安全擋下，遇到慢速蓄力重波掌則剛好踢斷起手進大連段（僅須小心 18 幀的 OD 波掌擊）。</li>
+<li><strong>完美撥擋第 1 段後放心用重招確反</strong>：精準防禦成立後（1～2 幀動作），緊接著的 <strong>3～7 幀（共 5 幀）擁有完全無敵時間</strong>，而重波掌擊第 2 段判定剛好落在第 6～7 幀，會直接從無敵時間內揮空，因此精防第 1 段後請放心按最速重招打懲罰反擊！</li>
+</ul>
+但若他身上有<strong>電刃（20 幀）或使用 OD 波掌擊（18 幀）</strong>，發生快且被防高達 <strong>+3／+4 幀</strong>（電刃強化期間隆的中足等招式普通命中就能接連段），此時請保持低姿勢蹲防與延遲解摔，不要亂伸手搶招或盲目按 DI。</li>
+</ul>
+</li>
+<li><strong>為什麼</strong>：<br />
+<code>重／電刃／OD 波掌擊</code>會大幅削減防守方的動力量表，若不適時利用動力撥擋、對無電刃重版抓 30 幀空隙按 DI／動力反攻插斷，動力量表很快就會見底陷入燒盡（Burnout）。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>誤以為中波掌擊被防 -11 幀而亂按重攻擊或掃倒（9 幀），結果被隆防住反吃滿血確反。</li>
+<li>在隆保有電刃練氣時看到抬手就想按 DI，結果撞上 20 幀電刃波掌擊或 12 幀波動拳取消而被反制。</li>
 </ul>
 <hr />
-<h2>實戰情境與流派差異提醒</h2>
+<h2>三、中距離立回與壓制陷阱：看穿他最愛按的拳腳</h2>
+<p>隆的中距離主力特殊技其實分成兩招完全不同性質的攻擊，<strong>千萬不要把「鳩尾碎擊（前重拳 6HP，大ゴス）」和「鎖骨碎擊（前中拳 6MP）」搞混</strong>：</p>
+<h3>情境：隆在中距離一直用前重拳、前中拳、站重拳或蹲中腳摸你</h3>
+<ul>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>站重拳（<code>5HP</code>，發生 10、持續 10-14、硬直 18，總幀 32 幀，被防 -2）</strong>：站在他站重拳剛好打不到的範圍外，等他揮空收招時，近一點用<strong>蹲中拳</strong>、遠一點用<strong>蹲中腳</strong>做差返（Whiff Punish）反擊。若你使用的角色擁有比隆更遠的 <code>5HK</code>（如肯、韓蛛俐、不知火舞），可站在他 <code>5HP</code>/<code>6HP</code> 射程外牽制逼他主動往前走，他往前走時極易吃下段與空振懲罰。另外防住 <code>5HP</code> 後也可預輸入（Buffer）OD 無敵技：若隆接 EX 或重版波掌擊就會被直接打掉，若他沒出招則無敵技不會誤出。</li>
+<li><strong>鳩尾碎擊（前重拳 <code>6HP</code>，俗稱大ゴス；發生 20 幀、命中 +6、被防 <code>+3 幀</code>）</strong>：<ul>
+<li><strong>性質澄清與 S4 距離變化</strong>：現行官方版本被防為 <strong><code>+3 幀</code></strong>，但<strong>這招是「上段攻擊」，蹲防就能輕鬆擋住（不是中段技）</strong>！因為它會強制觸發較遠距離的防禦判定，後退走位常常閃不開；且近期 S4 更新縮短了 <code>6HP</code> 的被防擊退距離（<strong>S4 調整，建議以訓練模式實測確認</strong>），貼近防住時隆幾乎不必前走就能直接摸到普通摔，近距離被壓住時相當於直接進入「普通投／打擊／退步誘拆（Shimmy）」三擇。</li>
+<li><strong>反制手段</strong>：若對手習慣在固定距離按這招，可預判其 20 幀發生，用橫向判定長的<strong>垂直跳攻擊</strong>壓制，或看動作抓<strong>完美撥擋（Perfect Parry）</strong>——只要在第 1 持續幀成功撥擋，隆剩餘 4 幀持續與 16 幀硬直扣除撥擋的 1 幀收招，你將直接取得高達 <strong><code>+19 幀</code></strong> 的懲罰反擊大確反！</li>
+<li><strong>防住後搶斷空隙、微延遲後跳與相殺陷阱</strong>：若在稍遠距離防住（隆仍須微前走才能投），可使用<strong>微延遲後跳（Fuzzy Back Jump）</strong>——先拉蹲防一瞬間擋下最速打擊，再立刻後跳即可同時躲掉前走摔；就算在中距後走拉開，也常能讓隆的投技揮空吃滿確反（遠距離防住時用後閃甚至能躲開 <code>2MK</code>）。若預測他想續接<strong>蹲中腳（<code>2MK</code>，發生 8 幀）</strong>，中間存在 <strong><code>4 幀空隙</code></strong>（<code>8 - 3 - 1 = 4</code>）可用 <strong>4 幀最速輕攻擊</strong>搶贏；但切忌無腦搶 4 幀！因為他若改接 <strong><code>6 幀</code> 的站中拳／蹲中拳</strong>會形成 2 幀空隙打康你，若接 <strong><code>7 幀</code> 的<code>上突（4HP）</code></strong>（<code>7 - 3 = 4F</code>）更會與我方 4 幀輕拳<strong>必定相殺（Trade）</strong>並讓隆大有利直接接重昇龍或 SA3 爆發！貼身被壓進 <code>6HP</code> 時，穩健輪替<strong>延遲解摔</strong>、偶爾用 <strong><code>2LK</code> 偷點他後退誘拆的腳步</strong>，或直接開<strong>動力反攻（Drive Reversal，耗 2 格動力）</strong>解圍最安全。</li>
+</ul>
+</li>
+<li><strong>鎖骨碎擊（前中拳 <code>6MP</code>，發生 20 幀、命中 +3、被防 <code>-3 幀</code>）</strong>：<ul>
+<li>這招才是隆真正的<strong>中段攻擊（Overhead，必須站防）</strong>！被防 <code>-3 幀</code> 後就會結束隆的進攻回合。習慣節奏後可在看到動作時站防或拚完美撥擋；若發現對手習慣在特定時機使用，也可以直接用 <strong>DI</strong> 乾淨擊敗（收招慢多半來不及反 DI）。另外隆的前進型中長距離牽制技（如鳩尾碎擊、<code>2MK</code>、旋風腳等）都會被<strong>垂直跳</strong>反制，遇到愛按這些招的隆時，在中距離適度混入垂直跳或抓時機後閃（注意別太近以免被對空），就能讓他不敢隨意出招。</li>
+</ul>
+</li>
+<li><strong>輕拳（<code>5LP</code>/<code>2LP</code>）與站中拳（<code>5MP</code>，發生 6 幀、命中 +7、一般被防 <code>-1 幀</code>）</strong>：<ul>
+<li>隆是少數輕拳與站中拳在一般情況下<strong>被防都是 -1 幀（並不是有利！）</strong>的角色（只有在<strong>動力箭步／綠衝</strong>或我方處於<strong>燒盡</strong>狀態時才會變成 <code>+3 幀</code>）。在近期 S4 調整中隆的輕拳防禦推開距離縮短（<strong>S4 調整，建議以訓練模式實測確認</strong>），使得「<code>2MK</code> 取消綠衝 → 輕拳 → 原地投」更易穩定進入投距。隆常以「連點三下輕攻擊接站立輕腳」壓制並試圖接第 4 下或轉進攻；若他後續出 7 幀或更慢的招式（如 8 幀蹲中腳 <code>2MK</code>），我方只要用 <strong>6 幀或更快的按鍵</strong>就能搶贏或形成交換賺傷。同樣地，防住 <code>5MP</code> 後雖然他理論上能用 4 幀輕拳設陷阱，但多數隆玩家仍想繼續接中攻擊，應勇於用 <strong>4 幀招式</strong>搶回回合。</li>
+<li>此外，隆的<strong>「站立輕腳（<code>5LK</code>）取消接波動拳（含重波動拳）」不是無縫真連段，中間存在 6 幀空檔</strong>；若看到對手愛用「站輕腳接波動拳」或「中腳接 OD 波掌擊」蹭動力量表，務必果斷出招打斷，別讓他白白消耗你的防禦槽。而隆的<strong>站重拳（<code>5HP</code>）取消必殺技</strong>時，除了取消重波掌擊（30F）與重上段足刀（27F）之間有空隙可按 DI 破防外，其餘多為連防或極小空隙（若隆持有 SA3 可反取消 SA3 破 DI，出 DI 前務必確認對手氣量）。</li>
+<li>若隆使出<strong>「生綠衝 <code>5HP</code> ＞ 取消綠衝 <code>6MP</code>（鎖骨碎擊）」</strong>，因 <code>5HP</code> 防禦硬直最長，只有<strong>最速 <code>4 幀</code> 搶招</strong>或<strong>無敵技</strong>能打斷（<code>5 幀</code> 普通摔會輸給打擊勝投，被 <code>5 幀</code> 搶招相殺隆仍可接連段；若我方處於燒盡狀態空隙更只剩 <strong><code>1 幀</code></strong>，僅能靠無敵技中斷）。</li>
+</ul>
+</li>
+<li><strong>防禦蹲中腳（<code>2MK</code>，發生 8 幀、被防 -6）與站重腳（<code>5HK</code>）的細節</strong>：<ul>
+<li>遇到隆愛踢蹲中腳，不需要全程一直死蹲，只要在<strong>他可能踢到的那一瞬間蹲下，接著立刻轉回蹲後退（拉後防）的切換節奏</strong>就好。注意他取消的招式（接重波動為真連防、接中足刀或重波掌擊則可找空隙反制）。</li>
+<li>隆的<strong>站重腳（<code>5HK</code>）</strong>以及部分上段踢技「<strong>蹲下就能完全閃過</strong>」，一旦蹲姿讓他的站重腳從頭頂揮空，就會露出大破綻，立刻順勢反擊即可。</li>
+</ul>
+</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>被隆壓進角落還亂按小技拼招：隆在角落吃了懲罰反擊或搭配<code>上突（後重拳 4HP）</code>與資源連段時傷害非常恐怖，隨便一波往往直接打掉 5,000 以上血量，沒把握時寧可防穩也不要亂賭。</li>
+</ul>
+<hr />
+<h2>四、上段足刀（236K）、龍捲旋風腳（214K）與極限（OD）昇龍的穩定確反</h2>
+<p>對戰隆時，「他放這招被我防住，到底能不能反擊？」看這張官方數據對照表就不會算錯：</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">隆的必殺技／指令</th>
+<th style="text-align: center;">發生</th>
+<th style="text-align: center;">被防幀數</th>
+<th style="text-align: left;">穩定確反與對應手段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">輕／中／重昇龍拳（<code>623P</code>）</td>
+<td style="text-align: center;">5 / 6 / 7</td>
+<td style="text-align: center;"><strong>-23 / -32 / -36</strong></td>
+<td style="text-align: left;">破綻極大，防住或閃過後直接前走打滿最痛懲罰反擊連段</td>
+</tr>
+<tr>
+<td style="text-align: left;">極限昇龍拳（OD，<code>623PP</code>）</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;"><strong>-40</strong></td>
+<td style="text-align: left;">第 1～8 幀完全無敵；防住後有高達 -40 幀破綻！想用 DI 確反時記得<strong>先微退半步再按 DI</strong>，避免穿過隆跑到另一側，或直接前走打滿懲罰反擊（+4 幀且傷害 120%）連段</td>
+</tr>
+<tr>
+<td style="text-align: left;">輕上段足刀（<code>236LK</code>）</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;"><strong>-11</strong></td>
+<td style="text-align: left;">破綻極大，直接用蹲重腳（大足）或重攻擊滿血確反</td>
+</tr>
+<tr>
+<td style="text-align: left;">中上段足刀（<code>236MK</code>）</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;"><strong>-8</strong></td>
+<td style="text-align: left;">「中攻擊 → 中足刀」<strong>非真連防</strong>（存在空隙），可完美撥擋或 DI 插入；雖然隆會盡量控距，但實戰仍常打太近，務必熟記自己角色近距 <code>-8</code> 的最痛確反（如肯可用 8 幀中攻擊）或用撥擋緩衝綠衝反搶</td>
+</tr>
+<tr>
+<td style="text-align: left;">重上段足刀（<code>236HK</code>）</td>
+<td style="text-align: center;"><strong>27</strong></td>
+<td style="text-align: center;"><strong>-3</strong></td>
+<td style="text-align: left;"><strong>不會被普通確反</strong>（會削約 1 格動力量表）；發生偏慢，重拳後出招可看動作按 DI，立回則比平時<strong>多退半步目視揮空打差返</strong>（改用中段判定強的中攻擊／拳系或上鉤拳系，勿用易被閃的掃腿）</td>
+</tr>
+<tr>
+<td style="text-align: left;">極限上段足刀（OD，<code>236KK</code>）</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;"><strong>-18</strong></td>
+<td style="text-align: left;">巨額破綻，直接前走重攻擊打滿懲罰反擊連段</td>
+</tr>
+<tr>
+<td style="text-align: left;">輕／中／重龍捲旋風腳（<code>214K</code>）</td>
+<td style="text-align: center;">12 / 14 / 16</td>
+<td style="text-align: center;"><strong>-15 / -13 / -13</strong></td>
+<td style="text-align: left;">一律改用<strong>站立防禦</strong>，看到隆<strong>落地瞬間</strong>再按攻擊鍵即可全強度穩穩確反！</td>
+</tr>
+<tr>
+<td style="text-align: left;">極限龍捲旋風腳（OD，<code>214KK</code>）</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;"><strong>-14</strong></td>
+<td style="text-align: left;">同樣改用<strong>站防</strong>看落地出招；因擊退距離較遠，記得選距離足夠的長招懲罰</td>
+</tr>
+<tr>
+<td style="text-align: left;">蹲重拳（<code>2HP</code>）</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;"><strong>-7</strong></td>
+<td style="text-align: left;">破綻明顯，貼近防住後可用 4～7 幀輕／中攻擊穩穩確反</td>
+</tr>
+<tr>
+<td style="text-align: left;">蹲重腳（<code>2HK</code>）</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;"><strong>-12</strong></td>
+<td style="text-align: left;">大多數距離可直接用蹲重腳掃倒懲罰並接綠衝浮空；僅在踢到最前端尖端時才改用站重拳去撈</td>
+</tr>
+<tr>
+<td style="text-align: left;">不破三連擊（<code>5MP~LK~HK</code>）／上段雙連擊（<code>5HP~HK</code>）</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>-8</strong>（收尾）</td>
+<td style="text-align: left;">目標連段收尾皆為 <strong>-8 幀</strong>，防到最後一段直接用中／輕攻擊確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA1 / SA2 / SA3</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: left;">SA1／SA2 防住後距離太遠時 DR 可能摸不到（<strong>對 SA2 真波掌擊若被迫猜時機防禦，改用 Parry 不會被推太遠，擋完可直接綠衝過去確反</strong>；SA2 蓄力版被防可用長距離突進技確反、無蓄力版原地重攻擊確反）；SA3 防住後原地重攻擊或 OD 技即可確反</td>
+</tr>
+</tbody>
+</table></div>
+<h3>實戰小提醒：立回中上段足刀的「撥擋＋緩衝綠衝」技巧</h3>
+<p>面對愛在立回中距離甩<code>中上段足刀（236MK）</code>的隆，可在先端距離<strong>看到隆有任何抬手起腳動作時按撥擋並預先緩衝動力箭步（綠衝）</strong>（同時應對波動拳與中足刀）。就算沒抓到完美撥擋或他沒出招，綠衝帶出的中攻擊大多也能打中硬直大的中足刀（<code>19 幀硬直</code>），實戰心態可設為「沒打到剛好變衝刺搶距離」。</p>
+<h3>對戰「現代操作隆（Modern Ryu）」必抓的三個破綻</h3>
+<p>排位遇到現代隆時，他雖具備一鍵昇龍對空與一鍵 SA 反制（手上有 SA3 時切忌在可見距離隨意放慢招或 DI），但操作機制也留下極明顯的立回弱點與送分確反點：</p>
+<ul>
+<li><strong>中距離牽制工具縮水</strong>：現代隆刪除了<strong>站中腳（<code>5MK</code>）</strong>與<strong>斧踢（<code>4HK</code>）</strong>，也無法單獨按出重上段足刀，手動龍捲則固定為中版，中距離地面搶點能力較經典隆弱，可更積極用長拳腳壓縮他的走位。</li>
+<li><strong>輔助輕連段（Assist Light）結尾 <code>-15 幀</code></strong>：該自動連段末尾固定接出輕龍捲旋風腳，看到他點小技轉出龍捲務必站防並打出最高傷滿額確反！</li>
+<li><strong>輔助重連段（Assist Heavy）與目標連段（<code>5HP~HK</code>）破綻</strong>：輔助重固定以 <strong>20 幀的 <code>6HP</code> 起手</strong>並自動接招，習慣節奏後容易在空隙用無敵技或 DI 穿斷；此外現代隆常以 <code>5HP~HK</code> 目標連段代替單發站重腳（<code>5HK</code>），第 2 段高踢只要蹲姿就能閃過，被防更達 <strong><code>-8 幀</code></strong>，防住或閃過後立刻給予重懲罰！</li>
+</ul>
+<hr />
+<h2>五、起身防禦：用「延遲解摔」破解點摔二擇</h2>
+<h3>情境：被隆打倒在地，他貼上來準備打「打擊」或「普通投」二擇</h3>
+<ul>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>場中（畫面中央）被普通投摔倒記得向後受身</strong>：全角色普通投為 <strong>5 幀發生</strong>；被一般投技擊倒時長按 2 個以上攻擊鍵使出<strong>向後受身（Back Rise）</strong>，起身會向後移動拉開距離，使隆的連續摔摸不到（僅剩打擊能重疊），此時保持<strong>蹲防</strong>即可大致化解後續壓起身。（注意：若吃到<strong>懲罰反擊投（2040 傷害）</strong>會轉為<strong>強制倒地（Hard Knockdown）</strong>，此時無法受身！）另外隆在中央前摔後因 DR 較慢，直接生 DR 壓進來時無法壓實摔技，面對生 DR 壓 <code>5HP</code> 或 <code>2MK</code> 時先「蹲防＋延遲拆摔」最穩（若常接打擊潰し可偶爾用 4 幀輕拳點他，不建議凹無敵技）；若改用蓄力波動（可用昇龍／突進技穿過，強波 J.Parry 後可用輕拳或大腳確反）或中足刀（可用 DI 反制持續重疊）壓起身則依況應對。</li>
+<li><strong>貼身壓制用延遲解摔（Delay Tech）與角落換邊後投</strong>：起身先拉蹲防擋住第一時間的壓起身打擊，<strong>慢個幾幀再按投鍵</strong>。如果對方沒有立刻出手，你甚至可以連做兩次節奏穩定的延遲解摔；若想改用<strong>模糊輕拳（Fuzzy LP）</strong>取代延遲解摔，按鍵時機須比延遲解摔<strong>再稍微早一點</strong>，否則仍會被抓到（同幀落地與 5 幀投相殺時，4 幀輕拳必贏並打出截擊）。另外注意隆在<strong>前摔後接站輕拳消耗幀數可取得 <code>+4</code> 幀</strong>，這時他想後走是退不開你的早拆（延遲解摔）的，可放心用延遲解摔應對；但也要小心隆在版邊前摔柔道時混入中段<strong>鎖骨碎擊（<code>6MP</code>，最速輸入於起身第 3 幀命中，除無敵技外不怕 4 幀搶點且命中 <code>+3</code> 幀可往前走 7 幀強行抓摔）</strong>。當我方被逼在角落時，成功按出<strong>後投（後＋LP＋LK）</strong>可以直接把隆甩進角落瞬間換邊脫困！</li>
+<li><strong>提防隆的「<code>5MP</code> 取消綠衝」、雙前衝與「空揮消幀持續中段」</strong>：隆在雙前衝後有 <code>+3</code> 打投擇，且壓起身若出「<code>5MP</code> ＞ 取消綠衝 ＞ <code>5MP</code>」全被防住，後續常切換為① 綠衝後直接摔、② 綠衝 <code>5MP</code> 後退打假壓（Shimmy）、③ <code>5MP</code> 直接接摔、④ 延遲 <code>5MP</code> 抓延遲拆投；另外<strong>重波掌擊（<code>214HP</code>，+2 幀）與電刃極限波掌擊（+4 幀）</strong>被防後剛好在投距內（一般 OD 版則會把人推太遠）。防禦中適時搭配動力反攻推開，或開 Parry 避開削條（但小心 Parry 中被投傷害接近兩倍且強制倒地）。特別留意：若隆在擊倒後故意原地<strong>空揮輕龍捲（<code>214LK</code>）或重上段足刀（<code>236HK</code>）</strong>，實為刻意消幀（Frame Kill），緊接著起身必定壓第 1 幀持續中段<strong>鎖骨碎擊（<code>6MP</code>）</strong>，看到這兩招空揮務必切換<strong>站防</strong>！</li>
+<li><strong>反制隆「投後／SA3／OD 昇龍後盲目生綠衝」與防範「OD 龍捲 → 蓄電刃」<code>+5</code> 幀陷阱</strong>：隆的生綠衝速度偏慢，在前後投（向後受身後）、<code>SA3／CA</code> 或 <code>OD 昇龍</code> 命中後若貪心直接開生綠衝想貼身壓起身，因距離拉開且前衝過程無法防禦，防守方起身果斷輸入<strong>無敵技（OD 無敵技或 SA1）</strong>極高機率確定截擊打康！反之，若隆在輕攻擊確認接<strong>OD 龍捲旋風腳（<code>214KK</code>）</strong>後立刻原地蓄<strong>電刃練氣（<code>22P</code>）</strong>，起身瞬間他剛好手握 <strong><code>+5 幀</code></strong> 貼身優勢並帶著電刃，切莫誤以為他在貪氣而亂搶招，應視為標準貼身打投真二擇穩健防守。</li>
+<li><strong>為什麼</strong>：<br />
+  如果隆打擊重疊，你的防禦會擋下來，這時解摔按不出來所以不會破防；如果他選擇直接投你，延遲的解摔剛好會把投拆掉。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>起身一瞬間就急著按解摔，會變成「猜對投才活、猜錯被原打擊或遲緩打擊打成截擊（Counter Hit，+2 幀）」或被對手後退騙解摔揮空打出懲罰反擊（Punish Counter，+4 幀），吃一整套角落大連段。</li>
+<li><strong>Burnout 時對「<code>2MK</code> → 弱波掌擊 → SA3」與足刀削血連段</strong>：隆在對手 Burnout 時的足刀削血連段極痛，一套可削掉 <strong>2,500 以上</strong>血量（黃血會被磨死），千萬別輕易進入 Burnout（取消足刀多數有空隙可用 4 幀搶招或後閃脫身）。當我方進入燒盡（Burnout）且隆握有 SA3 時，隆極常出 <code>2MK → 弱波掌擊 → SA3</code>，或不斷重複「<code>2LP</code> 取消輕波掌擊」穿插 EX／重版波掌擊與微前走造成巨額削血（若我方有 Super 氣條只能賭在 <code>2LP</code> 後空隙搶招突圍）；此時<strong>寧可放掉投技也要死守下段防禦</strong>，絕不輕易按 DI。反之若隆自己氣竭，他常會在 <code>5HP</code> 後預輸入 SA1 或用驢踢取消 SA3 反制 DI，也會用 <code>2MK</code> 取消輕波掌擊或跨逆向跳逃離角落，進攻時須提防。</li>
+</ul>
+<hr />
+<h2>六、各角色對戰隆的實戰小抄</h2>
+<ul>
+<li><strong>艾德（Ed）</strong>：這對局大約 5:5 五五開。中距離可以用<strong>念力閃刺拳（Psycho Flicker，236K）</strong>去抓隆伸出來的手部判定，立回上很好打點。</li>
+<li><strong>豪鬼（Akuma）</strong>：可用<code>蹲中拳（2MP）</code>去戳隆的輕拳；面對隆的撥擋動力箭步（生綠衝）壓制時，可以用 <strong>SA2 崩天劫火（214214P）</strong>反擊。</li>
+<li><strong>阿鬼（A.K.I.）</strong>：隆發波時用<strong>猛毒牙（Venomous Fang，2P~P）</strong>穿波懲罰；隆被壓或揮空時，可用<code>蹲重拳（2HP，命中擊倒）</code>或於懲罰反擊時機用<code>蹲重腳（2HK，強制浮空）</code>搶回節奏。</li>
+<li><strong>傑米（Jamie）</strong>：立回面對隆的強力波動拳幾乎沒有空檔直接用<code>魔身（22P）</code>喝酒，必須靠<code>流醉拳（Rekka）</code>或<code>掃倒（2HK）</code>命中確認優先取得第 1 杯酒，才能解鎖<strong>無影腳（<code>j.214K</code>，急降下踢）</strong>突破彈幕；另外注意綠衝重腳接<strong>張弓腳（<code>623K</code>）</strong>之後若直接連 <code>SA3 月牙叉砲（236236P）</code> 有時會揮空，改接 <strong>SA1 武麗禽（236236K）</strong>比較穩。</li>
+<li><strong>韓蛛俐（Juri）</strong>：缺少無敵直接穿過波動拳的突進技（<code>OD 歲破衝</code>與<code>風破刃</code>主要是消波而非像無敵突進穿過打人），面對隆的波陣會比較辛苦一點，更需要耐心靠動力撥擋往前走。</li>
+<li><strong>達爾西姆（Dhalsim）</strong>：善用<strong>瑜珈拱（Yoga Arch，236K）</strong>封鎖隆的跳入與進攻節奏。</li>
+<li><strong>肯（Ken）</strong>：全遊戲唯一能不耗氣直接用<strong>重昇龍拳（<code>623HP</code>，官方第 5～11 幀具飛行道具無敵）</strong>穿過隆輕波動拳破綻的角色；立回蹲在隆 <code>6HP</code> 射程外圍時既能威懾穿波，近身防住<code>中上段足刀（-8 幀）</code>也可用肯優秀的 <strong>8 幀站中腳（<code>5MK</code>）</strong>或 <code>2HK</code> 穩定確反帶入起身壓制。</li>
+<li><strong>拜森（M.Bison，常稱貝卡）</strong>：面對愛發波的隆可直接用 <strong>OD 念力粉碎擊（OD Psycho Crusher，第 13～31 幀飛行道具無敵）</strong>撞過去；逼得對手不敢亂發波後，再用對空、下中拳對轟或裝上<strong>念力地雷（Psycho Mine）</strong>把他逼入版邊。另外隆的蓄力版 <code>SA2</code> 被防禦後，可直接用雙膝壓（剪腳）穩穩確反。</li>
+<li><strong>泰瑞（Terry）</strong>：面對隆近中距離的<code>輕／中上段足刀（-11 / -8 幀）</code>，除非極限先端，防住後幾乎都能穩定用泰瑞的<strong>蹲中腳（<code>2MK</code>）</strong>起手打滿確反連段；若隆在投擲或 <code>OD 昇龍</code> 命中後盲目開生綠衝壓起身，泰瑞起身可直接凹 <strong>SA1／無敵技</strong>截擊反打。</li>
+<li><strong>拉希德（Rashid）</strong>：對戰隆時須控管好動力量表避免陷入燒盡被波掌擊與足刀連攜瘋狂削血；立回可運用旋風氣流與 <strong>SA2「荒漠風暴（<code>214214P</code>）」</strong>壓縮隆的發波節奏，迫使隆在版邊承受混戰壓力。</li>
+<li><strong>蓋爾（Guile，常稱凱爾）</strong>：善用遠距離<strong>音速爆擊（Sonic Boom，[4]6P）</strong>與防空控制節奏；隆需用到重昇龍拳才能打到較遠距離的跳入，因此蓋爾在更遠距離可更積極前跳施壓。</li>
+<li><strong>布蘭卡（Blanka）</strong>：除了可以用<strong>膽小趴地（Coward Crouch，2P）</strong>低姿勢閃避隆的上段足刀，善用貼臉、跳躍、指令投與<strong>旋轉突擊（[4]6P）／空中滾擊（j.[4]6P）</strong>也很容易突破隆的遠距牽制。</li>
+<li><strong>英格麗特（Ingrid）</strong>：可以用假連段或輕腳接<strong>太陽射擊（Sun Shot）／太陽瞬移（Vanishing Sun）</strong>後移擾亂節奏，也有 <strong>SA3 宇宙射線（Cosmic Ray）</strong>可以拿來反制波陣與壓線。</li>
+</ul>
+<hr />
+<h2>七、實戰情境與版本平衡調整動態</h2>
 <ol>
-<li><strong>拿到血量領先後的進攻或保守流派選擇</strong>：</li>
-<li><strong>穩健防守流</strong>：認為拿到血量優勢後不需主動硬闖沙加特的長拳腳防線，只需退開距離「原地蹲躲上段猛虎波、防住下段猛虎波」，逼移動緩慢的沙加特自己主動走上來或冒險飛猛虎膝，再抓他破綻。</li>
-<li><strong>主動壓迫流</strong>：認為若完全放任沙加特在外圍累積動力量表與超必殺槽，一旦被他抓到一次機會帶入角落，高單發火力很容易直接翻盤，因此主張維持中近距離壓迫、不讓他舒服控場。實戰中可依自身角色機動性與剩餘時間靈活切換。</li>
-<li><strong>看到動力箭步（綠衝）才按動力反攻（Drive Reversal）的時機差異</strong>：</li>
-<li>若沙加特是從中距離「一般技取消動力箭步（Cancel DR）」，因有畫面凍結與衝刺過程，看到綠光後立刻輸入 <code>6HP+HK</code> 完全來得及把他的後續攻擊彈開；但若是極近距離的「生動力箭步（Parry DR）」接快招或停下誘騙，太慢按可能會被他防住（被防 <strong>-6 幀</strong>會吃確反），因此對付生綠衝建議提早反應或搭配防禦切換。</li>
+<li><strong>無電刃重波掌擊（30 幀）vs 電刃／OD 波掌擊（20／18 幀）的 DI 風險</strong>：無電刃的<code>重波掌擊（214HP）</code>發生長達 30 幀，通常技取消出來時很有機會看動作按動力衝擊（DI）或動力反攻打斷；但一旦隆身上蓄有<code>電刃練氣</code>，<code>電刃波掌擊</code>發生會縮短至 <strong>20 幀</strong>（OD 版 <strong>18 幀</strong>），若無法確認對手是不是要出無電刃重版，千萬別反射性按 DI 賭命，乖乖蹲防或抓完美撥擋最穩。</li>
+<li><strong>隆的安全跳（+41～+45 幀）與角落龍捲設置</strong>：隆主要有三種常見的<strong>安全跳（Safe Jump）</strong>起手：① <strong>輕上段足刀（輕驢踢）命中後</strong>、② <strong>角落 OD 龍捲旋風腳接輕波掌擊後</strong>、③ <strong>中距離 OD 上段足刀命中後</strong>（常見前置為輕攻擊接掃腿）；看到這些招式命中時就要準備防禦安全跳。防禦安全跳不一定每次都要賭完美撥擋（容易被空跳摔騙到），最穩健的做法是先防禦並配合<strong>延遲解摔（Delay Tech）</strong>；而在場中遇到一般非懲罰反擊的普通投或部分中輕型龍捲旋風腳擊倒時，務必長按兩顆攻擊鍵<strong>向後受身</strong>拉開距離，破壞隆的連續摔與安全跳節奏。另外，隆在角落常使用<strong>「中版龍捲旋風腳接波動拳」</strong>的設置，這套會讓他取得 <strong><code>+3 幀</code></strong> 的持續壓制（命中還能接重拳連段）；破解方法是刻意練習對這顆波動拳按<strong>完美撥擋（Perfect Parry）</strong>，成功後即可反擊並趁機脫離角落。</li>
+<li><strong>波動拳距離補正與中上段足刀先端體感</strong>：隆波動拳的 -5 / -7 / -9 幀為貼身基準，實戰於中遠距離時會因飛行時間抵銷隆的硬直；同樣地，<code>中上段足刀（236MK，-8 幀）</code>在極限先端被防時擊退較大，手短角色在該距離不一定摸得到確反，需依自身角色的長手招式彈性切換「撥擋緩衝綠衝」、「後退差返」或「直接確反」。</li>
+<li><strong>地面與空中龍捲旋風腳的防範細節</strong>：地面版<code>龍捲旋風腳（214K）</code>在《快打旋風 6》中<strong>並無飛行道具無敵</strong>（隆需靠<code>電刃練氣（22P）</code>蓄氣瞬間或<code>重波掌擊（214HP）</code>來抵銷普通飛道），別因舊代印象而在遠距不敢發波牽制；但部分隆玩家會用<strong>空中龍捲旋風腳</strong>把對手的必殺對空技「釣到揮空」甚至換邊逃出角落（對<strong>傑米、春麗、韓蛛俐、本田、迪傑與沙加特</strong>特別有效），對空時若看到隆跳入角度怪異要先確認再按必殺對空。</li>
+<li><strong>對局評價流派差異</strong>：部分實戰派高手認為強化後的<code>重上段足刀（236HK，-3）</code>與<code>鳩尾碎擊（6HP，+3）</code>搭配動力箭步壓迫極具威脅，但也有玩家認為只要守穩 4 幀搶斷（對 6HP → 2MK）、站防龍捲與遠距差返，隆依然必須老實立回；對策重點請依自己使用角色的距離工具靈活調整。</li>
+<li><strong>S4 近期平衡調整動態（S4 調整，建議以訓練模式實測確認）</strong>：<ul>
+<li><strong>近身推開縮短、零綠衝起身壓制變強</strong>：S4 縮減了<code>鳩尾碎擊（6HP）</code>與輕拳（<code>5LP</code>/<code>2LP</code>）被防的推開距離，近距防住後隆更容易直接進入普通投射程；同時<code>旋風腳（6HK）接龍捲旋風腳（214K）</code>及空中龍捲的擊退／吹飛距離縮短，隆命中後不需花綠衝也能走／衝上來展開起身壓制，被踢飛後勿大意。</li>
+<li><strong>角落 <code>5HP~HK</code> 浮空優化與系統中段統一調整</strong>：角落<code>上段雙連擊（5HP~HK）</code>浮空軌跡改善後，隆在版邊確反或打康能 0 氣直接追接中／OD 昇龍，角落對戰更須保持蹲防、避免誤觸高傷害破綻；另一方面，系統面已將一般中段統一調為被防 <strong>-3 幀</strong>、綠衝中段統一調降為被防 <strong>+1 幀</strong>，並提供<strong>起身 3 幀指令緩衝</strong>，大幅提升防守方起身無敵技與防禦反應的穩定度。</li>
+</ul>
+</li>
 </ol>
+<h3>對戰隆的訓練模式實戰練習菜單</h3>
+<ul>
+<li><strong>4 軌相同起手隨機錄影法（練對空、防 <code>2MK</code> 綠衝與波動反射）</strong>：不要只讓假人單純跳入。將隆的 4 軌錄影開頭全部錄成「前後微步＋空揮輕拳」，再各自隨機接 ① 波動拳（練撥擋前走或 JPR）、② 前跳攻擊（練穩定對空）、③ <code>2MK</code> 取消綠衝（練下段防禦接延遲解摔）、④ 生綠衝前撲（練中近距截擊），開啟隨機播放後再切換站位應對，才能練出不靠猜測的實戰肌肉記憶。</li>
+<li><strong><code>6HP</code> 三擇與足刀／波掌確反專項測距</strong>：另外錄製隆「近距 <code>6HP</code> 後接最速 <code>2LP</code>／前走摔／退步誘拆」練習微延遲後跳與延遲解摔；並逐一錄製<code>輕上段足刀（-11F）</code>、<code>中上段足刀（-8F）</code>與<code>中波掌擊（-6F）</code>，實測自己愛用角色在不同距離下最遠能命中的確反連段。</li>
+</ul>
 <hr />
 <h2>相關影片實戰手冊</h2>
 <p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
 <ul>
-<li><a class="xref" href="../m/083.html">083 TOP 職業選手角色對策大公開</a> — 說明面對沙加特「拉開距離等待」的立回方針、下段波固定彈速完美撥擋、<code>5MP → 2MP</code> 偷幀破綻與 SA 後起身蹲搶細節。</li>
-<li><a class="xref" href="../m/115.html">115 全角色關鍵死穴與速效對策寶典</a> — 精煉整理蹲躲上波逼近大足確反、防 <code>2MK</code> 預置後跳躲猛虎膝與應對 <code>5MP</code> 削氣連攜。</li>
-<li><a class="xref" href="../m/116.html">116 沙加特核心對策與跨角色通用破綻</a> — 深入拆解 <code>2MP</code> 取消綠衝時看綠光按動力反攻（Drive Reversal）打懲罰反擊的資源套利法則。</li>
-<li><a class="xref" href="../m/148.html">148 沙加特高低虎波與虎膝核心對策</a> — 逐秒示範防住猛虎連結初段後用 <code>4F</code> 搶招、DI 截殺與抓完美撥擋的博弈期望值。</li>
-<li><a class="xref" href="../m/999.html">999 快打旋風 6 沙加特對策：如何擊敗沙加特</a> — 解析為何別對上波按撥擋、聽語音辨識輕／中猛虎膝投技距離，以及延遲蹲輕拳破解猛虎連結。</li>
-<li><a class="xref" href="../m/1151.html">1151 快打旋風6沙加特對策：教你如何擊敗沙加特</a> — 整理近／中／遠／角落四種距離帶走位、後衝閃猛虎膝與雙方燒盡時的保命處理。</li>
-<li><a class="xref" href="../m/1302.html">1302 【快打6】13分鐘看懂沙加特對策【拜森視角】</a> — 細緻拆解各強度猛虎連結與燒盡防虎膝的站防反制，以及維加滑行踢穿波對位。</li>
-<li><a class="xref" href="../m/1366.html">1366 沙加特的擊敗方法</a> — 整理遠／中／近三段距離應對猛虎膝的手段分配，以及防完第 2 下 <code>5MP</code> 後的後跳與搶招判斷。</li>
-<li><a class="xref" href="../m/1957.html">1957 快打6 沙加特對策篇：讓猛虎發威變成小貓咪！高低波威脅全破解</a> — 補充昇龍與 <code>5HP~K</code> 結尾後接猛虎膝壓起身的拆解，以及各角色打掉猛虎膝的拳腳範例。</li>
-<li><a class="xref" href="../m/2035.html">2035 最新版沙加特徹底對策：害怕沙加特的玩家必看！步法、老虎連擊、立中P及立回徹底解說</a> — 詳解 <code>5MP</code> 相打機制、防完兩發 <code>5MP</code> 後退拉開以及 SA3 後起身蹲攻破解 <code>6HK</code> 的實戰細節。</li>
-<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a> — 說明 S4 對沙加特 <code>2MK</code> 揮空受擊框、<code>2MP</code> 連段衰減、<code>5LK</code> 與猛虎威擊的調整重點。</li>
-<li><a class="xref" href="../m/2076.html">2076 快打旋風 6 S4 8 月更新全角色平衡調整詳解</a> — 整理 S4 八月更新中沙加特 <code>5MK</code>、<code>2MP</code> 傷害修正與氣功安全度的改動方向。</li>
-</ul><nav class="pager"><a href="c86.html">← C86 拉希德對策</a><a href="../index.html">返回總覽目錄</a><a href="c88.html">C88 泰瑞對策 →</a></nav>
+<li><a class="xref" href="../m/292.html">292 新手應援：隆對策完全版 Year 4 新版角色應對</a> — 解析 Year 4 鳩尾碎擊與輕拳防禦推開距離縮小後的近身三擇、旋風腳接龍捲無綠衝起身壓制及足刀／波掌確反距離判斷。</li>
+<li><a class="xref" href="../m/052.html">052 Capcom 官方 2026 年 8 月 Year 4 隆最新平衡調整全面解析</a> — 整理 Year 4 隆的核心改動（<code>6HP</code> 擊退縮小、空中龍捲吹飛縮短與版邊上段雙連擊 0 氣接昇龍）與實戰定位變化。</li>
+<li><a class="xref" href="../m/280.html">280 SF6 隆的應對與打法攻略</a> — 拆解各強度波掌擊的動力反攻／<code>2MK</code> 模糊防禦解法、無電刃重波掌擊 DI 穿斷時機，以及對常見前進技的垂直跳對策。</li>
+<li><a class="xref" href="../m/310.html">310 Iori Channel：快打 6 講座，傳奇玩家教你徹底對策隆</a> — 講解保持在 <code>6HP</code> 外圍的立回站位、「JPR vs 輕波掌假動作」的期望值博弈，以及投後向後受身接無敵技反制的細節。</li>
+<li><a class="xref" href="../m/311.html">311 Holosoku：快打 6 泰瑞玩家的隆對策總結與確反教學</a> — 以泰瑞視角示範 <code>2MK</code> 確反足刀、<code>5HP</code> 取消非連防 DI 破綻，以及識破空揮輕龍捲／重足刀的持續中段消幀（Frame Kill）。</li>
+<li><a class="xref" href="../m/312.html">312 ACQUA：快打 6 隆對策，給為飛道具苦惱的人的建議</a> — 實戰拆解如何透過「完美撥擋接綠衝（JPR）」主動突破隆的波動拳封鎖並直接轉換近身壓制。</li>
+<li><a class="xref" href="../m/315.html">315 Uryo：重新對策使用率第一名的隆，攻略關鍵在於超必殺撞擊應用</a> — 傳授面對波動拳與輕波掌假動作混用時的「模糊輸入（Option Select）」自動截斷技巧。</li>
+<li><a class="xref" href="../m/295.html">295 學習基礎，狩獵隆！必學對策指南</a> — 對比經典隆與現代操作隆的招式差異，整理現代輔助連段（<code>-15F</code>／<code>20F 6HP</code>）與目標連段（<code>-8F</code>）的送分破綻。</li>
+<li><a class="xref" href="../m/732.html">732 快打 6：完美パリィ（正逆擇）後的無敵時間解說</a> — 以幀數條實測解釋精準防禦成立後的 5 幀完全無敵為何能讓隆重波掌擊第 2 段判定揮空。</li>
+<li><a class="xref" href="../m/1658.html">1658 立川教你3個對策輕鬆戰勝道服角！簡單實用的道服角色應對教學</a> — 說明如何盯著隆的低動力槽場中盲凹 DI、保留資源穿波與血量領先時的穩健拉扯思維。</li>
+<li><a class="xref" href="../m/1773.html">1773 練習對空、確反等的最佳方法！【傑米教學】 — 快打旋風6</a> — 示範以隆為假人的「4 軌相同起手隨機錄影法」，練出對空、防 <code>2MK</code> 綠衝與波動應對的實戰反射。</li>
+</ul><nav class="pager"><a href="c86.html">← C86 拉希德（Rashid）對策</a><a href="../index.html">返回總覽目錄</a><a href="c88.html">C88 沙加特（Sagat）對策 →</a></nav>
     </section>
   </main>
 </div>

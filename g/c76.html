@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>傑米對策攻略｜快打旋風 6 實戰指南</title>
+<title>JP 對策｜快打旋風 6 實戰指南</title>
 <link rel="stylesheet" href="../style.css">
 <script>try{var t=localStorage.getItem('sf6-guides-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
@@ -19,344 +19,247 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C76 Jamie（jamie） 對策</div><header class="ph"><span class="pnum">C76</span><h1>傑米對策攻略</h1></header><p>每次對上傑米（Jamie），只要讓他喝了幾杯酒就開始被連段、流醉拳派生與指令投輪流轟炸，完全不知道什麼時候該搶、什麼時候該防嗎？這篇實戰指南依據 Capcom 最新官方幀數與系統規則，幫你在實戰中徹底看懂傑米的「醉意（酒量）」系統、抓準他招式收招的確反空檔，不再被他的突進與近身壓制牽著鼻子走！</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / 角色對策（C60–C91）</div><header class="ph"><span class="pnum">C76</span><h1>JP 對策</h1></header><p>遇到會一直丟彈幕、擺設置、放空間門，還會用當身技<strong>失憶（Amnesia，22K）</strong>跟二級超必殺<strong>拉夫舒克（Lovushka，SA2）</strong>把你關在全螢幕的遠程牽制型角色（以 JP 為代表），是不是覺得連靠近摸他一下都好難？這篇指南依據官方最新幀數與實戰對策，整理了從全螢幕突破彈幕、應對空間門與設置，到破解當身、燒盡陷阱與 S4 版本調整的完整思路，特別適合每次對上遠距離角色就急躁衝過去送頭的玩家。</p>
 <blockquote>
 <p><strong>⚡ 一分鐘懶人包</strong><br />
-1. <strong>核心心態只有三個</strong>：不讓他免費喝酒、被喝了也別慌而無腦亂衝、站在中距離（他 <code>5MK</code> 略外側）蹲防，引他主動出突進技或揮空再反打。<br />
-2. <strong>被醉疾步（推掌）或必殺技打倒，記得「原地受身」</strong>：千萬別習慣性按向後受身（後翻），否則拉開整畫面距離會讓傑米直接安全喝下一到兩杯酒！<br />
-3. <strong>綠衝站重拳（<code>DR 5HP</code>）防住後別慌</strong>：<code>5HP</code> 單發被防 <code>-3</code> 幀，搭配綠衝（<code>+4</code> 幀）被防為傑米 <strong><code>+1</code> 幀有利</strong>；但它不是投技且會推開至投距外，防住後直接<strong>「往後走一小步」</strong>就能同時防住他的 4 幀輕拳並讓他的前走摔揮空！<br />
-4. <strong>醉意 Lv3 起跳嚴防「點辰（<code>63214K</code>，指令投）」</strong>：看到他頭髮散開（Lv3）就代表解鎖了 8 幀指令投，血量進入斬殺線時他常會用綠衝或連段中途停手（補正切）偷抓，吃連段時可養成「按住上」自動跳逃的保命習慣。</p>
+1. <strong>最大敵人是「自己急躁」</strong>：被飛行道具打中幾發不致命，用血量與防禦慢慢換取前進空間，推進至 2.5 身位內並把他逼到角落就是勝利。<br />
+2. <strong>別看到他抬手就按撥擋</strong>：JP 很愛用<strong>拐袋魔佯攻（236[K]，假動作）</strong>騙你按動力撥擋，再立刻瞬移過來摔你或直接用遠距指令投<strong>擁抱（214K）</strong>抓你；請等暗影快飛到身邊再決定要不要撥擋。<br />
+3. <strong>遇到空間門（出發，214P），絕對別站在正下方，也別後滾</strong>：站在空間門的「前方或後方」，看到他發動<strong>出發-窗口（214P~214LP/MP，瞬移）</strong>出現紫光與轉杖預兆時（第 26 幀起為空中狀態、第 31 幀才可出招），直接打對空或用最速站輕拳（<code>5LP</code>）高打點點落！<br />
+4. <strong>對付「極限技版失憶（22KK，1 幀當身）」與「SA2 拉夫舒克」</strong>：壓起身<strong>務必用輕攻擊（如 4 幀蹲輕拳）重疊</strong>、微後退騙招（退康）或垂直空跳，切勿無腦壓中重攻擊或直接投（唯獨 JP 剩 2 格氣以下不敢凹時可大膽壓投）；遇到 SA2 拉夫舒克記住固定順序<strong>「中段 → 上段 → 下段 → 中段」</strong>，還沒貼身時直接綠衝或跳走，被貼身時善用撥擋或抓空隙反制。</p>
 </blockquote>
 <hr />
-<h2>一、打傑米的核心心態：別急著硬衝，引他過來</h2>
-<p>對付傑米最忌諱的事情就是「因為怕他喝酒，整場一直盲目往前衝」。你越急著貼近，就越容易撞進他的 <code>5HP</code>（5 幀三段掌）、<code>2MP</code>（6 幀無受擊框攔截）或 <code>5MK</code>（9 幀後縮中腳）裡，反而送他更多連段與免費喝酒的機會。</p>
+<h2>一、心態與距離管理：別在遠距離跟他比，但也不必無腦硬衝</h2>
+<p>面對遠程牽制型角色，<strong>最忌諱「急躁」</strong>。JP 獲勝的最大來源往往不是精妙的立回，而是對手急躁送出的「廉價傷害」（如無意吃到 <code>2MK</code> 接空間門爆破帶入大連段）。慢慢耗時間本來就是他的強項，你越急著前衝或硬跳，就越容易被他早已架好的對空或設置打飛。</p>
+<h3>1. 用血量換空間，變化推進節奏</h3>
 <ul>
-<li><strong>穩住三個意識</strong>：不讓他免費偷喝、被他連段喝了也不慌、不陪他純龜著耗動力量表。</li>
-<li><strong>黃金站位：卡在「<code>5MK</code> 剛好打不到的距離」蹲防</strong>：傑米近身戰極強，但中遠距離缺乏飛行道具。與其把方向鍵一直往前推，不如死守在他 <code>5MK</code> 揮空的極限外側「邊走邊蹲防」，既防住他的蹲中腳（<code>2MK</code>）、蹲重腳（<code>2HK</code>）與弱醉疾步（<code>214LP</code>），又能迫使急著想喝酒的傑米自己冒險前衝或出突進技送破綻。</li>
-<li><strong>讓傑米主動來攻，善用垂直跳反制突進</strong>：與其自己硬衝，不如用飛行道具或中距離假動作逼他急躁；當預判他想開生綠衝、出醉疾步（<code>214P</code>）或揮 <code>5HK</code> 時，中遠距離置放<strong>垂直跳</strong>往往能一次閃過並落下打滿懲罰反擊連段。</li>
-<li><strong>別在中近距離放任他偷喝</strong>：傑米原地輸入「魔身（<code>22P</code>）」喝酒總長為 <strong>50 幀</strong>（第 49 幀升 1 級醉意）。只有在畫面最遠端時他裸喝才算安全；只要他在畫面四分之三以內的距離敢裸按 <code>22P</code>，直接用快速突進技、生綠衝重攻擊或超必殺技就能直接打斷並懲罰他！</li>
+<li><strong>血量也是資源</strong>：在全螢幕距離被幾發地刺或飛行道具打到（單發 800～1000）不會馬上輸，必要時可以用防禦或小失誤換取往前走的空間，只要把他一步步逼進角落，他的遠距離優勢就會大幅縮水。</li>
+<li><strong>前進方式要混著用</strong>：只靠走路會被他用長距離招式戳倒。請交替使用「走兩步蹲防 → 前墊步 → 動力箭步（綠衝）→ 抓時機跳入」，讓他猜不到你什麼時候要進來。</li>
+<li><strong>開局被推開別慌，被擊倒多用「原地起身」</strong>：如果不小心吃了一發<strong>極限技版風神（236PP）</strong>或飛行道具被推遠，穩住心態走回來補距離就好；偶爾開局前跳雖然有風險，但就算被對空打下來，落點也會比開場時更靠近他。另外對戰像 JP 這種很難近身的角色時，被擊倒可優先考慮<strong>原地起身</strong>，才不會用後受身自己拉開距離、白白替自己增加近身難度。</li>
 </ul>
-<hr />
-<h2>二、看懂「醉意（酒量）」系統：每個段位該防什麼？</h2>
-<p>傑米的醉意分成 0 到 4 級，喝上去後就會維持到該回合結束（只有下回合才會重置為 0）。醉意上升只有兩個途徑：<strong>連段／投技收尾派生喝</strong>（難以阻止），以及<strong>立回找空隙偷喝</strong>（我們要全力阻止的）。</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th style="text-align: center;">醉意等級</th>
-<th style="text-align: left;">官方傷害倍率與解鎖能力變化</th>
-<th style="text-align: left;">實戰應對重點</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: center;"><strong>Lv0（0 杯）</strong></td>
-<td style="text-align: left;"><strong>傷害 90%</strong>；無目標連段、無空中無影腳，是最弱狀態。</td>
-<td style="text-align: left;">盡量把局面拖在 Lv0；注意他常會用極限技版醉疾步（<code>214PP</code>，OD 推掌）搶喝，且起身被壓制時極高機率凹 OD 張弓腳（<code>623KK</code>）賭翻盤。</td>
-</tr>
-<tr>
-<td style="text-align: center;"><strong>Lv1（1 杯）</strong></td>
-<td style="text-align: left;"><strong>傷害 95%</strong>；解鎖輕攻擊目標連段「銳鐘打（<code>5LP &gt; 5LK &gt; 5MP</code>）」與空中急降下踢「無影腳（<code>j.214K</code>）」。</td>
-<td style="text-align: left;">近身被點到輕拳就會被確認連段並再喝一杯；看到他前跳在半空中停頓踢下（無影腳），有昇龍的角色可準備對空，或站防高打點後反擊。</td>
-</tr>
-<tr>
-<td style="text-align: center;"><strong>Lv2（2 杯）</strong></td>
-<td style="text-align: left;"><strong>傷害 100%（回復標準火力）</strong>；解鎖穿波技「爆迴（<code>236K</code>）」與中段連段「圓月腳（<code>6MK &gt; MK &gt; P</code>）」。</td>
-<td style="text-align: left;"><strong>飛行道具與下段防禦注意！</strong> 切勿在中距離規律發波以免吃爆迴（第 3～24/33 幀對波無敵）穿波大傷；同時 Lv2 後 <code>6MK</code> 前進距離暴增，遠距也須開始留意站防。</td>
-</tr>
-<tr>
-<td style="text-align: center;"><strong>Lv3（3 杯）</strong></td>
-<td style="text-align: left;"><strong>傷害 105%</strong>；解鎖 8 幀指令投「點辰（<code>63214K</code>）」與重目標連段「酩酊襲（<code>4HP &gt; HP &gt; HK</code>）」。</td>
-<td style="text-align: left;"><strong>防禦風險劇增！</strong> 他在綠衝或壓起身取得 <code>+5</code>～<code>+7</code> 幀時，普通防禦與延遲解摔都會被「點辰」抓死，必須適時穿插垂直跳、後墊步或無敵技（S4 起角落吃酩酊襲更會撞牆）。</td>
-</tr>
-<tr>
-<td style="text-align: center;"><strong>Lv4（4 杯）</strong></td>
-<td style="text-align: left;"><strong>傷害 110%（頭髮完全散開！）</strong>；流醉拳第 1 段變雙掌（被防 <code>-3</code> 安全），解鎖「疾步仙掌（<code>214P~6P</code>）」與「亂醉旋（<code>6HK &gt; 4HK &gt; P</code>）」，喝酒改為回 1 格動力量表。</td>
-<td style="text-align: left;">目標是在他升到 Lv4 前分出勝負；注意他從 Lv3 升 Lv4 的瞬間會有升級演出凍結紅利，在角落千萬別亂搶，且擋住 Lv4 流醉拳第一段不再有確反！</td>
-</tr>
-</tbody>
-</table></div>
-<blockquote>
-<p>💡 <strong>特別注意「燒盡（Burnout）」狀態</strong>：傑米醉意越高，連段與削動力能力越恐怖（且燒盡下防禦所有攻擊都會額外承受 <code>+4</code> 幀不利，連原本 <code>-6</code> 的普通流醉拳都會變成 <code>-2</code> 安全）；對戰中一定要管好動力量表。</p>
-</blockquote>
-<hr />
-<h2>三、開場怎麼應對？別用向後受身送他喝酒！</h2>
-<p>很多玩家開場不到五秒就莫名其妙讓傑米喝到 2 杯，問題通常出在「受身方向」與「對醉疾步（推掌）的處理」：</p>
-<ol>
-<li><strong>被打倒時一律優先「原地受身」，防誤出後翻的操作技巧</strong>：
+<h3>2. 黃金交戰區：中距離、「死角距離」與空跳誘騙</h3>
 <ul>
-<li>傑米常在開局直接突進打醉疾步（<code>214P</code>）。如果不幸被打中倒地，<strong>千萬不要按向後受身（後翻）！</strong> 向後受身拉開距離只會讓他在遠處安穩再喝第 2 杯；請改用<strong>原地受身</strong>，起身後直接往前走或生綠衝施壓，才能阻止他連續免費喝酒。</li>
-<li><strong>操作細節防誤觸</strong>：被 OD 醉疾步打倒想在起身第一時間開生綠衝抓他偷喝第 2 杯時，若急著「先按住 Parry 再輸入前前」很容易誤判成向後受身！正確輸入順序為<strong>「前、Parry、前」</strong>（或確認角色已原地站起再按 <code>66</code>），才能穩定貼臉打斷他。</li>
-</ul>
-</li>
-<li><strong>開場遇見「極限技版醉疾步（<code>214PP</code>，OD 推掌）」</strong>：
+<li><strong>進入約 2.5 身位就是 JP 射擊模式的死穴</strong>：JP 在全螢幕很強，但進入約 2.5 身位的中距離後，最快暗影（輕拐袋魔，22 幀發生、總長 50 幀）與地刺（戰神，22 幀發生、總長 55 幀）的前搖都來不及逃過前跳或生綠衝突襲，遠距射擊頻率會驟降，被迫與你打並不算特別擅長的地面拳腳戰。</li>
+<li><strong>待在他的「死角距離」</strong>：找到他大部分普通拳腳（如站中拳 5MP、蹲中腳 2MK）剛好打不到你的位置待機。在這裡你會有足夠時間反應他的跳開、動力箭步或施法動作，但<strong>千萬別在這個距離隨便按動力衝擊（DI）</strong>，他一直在等你的大破綻。</li>
+<li><strong>中距離「空跳」誘騙 <code>2HP</code> 揮空與逆向跳壓制</strong>：JP 沒有無敵昇龍，最依賴的對空技<strong>蹲重拳（<code>2HP</code>，9 幀）雖然對空好用，但橫向判定極短</strong>。在 <code>2HP</code> 剛好搆不到的中距離刻意前跳不出招（「空跳」），或是壓 JP 起身打完兩下小技後原地垂直空跳，極易誘騙 JP 下意識按 <code>2HP</code> 揮空或按出撥擋，落地直接打出 Punish Counter 最大連段！此外，近身點兩下輕攻擊未破防時，也可直接起跳打頭頂逆向跳（Cross-up），JP 極難用 <code>2HP</code> 攔截。</li>
+<li><strong>立回移動可稍微大膽晃動與開局警戒</strong>：很多 JP 喜歡在開局直接揮長拳腳（如站重腳 <code>5HK</code> 被防還是 JP +2 幀有利，4 幀搶招也打不贏），開局務必先保持警戒。JP 的<strong>蹲中腳（2MK，9 幀）無法取消動力箭步（綠衝）</strong>，因此立回走位時不必像對付道服系「中足綠衝角」那樣全程緊繃死守蹲防，可以更積極地前後晃動找差合機會（尤其改版後 JP 的蹲中拳、蹲中腳與蹲重腳揮空受擊框變大）；若對方一直用下中腳磨蹭，也可偶爾用 Parry 賭精準防禦，有飛行道具的角色亦可適當對波牽制（地刺在立回較少突然出現，多用於連段收尾或壓起身，對策優先度可往後擺）。</li>
+<li><strong>被 <code>2MK</code> 普通命中（JP <code>+3</code>）後的破解</strong>：JP 的 <code>2MK</code> 判定長且被防 <code>-3</code>，萬一不小心被普通命中（JP <code>+3</code>），很多 JP 會習慣再連踢第二發 <code>2MK</code>（9 幀，中間有 <strong>6 幀空隙</strong>）或接 <code>5HP</code>（12 幀，中間有 <strong>9 幀空隙</strong>）取消拐袋魔。此時防守方可用 <strong>4～5 幀輕攻擊搶斷</strong>，甚至直接<strong>前跳</strong>越過後續 <code>5HP → 拐袋魔</code> 打逆向（注意：若 <code>2MK</code> 為截擊 CH <code>+5</code>，則不可亂搶或前跳）；若抓到對手連踢 <code>2MK</code> 的節奏，也可果斷使用後墊步（Backdash）拉開再伸腿差合。</li>
+<li><strong>動力量表別揮霍過頭</strong>：平時有 5 格以上動力槽可以積極壓制，但對陣 JP（或蓋爾）這類容易把你壓到難以回氣的遠程角時，務必適度保留餘裕，絕對避免陷入燒盡（Burnout）。</li>
+<li><strong>認清他唯一被防有利的普通技與確反點</strong>：
 <ul>
-<li>傑米很愛在開局直接交兩格氣打 OD 醉疾步（發生 20 幀），一旦打中就能趁你滾地時直接連喝兩杯升上 Lv2！</li>
-<li><strong>防住後傑米為 <code>-1</code> 幀（我方 <code>+1</code> 幀有利）</strong>：但<strong>防住後千萬別無腦點短輕拳！</strong> 因為防禦擊退距離會讓你的短輕拳揮空，反而走進他的 <strong>5 幀站重拳（<code>5HP</code>）</strong> 或 <strong>6 幀蹲中拳（<code>2MP</code>）</strong> 距離陷阱裡被打回頭。</li>
-<li><strong>四種正確應對</strong>：中距離預判垂直跳閃過接大確反、後退拉開讓他揮空、看準他固定 20 幀的突進節奏按<strong>完美撥擋（Perfect Parry）</strong>、或在他貼身 <code>-1</code> 幀時用射程夠長的 4 幀蹲輕拳搶回主動權。</li>
-</ul>
-</li>
-<li><strong>壓起身時警戒 Lv0 傑米「高機率凹 OD 張弓腳」</strong>：
-<ul>
-<li>傑米在 Lv0 時傷害只有 90% 且急於靠無敵技打倒對方搶喝第一杯，被壓起身時非常容易賭 <strong>OD 張弓腳（<code>623KK</code>，被防 <code>-43</code> 幀）</strong>！在 Lv0 壓起身時記得適時混入<strong>假壓／微後退誘招（Shimmy）</strong>或<strong>垂直跳</strong>，一旦防住或閃過就能直接打掉他半條血並清空動力量表。</li>
-</ul>
-</li>
-</ol>
-<hr />
-<h2>四、傑米主力招式的防禦與確反時機</h2>
-<p>實戰中最常遇到傑米這幾招，記住「哪些能確反、哪些千萬別亂動」就能少吃一半虧：</p>
-<h3>1. 蹲重腳（<code>2HK</code>）、幻醉舞（<code>2HK~HK~P</code>）與站重腳（<code>5HK</code>）</h3>
-<ul>
-<li><strong>蹲重腳（<code>2HK</code>，掃倒）</strong>：發生 9 幀的兩段式下段踢，打中就能派生幻醉舞喝酒。但<strong>第一段被防即高達 <code>-11</code> 幀</strong>（且第 1 段被防時第 2 段視為上段攻擊，受擊框還會往前延伸），即使在最遠距離被防住或空振，多數角色也能直接用<strong>自己的蹲重腳</strong>、約 10 幀以內的站重拳（追求更高傷害優先選這招）或蹲中腳取消必殺技穩定確反！</li>
-<li><strong>幻醉舞（<code>2HK~HK~P</code>，掃腿派生第 2 段）</strong>：若傑米在蹲重腳被防後還不小心按出第 2 段轉身踢，被防高達 <strong><code>-28</code> 幀</strong>，直接用<strong>動力衝擊（DI）</strong>或前墊步重攻擊打最大確反！</li>
-<li><strong>站重腳（<code>5HK</code>）15 幀距離陷阱破解（含 S4 調整）</strong>：發生 <strong>15 幀</strong>、被防 <strong><code>-5</code> 幀</strong>（硬直 21 幀），出招後身體還會往後縮、有幾幀會讓對手反擊揮空的特殊受擊判定；<strong>擋住後千萬別馬上按拳腳（極易揮空）</strong>，改為<strong>「稍微延遲（Delay）」一點點再按蹲中拳或站重拳</strong>，就能剛好打中他收招並打出康打連段，或在距離退後半步誘騙他揮空後輕鬆執行<strong>差合（揮空反擊）</strong>。此外在 S4 更新中，<code>5HK</code> 第 2 個有效幀新增遠距延伸判定（S4 調整，建議以訓練模式實測確認），傑米在立回會更頻繁揮大腳摸獎，多在立回置放<strong>垂直跳</strong>可同時擊沉 <code>5HK</code>、醉疾步與生綠衝。</li>
-</ul>
-<h3>2. 醉疾步（<code>214P</code>，推掌）的距離與強度陷阱</h3>
-<ul>
-<li><strong>官方防禦幀數</strong>：輕版（17 幀）與中版（20 幀）被防為 <strong><code>-6</code> 幀</strong>；<strong>重版（25 幀）被防為 <code>-3</code> 幀</strong>；<strong>OD 版（20 幀）被防為 <code>-1</code> 幀</strong>。（若他在 Lv4 追加派生「疾步仙掌 <code>214P~6P</code>」，被防則高達 <strong><code>-23</code> 幀</strong>必死）。</li>
-<li><strong>為什麼輕／中版有時反不到？</strong>：因為醉疾步持續時間長達 <strong>9 幀</strong>！如果他算準距離用<strong>最尖端（最後幾幀持續）</strong>摸到你的防禦，依據壓持續公式，輕／中版被防也會縮減至 <strong><code>-3</code> 幀甚至 <code>0</code> 幀</strong>，加上推開距離會讓你的 6 幀招揮空。</li>
-<li><strong>實戰口訣與 DI 預判時機</strong>：只有看到<strong>輕／中版在近距離打深（貼身擋住）</strong>時，才用 5～6 幀長拳腳確反；若中醉疾步被防（<code>-6</code> 幀）把距離推開導致立即反擊會揮空，只要套用<strong>「稍微延遲按鍵」</strong>（例如先拉後防住再稍微延遲按<strong>下重腳 <code>2HK</code> 掃堂腿</strong>，抓他負幀想硬按或移動）或改用<strong>「會往前移動、距離夠長的較慢拳腳」</strong>就能反制！但若是在最尖端擦到防禦，或是看到動作較慢的<strong>重版（<code>-3</code>）與發黃光的 OD 版（<code>-1</code>）</strong>，一律沒有確反，別亂伸手！此外，包含 OD 版在內的所有醉疾步都能被 <strong>動力衝擊（DI）</strong> 擊破，但<strong>千萬不能靠視覺反應才按 DI</strong>（看到衝過來才按，傑米已經收招完畢來得及防禦甚至反開 DI），必須觀察他在特定距離或行動後必出的習慣，<strong>提前預判開 DI</strong> 抓他。</li>
-</ul>
-<h3>3. 流醉拳（<code>236P</code>）與流醉腳（<code>236P~6K~6K</code>）</h3>
-<ul>
-<li><strong>Lv0～3 普通流醉拳</strong>：
-<ul>
-<li>第 1 段被防皆為 <strong><code>-6</code> 幀</strong>。近距離貼身擋住時，可用 5～6 幀長技確反；但若從中距離 <code>5MK</code> 或 <code>2MK</code> 取消過來，距離偏遠時 6 幀短招容易摸不到。</li>
-<li><strong>小心第 2 段幀數陷阱！</strong> 流醉拳可派生第 2、第 3 段。如果你在距離稍遠時防完第 1 段就急著按拳腳，很容易撞上他的第 2 段。</li>
-<li><strong>最穩健破解法</strong>：距離不夠近時先耐心架盾！只要他敢出<strong>第 2 段（輕 <code>-13</code> / 中 <code>-11</code> / 重 <code>-9</code> / Lv4 <code>-10</code> 幀）</strong>或<strong>第 3 段（輕 <code>-17</code> / 中 <code>-15</code> / 重 <code>-13</code> / Lv4 <code>-14</code> 幀）</strong>，或是轉下段的<strong>流醉腳第 2 段（<code>-15</code> 幀）、第 3 段飲酒（<code>-49</code> 幀）</strong>，擋完保證能用重攻擊或超必殺技痛揍他一頓！若他停在第 2 段只是想賭你不敢動，看到第 2 段被防就立刻反打（因為他出第 2 段通常就是要接第 3 段喝一杯或擊倒，幾乎不會白白停在第 2 段送 <code>-9</code>～<code>-13</code> 幀）。</li>
-</ul>
-</li>
-<li><strong>OD 流醉拳（<code>236PP</code>）與 Lv4 雙掌流醉拳</strong>：
-<ul>
-<li><strong>OD 流醉拳第 1 段被防為 <code>-3</code> 幀（Lv4 為 <code>-1</code> 幀），且第 2 段被防同樣是 <code>-3</code> 幀（安全無確反）</strong>！只有他硬打完 OD 第 3 段（<code>-13</code> / <code>-14</code> 幀）才可確反。</li>
-<li>當傑米升上 <strong>Lv4（4 杯酒）</strong> 後，連普通版流醉拳第 1 段（雙掌）被防也變成 <strong><code>-3</code> 幀安全</strong>，千萬別再用 Lv0～3 的習慣去按 6 幀確反！</li>
-</ul>
-</li>
-</ul>
-<h3>4. 銳鐘打（<code>5LP &gt; 5LK &gt; 5MP</code>）與特殊技目標連段</h3>
-<ul>
-<li><strong>銳鐘打（Lv1 目標連段）</strong>：第 1 段 <code>5LP</code> 被防 <code>-3</code> 幀，但只要他沒確認好而在防禦下按出<strong>第 2 段（<code>-8</code> 幀）</strong>，你直接按 <strong>8 幀以內的長中攻擊</strong>就能必中打斷（不會輸給他的第 3 段）；若他打完<strong>第 3 段（<code>-10</code> 幀）</strong>且沒取消必殺技，更可直接用重攻擊確反！如果他在連攜壓制中改用取消動力箭步（綠衝）填補空隙，看到綠光的瞬間直接按無敵技即可確定擊中。</li>
-<li><strong>圓月腳（<code>6MK &gt; MK</code>，第 2 段 <code>-14</code> 幀）與酩酊襲（<code>4HP &gt; HP &gt; HK</code>，第 2 段 <code>-11</code>、第 3 段 <code>-20</code> 幀）</strong>：只要防住第 1 段（<code>-3</code> 幀）後看到他繼續派生第 2 段，擋完一律重確反。需特別留意<strong>酩酊襲在 S4 調整後</strong>第 2 段可取消必殺技、第 3 段角落命中可觸發撞牆且擊倒後由負轉正（S4 調整，建議以訓練模式實測確認），Lv3 以上在角落防禦切勿掉以輕心。</li>
-</ul>
-<h3>5. 站中腳（<code>5MK</code>）、站中拳（<code>5MP</code>）與站重拳（<code>5HP</code>，三段掌）</h3>
-<ul>
-<li><strong>站中腳（<code>5MK</code>，9 幀）與蹲中腳（<code>2MK</code>，7 幀）</strong>：站在他 <code>5MK</code> 略外側等他揮空（揮空共 18 幀硬直）打差合；看到<strong>蹲中腳取消中流醉拳</strong>時，因中間有空隙非真連防，抓準節奏按<strong>完美撥擋</strong>或無敵技比盲按 DI 更穩（但若對手習慣每次蹲中腳都無腦取消流醉拳，則可抓這段直接搶 <strong>DI</strong>）。</li>
-<li><strong>為何「輕拳×2 後接蹲中腳（<code>2MK</code>）」按輕拳反擊常會輸？</strong>：傑米輕拳被防為 <code>-1</code> 幀，接 <code>7</code> 幀蹲中腳合計 <code>8</code> 幀，理論上 <code>4</code> 幀輕拳搶得贏；但實戰擋完兩下輕拳後距離已經拉開，按短手的 <code>4</code> 幀輕拳常會直接「揮空」反吃蹲中腳，用 <code>8</code> 幀蹲中腳去拼也只會相殺或慢一拍吃康。建議改用<strong>距離夠遠且發生快的招式（例如 <code>6</code> 幀蹲中拳 <code>2MP</code>）</strong>反擊，成功率高出許多。</li>
-<li><strong>站中拳（<code>5MP</code>，8 幀）</strong>：被防後對傑米 <strong><code>+2</code> 幀有利</strong>（若透過綠衝 <code>DR 5MP</code> 被防更高達 <strong><code>+6</code> 幀有利</strong>）！<strong>擋下後千萬不要搶按輕拳</strong>，否則會被他的 4 幀蹲輕拳（<code>2LP</code>）或 6 幀蹲中拳（<code>2MP</code>）穩穩打截擊。此時請乖乖蹲防，只有看穿他想走過來前摔時才點 4 幀技、延遲拆投或預判後跳。</li>
-<li><strong>站重拳（<code>5HP</code>，俗稱嘟嘟嘟，5 幀三段掌擊）</strong>：
-<ul>
-<li>單發三段全防住為 <strong><code>-3</code> 幀</strong>（我方 <code>+3</code> 幀有利），擋完三下後直接點 4～6 幀拳腳就能搶回主動權並把他推開（在燒盡被防為 <code>-1</code> 幀時，你按 4 幀輕拳與他後續 5 幀 <code>5HP</code> 相殺也能拉開距離）。</li>
-<li><strong>「第 2 段即時按 DI」條件式反制</strong>：他的 <code>5HP</code> <strong>只有前兩段可取消必殺技／動力衝擊，第三段不能取消</strong>！若對手喜歡在 <code>5HP</code> 前兩段取消 DI 偷襲，只要在<strong>第 2 段被防住的瞬間按 DI</strong>——對手取消 DI 時你的反 DI 會剛好勝出，對手若沒取消而打出第 3 段則你不會按出 DI（或可安全防住後續再奪回回合）。</li>
-</ul>
-</li>
-</ul>
-<h3>6. 綠衝站重拳（<code>DR 5HP</code>）的完美破解與讀心決策</h3>
-<ul>
-<li>傑米最愛在立回開生綠衝接 <code>5HP</code> 衝過來（5 幀發生、三段判定直接打碎你的 DI，千萬別用 DI 硬撞）。另外傑米的生綠衝<strong>初速較慢、後半段才突然加速</strong>，若想目視生綠衝搶投或搶按重技太早出手容易揮空反被打康，穩定防禦後的後續處理才是最可靠的解。</li>
-<li><strong>為什麼防住 <code>DR 5HP</code> 後「往後走一小步」與「搶 4 幀」能完美拆解他？</strong>
-<ul>
-<li><code>5HP</code> 基礎被防 <code>-3</code> 幀，加上動力箭步 <code>+4</code> 幀後，<strong><code>DR 5HP</code> 被防為傑米 <code>+1</code> 幀有利</strong>。</li>
-<li>雖然他 <code>+1</code> 幀，但三段掌打完後距離在<strong>投技射程之外</strong>，而且 <strong><code>5HP</code> 本身不是投技</strong>！傑米想摔你必須先往前走幾步，想抓搶招則會原地按 4 幀 <code>2LP</code> 或 7 幀 <code>2MK</code>。</li>
-<li><strong>決策對應表</strong>：
-<ul>
-<li>防住 <code>DR 5HP</code> 後直接<strong>「往後走一小步（Walk Back）」</strong>：自動站防住他的最速 <code>2LP</code> 連打（且讓他手短的 <code>2LP</code> 後續揮空吃你差合），同時讓他的「前走摔」直接抓空（揮空 23 幀硬直）反打一整套！</li>
-<li>看到對手喜歡在 <code>DR 5HP</code> 後改出 <strong><code>2MK</code>（7 幀）抓你後退</strong>時：他在 <code>+1</code> 幀出 7 幀 <code>2MK</code> 中間留有高達 <strong>6 幀空隙</strong>！直接搶按 <strong>4 幀輕拳</strong>就能把他的 <code>2MK</code> 截擊打斷；在對方可能出中足的時機採用「微後退一小步再轉蹲防」也可同時兼顧閃摔與防下段。</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><strong>進階解法（完美撥擋第 1 段後的 5 幀門檻）</strong>：看到 <code>DR 5HP</code> 衝過來第 1 段就按<strong>完美撥擋</strong>！但要注意 <code>5HP</code> 仍會繼續揮出第 2、3 段，完美撥擋第 1 段後<strong>必須立刻接 5 幀以內的輕攻擊或直接按動力衝擊（DI）</strong>才能搶先贏下（用 6 幀中攻擊會與後續段數相殺或被打斷）。多次亮出 Parry 往往能逼使傑米改用「生綠衝直接投」，反而更好用輕拳直接打停他！</li>
-</ul>
-<h3>7. 落星腳（<code>6MK</code>）中段突襲與 SA1（<code>236236K</code>）喝酒確認</h3>
-<ul>
-<li><strong>Lv2 後提防遠距 <code>6MK</code> 中段</strong>：Lv0～1 時傑米沒有強力的中段連段，可安心以蹲防為主；但喝到 2 杯酒解鎖「圓月腳（<code>6MK &gt; MK &gt; P</code>）」後，<code>6MK</code> 本身前進距離大幅增加且具備短暫跳過下段的浮空判定，中遠距離見到前撲起手務必切換站防（<code>6MK</code> 單發被防 <code>-3</code> 幀，若敢硬接第 2 段 <code>MK</code> 則為 <code>-14</code> 幀大確反）。</li>
-<li><strong>SA1 武麗禽（<code>236236K</code>）防禦切勿急躁按 DI</strong>：傑米 SA1（8 幀發生）在命中或防禦中可透過<strong>按住下（<code>↓</code>）</strong>中斷最後一擊並直接改為喝酒升等。防守端看到攻擊暫停時切忌盲目按 DI 或亂搶，務必先目視確認他是「中斷喝酒」還是「打完最後一擊（被防高達 <code>-60</code> / <code>-93</code> 幀）」，再打滿最大確反連段。</li>
-</ul>
-<hr />
-<h2>五、防禦空中攻勢、投技與連段偷襲</h2>
-<h3>1. 無影腳（<code>j.214K</code>）、後跳中拳與安全跳騙局</h3>
-<ul>
-<li><strong>無影腳（Lv1 空中急降下踢，11 幀發生）與後續 OD 張弓腳破招</strong>：落地硬直為 <strong>13 幀</strong>。只要不是極低打點踢在你的腳踝上，<strong>踢在胸口以上的高打點被防幾乎都是傑米不利（約 <code>-3</code> 幀以上）</strong>，擋住後可立刻用 4 幀輕拳搶回回合。但若打在腳部時他可做到正幀或僅 <code>-1</code> 幀，很多傑米玩家知道自己僅微不利（如 <code>-1</code>）時會直接賭 <strong>OD 張弓腳（OD 箭踢）</strong>反打，只要<strong>「稍微延遲按鍵」</strong>或<strong>「直接按摔」</strong>就能抓掉對手的 OD 張弓腳！此外也小心他用幾乎直落的「輕無影腳」停在半空騙你提前交昇龍，看清楚他踢下來再對空最穩；近距離跳入時亦須提防他橫向判定極長的<strong>後跳中拳（<code>j.MP</code>）</strong>。</li>
-<li><strong>破解安全跳與角落循環（模糊輕拳 vs 精準防禦二擇）</strong>：傑米在輕張弓腳（<code>623LK</code>）或喝到 2 層酒後用輕爆迴（<code>236LK</code>，擊倒為 <code>+42</code> 幀）都能接標準安全跳，落地常在「跳攻擊壓制、空跳下段、空跳摔／點辰」之間做擇。
-<ul>
-<li><strong>為什麼不能在防住跳擊後立刻搶 4 幀？</strong>：安全跳壓住跳入攻擊被防時，傑米仍保有明顯正幀有利（部分 <code>j.MP</code> 安全跳甚至可達 <code>+7</code> 幀接 <code>2HP</code> 抓搶招），若擋住跳擊後盲按 4 幀一定會吃截擊。</li>
-<li><strong>雙層進階防禦切換</strong>：初階使用<strong>「模糊 4 幀輕拳（Fuzzy Jab）」</strong>——先維持站防吃下跳攻擊的時機，再微延遲點出 4 幀輕拳——可同時防住跳攻擊、打斷空跳下段與空跳摔／點辰；但若對方一直出跳攻擊壓制會消耗我方動力量表並陷入循環，熟練後務必進階切換為<strong>「預判對手會打跳攻擊時按精準防禦（Just Parry），預判對方要空跳偷摔或點辰時才按模糊輕拳」</strong>，切忌從頭到尾按住一般 Parry（會被空跳摔直接抓懲罰反擊）。</li>
-</ul>
-</li>
-<li><strong>應對 OD 無影腳的「前走 Fuzzy」與 <code>j.LK</code> 預兆</strong>：
-<ul>
-<li>若對手愛在安全跳或跳入時混用 <strong>OD 無影腳</strong>（會打穿延遲拆投），可在先站防一瞬間後改用<strong>「前走 Fuzzy」</strong>：往前走一小步讓發生較慢的 OD 無影腳從頭頂越過揮空，確認發光後立刻用投技或連段懲罰（注意此法會輸給空跳下段，適合抓習慣用 OD 無影腳強壓的對手）。</li>
-<li>若看到傑米在起攻時刻意用<strong>跳輕腳（<code>j.LK</code>）</strong>留空隙壓制（一般跳重拳硬直過大無法立刻無縫接最速 OD 點辰），極高機率是落地搶 <strong>OD 點辰</strong>，此時果斷往上跳即可閃過並反打。</li>
-</ul>
-</li>
-</ul>
-<h3>2. 普通投與指令投「點辰（<code>63214K</code>）」</h3>
-<ul>
-<li><strong>前摔（背剪手 <code>LPK</code>）、後摔（轉輪衝 <code>4LPK</code>）與角落喝酒收尾差異</strong>：
-<ul>
-<li>傑米前摔按住按鍵可派生喝酒並保有約 <strong><code>+7</code> 幀有利</strong>；在場中前摔喝酒或後摔完喝酒後，雙方距離已經拉開，他無法直接走過來重疊投技。另外，若他在前摔後不喝酒直接接<strong>綠衝壓起身</strong>，他有足夠時間急停下來防禦並釣出你的 OD 無敵技，被前摔後切記別隨便亂凹無敵反擊。</li>
-<li><strong>角落「前摔 → 喝 1 杯」專屬對策</strong>：在角落被前摔後他按住喝 1 杯（<code>+7</code> 幀），雖然有利但距離恰好落在投距外側且缺乏高威脅退康，他最常重疊壓起身的招式就是<strong>站中腳（<code>5MK</code>）</strong>！此時<strong>絕對不要起身亂凹 OD 無敵技</strong>，專注在 <code>5MK</code> 的時間點按<strong>完美撥擋（Just Parry）</strong>即可穩穩反奪節奏（僅須偶爾留意他改用生綠衝貼身的變化）。</li>
-<li><strong>辨別角落各類喝酒收尾的真偽先手</strong>：若在版邊吃到「<strong>流醉腳第 3 段（<code>236P~6K~6K</code>）</strong>」或「<strong>圓月腳（<code>6MK &gt; MK &gt; P</code>）</strong>」的喝酒收尾（且未觸發 Lv3 升 Lv4 升級凍結），起身反而是<strong>傑米微不利（約 <code>-1</code> 幀）</strong>，可大膽搶回主動權；但若是「<strong>幻醉舞（<code>2HK~HK~P</code>）</strong>」收尾（約 <code>+4</code> 幀）或前摔喝酒（<code>+7</code> 幀），則仍是傑米有利，不可大意。</li>
-</ul>
-</li>
-<li><strong>指令投「點辰（<code>63214K</code>）」（Lv3 解鎖，8 幀發生）</strong>：
-<ul>
-<li>這是<strong>不能防禦、不能解摔的指令投</strong>，而且普通版命中（<code>+8</code> 幀）後傑米還能直接接 <code>2HP</code> 打一整套大連段！</li>
-<li>他通常會在<strong>綠衝命中／被防後（<code>+5</code>～<code>+7</code> 幀）</strong>、<strong>安全跳 <code>j.LP</code> / <code>j.MP</code> 落地</strong>，或是<strong>在連段中途故意停手（補正切 Reset）</strong>來偷抓你。</li>
-<li><strong>神級保命習慣</strong>：面對 Lv3 以上的傑米吃連段時，<strong>全程按住「上（垂直跳或前跳）」方向</strong>！只要他的連段是真的，你的角色在受創硬直中不會跳起來；一旦他在 <code>236P</code> 流醉拳、<code>5LK</code> 或 <code>2MP</code> 中途故意停手想偷抓點辰，你的角色就會在恢復行動的第一幀自動跳起來閃過指令投（點辰揮空硬直高達 <strong>52 幀</strong>），落地後直接送他一套最大懲罰反擊！</li>
-</ul>
-</li>
-</ul>
-<h3>3. 角落燒盡（Burnout）與各類「補正切／偷幀 DI」反制</h3>
-<ul>
-<li><strong>角落燒盡時的 <code>5HP</code> 取消 DI</strong>：當你處於燒盡且在角落防禦時，傑米很愛打「<code>5HP</code>（前兩段）→ 取消動力衝擊（DI）」來留一絲空隙把你震上牆暈眩。看到自己在角落快燒盡時，面對他的 <code>5HP</code> 或輕攻擊停頓，手指務必放在超必殺技（SA1/SA3）鍵或準備起跳閃避。</li>
-<li><strong>防範兩大「假連段／偷幀 DI」陷阱</strong>：
-<ul>
-<li><strong>角落假安全跳「空揮 <code>5LK</code> → DI」</strong>：在角落以輕張弓腳或輕爆迴收尾後，傑米看似要跳起來壓安全跳，卻故意原地空揮 <code>5LK</code> 消幀後直接按 DI 偷襲撞牆！<strong>只要在角落看到他起身空揮 <code>5LK</code>，立刻準備反按 DI</strong>。</li>
-<li><strong>SA2 綠衝 <code>2HP</code> 接輕攻擊偷插 DI</strong>：開啟 SA2 後在連段中故意於 <code>DR 2HP</code> 接輕攻擊後中斷並直接疊 DI，看到連段中途突插輕拳停手務必保持 DI 警戒。</li>
+<li>JP 只有<strong>站重腳（5HK，發生 12 幀）</strong>被防禦時為 <strong>+2 幀有利</strong>；若他後續接目標連段<strong>飛龍濟蘭特·中／下（5HK~HP~HP/HK）</strong>，最後一段被防則為 <strong>-4 幀</strong>（換你行動）。</li>
+<li>其餘普通技被防皆為不利：<strong>蹲中拳（2MP）</strong>被防 <strong>-2</strong>（且手杖幾乎沒有受擊判定，很難對其揮空打差合）、<strong>站中腳（5MK）／蹲中腳（2MK）／站重拳（5HP）</strong>被防 <strong>-3</strong>（其中 <code>5HP</code> 沒想像中長，可用長手重拳反打，或在其極限距離外微前走一步打差合；<code>2MK</code> 則是防禦時我方有利 <code>+3</code>、命中我方 <code>-3</code>）、<strong>站中拳（5MP）</strong>／<strong>蹲重拳（2HP）</strong>與<strong>蹲重腳（2HK，短掃堂腿，貼近可用 4～6 幀輕／中攻擊或快速技反擊）</strong>被防皆為 <strong>-6 幀</strong>；而長距離大掃堂腿<strong>惡作劇（<code>3HP</code>）</strong>被防高達 <strong><code>-14</code> 幀</strong>（我方有利 <code>+14</code> 幀），無論直接防住或完美撥擋都確定吃 <strong>DI</strong> 與重攻擊全連段！</li>
+<li>必殺技方面：<strong>輕風神（236LP）</strong>被防 <strong>-10 幀</strong>、<strong>中風神（236MP）</strong>被防 <strong>-8 幀</strong>、近距離<strong>中／重拐袋魔（236MK/HK）</strong>被防 <strong>-8 幀</strong>、<strong>出發-暗影（空間門手動引爆指響）</strong>召喚的尖刺無飛行道具判定（無法用穿波技穿越）且防禦後我方處於大幅不利（約 <code>-11</code> 幀），遠距離防住後切勿亂動。</li>
 </ul>
 </li>
 </ul>
 <hr />
-<h2>六、各角色視角的實戰對策小抄</h2>
+<h2>二、飛行道具與撥擋：別被「假動作」釣光動力量表！</h2>
+<p>JP 的<strong>拐袋魔（Torbalan，236K）</strong>分為輕（上段）、中（中段）、重（下段）——新手務必先練熟「高處飛來的彈必須站防、貼地滑行的彈必須蹲防」（連續吃招傷害極高）——而且他還能長按腳鍵使出<strong>拐袋魔佯攻（236[K]，假動作）</strong>騙你按動力撥擋，接著直接瞬移過來摔你，或直接放出遠距指令投<strong>擁抱（Embrace，214K）</strong>把長按撥擋的你抓爆（懲罰反擊高達 2070～2990 傷害！）。</p>
 <ul>
-<li><strong>道服系（隆／肯／豪鬼）</strong>：用波動拳與中距離 <code>2MK</code> 逼傑米先動，引誘他在 Lv0～1 急著前跳或出醉疾步再以昇龍／差合懲罰（肯更可透過龍尾腳跨過局面將傑米壓進角落）；豪鬼因 <code>2LP</code> 距離較長，被壓制時更容易連點輕拳打斷傑米的搶招。看到傑米升上 Lv2 後，切忌在中距離固定節奏發波，以免吃爆迴（<code>236K</code>）穿波大傷。</li>
-<li><strong>盧克（Luke）</strong>：用沙爆與長拳腳把傑米擋在中遠距離；只要看到傑米在遠距離想偷按 <code>22P</code> 魔身喝酒，直接用發生極快的<strong>極限技版噴沙（OD Sand Blast）</strong>就能從全畫面打斷並懲罰他！</li>
-<li><strong>韓蛛俐（Juri）／嘉米（Cammy）／春麗（Chun-Li）</strong>：善用優異的地面走速在傑米 <code>5MK</code> 與 <code>2MK</code> 邊緣進退誘騙他揮空，再用 <code>5HK</code> / <code>2MK</code> 差合；春麗看到傑米出 16 幀的旋影腳（<code>6HK</code>）時可用 <code>2MK</code> 提前攔截；韓蛛俐若被傑米防住我的 OD 昇龍，注意傑米若蹲防會換邊而失誤。</li>
-<li><strong>阿鬼（A.K.I.）／金伯莉（Kimberly）</strong>：看到傑米遠距離想偷喝酒，阿鬼極快的生綠衝或金伯莉的疾跑／傳送都能瞬間貼近打斷；防住傑米 <code>-6</code> 幀的流醉拳第 1 段時，金伯莉與阿鬼在近距離可用 6 幀 <code>2MP</code> 穩定確反。</li>
-<li><strong>布蘭卡（Blanka）／艾德（Ed）／瑪濃（Manon）</strong>：傑米在中遠距離出蹲重腳（<code>2HK</code>，被防 <code>-11</code> 幀）或爆迴（<code>236K</code>，被防 <code>-12</code>～<code>-17</code> 幀）被擋住時，布蘭卡可用 OD 電擊或滾球、艾德與瑪濃可用長距離中重攻擊輕鬆確反。</li>
-<li><strong>達爾西姆（Dhalsim）</strong>：若被傑米近身 <code>DR 5HP</code> 纏上，不必硬猜他的投打二擇，可直接交 <strong>動力反攻（<code>6HPK</code>）</strong> 把他推回遠距離重新控場。</li>
+<li><strong>「步進格擋（Walk &amp; Parry）」與晚按撥擋節奏</strong>：不要一看到他抬手揮杖就按下撥擋！彈道飛行時間很長，標準推進節奏是「前走半步 → 拉斜下按住撥擋（就算來不及按出也能轉成蹲防）→ 等暗影快到身邊吸收完立刻放開再往前走」。這時你已經能看清是真彈、假動作還是遠距指令投<strong>擁抱（214K，啟動 26～52 幀［視距離而定］、總長 72 幀）</strong>——JP 放普通飛行道具時語調平淡，放遠距指令投時<strong>音調會明顯拉高、紅光顏色較亮</strong>，聽到聲音提示直接<strong>前跳</strong>就能閃過並懲罰他 72 幀的長硬直（注意指令投會抓生綠衝，看到時千萬別硬衝）！</li>
+<li><strong>撥擋的取捨與回氣</strong>：如果對手很愛用假動作騙撥擋，就<strong>不要每顆都撥</strong>，寧可偶爾普通防禦擋下來，總比被假動作騙空動力槽或吃懲罰反擊指令投來得好；若自身動力槽偏低，長期按 Parry 反而會阻礙動力量表自然回復，此時可稍微後退改用「原地垂直跳」躲波回氣，等動力恢復健康再重新前壓。</li>
+<li><strong>完美撥擋飛行道具後直接動力箭步貼身（注意兩段波空隙的耗氣陷阱）</strong>：只要對飛行道具或地刺成功觸發<strong>完美撥擋（Perfect Parry）</strong>，雖然沒有畫面凍結，但硬直僅 <strong>10 幀</strong>且可立刻取消行動——只要在擋住瞬間輸入「前前」，就能直接取消<strong>撥擋動力箭步（生綠衝）</strong>穿過彈幕衝過去貼身確反！面對 <strong>JP 的極限技版拐袋魔（<code>236KK</code>）</strong> 等確定節奏的暗影時，也可以在按 Parry 的同時預先複合自己最遠的重攻擊（如 <code>5HK</code>），只要觸發完美撥擋就會自動打滿 Punish Counter 擊倒，若只是普通撥擋則安全防禦不漏招。不過針對 <code>236KK</code> 這類兩段之間有空隙的飛行道具，若連續按兩次完美撥擋，會被系統算成兩次發動而共扣 <strong><code>1</code> 格</strong>動力、卻因整體仍只算一個波而只補回 <strong><code>0.5</code> 格</strong>，導致完美撥擋兩下反而倒虧 <strong><code>0.5</code> 格</strong>！建議只完美撥擋第一段後立刻綠衝或移動，或直接按住普通動力撥擋擋完。</li>
+<li><strong>對「戰神（22P，地刺）」、「極限技版拐袋魔（236KK）」與「風神（236P）」狙擊完美撥擋</strong>：
+<ul>
+<li><strong>戰神（22P，地刺）</strong>：啟動 <code>22</code> 幀、一般防禦時僅 <strong>-2 幀</strong>（極限技版 <strong>+3 幀</strong>），且 JP 在「地刺接空間門（出發）」或「地刺接飛行道具（拐袋魔）」時<strong>並非無縫連攜</strong>！防住普通地刺（<code>-2</code>）後立刻發動生綠衝接長距離突進拳腳（如 <code>6HK</code>／<code>5HP</code>），就能直接衝過空隙打斷並拉近距離；但防住<strong>極限技版戰神（+3 幀）</strong>後切勿盲目搶動或直接綠衝。若在中近距離成功完美撥擋地刺，更因 JP 總長達 55 幀，可直接前衝或用長距離中／重攻擊確定反擊！</li>
+<li><strong>風神（Stribog，236P）與中近距離取消必殺技 DI 反制</strong>：根據官方設定，完美撥擋任何風神（輕／中／重／極限技版）都會立即<strong>為我方回復 1 格動力量表（10,000）</strong>，且重風神與極限技版風神被完美撥擋時還會<strong>額外增加 JP 3 幀收招硬直</strong>！面對「輕攻擊×2 → 輕風神」或「重拳 → 重風神」連攜時，抓節奏按完美撥擋最安全且回報極高。另外由於 JP 招式動作偏長、破綻大，只要 <strong>JP 沒有 SA3</strong>，中近距離常見的「<code>5MP</code> → 氣功」、「<code>2MP</code> → 氣功」、「<code>5MK</code> → 氣功」、「<code>2LP</code> 連點 → 弱風神（<code>236LP</code>）」甚至連 OD 氣功或地刺，只要看到他取消必殺技就按 <strong>DI</strong> 幾乎都能直接打穿！唯一防得住 DI 取消的只有「<strong>站重拳（<code>5HP</code>，發生 12 幀）</strong>」（常見前跳落地 <code>5HP → 拐袋魔</code>，但也容易被直接跳入抓揮空破綻，或預判其固定取消節奏時直接點 DI）。</li>
+</ul>
+</li>
+</ul>
+<h3>各角色「穿越彈幕」實戰小抄</h3>
+<p>如果你不想只靠撥擋慢慢走，很多角色都有能直接穿過拐袋魔或趁他施法時懲罰的招式（因為 JP 的拐袋魔暗影分身只有在接近我方時才具攻擊判定，高速突進可直接穿過）：</p>
+<ul>
+<li><strong>通用衝撞與穿波技</strong>：本田的「超級頭槌」、布蘭卡的「滾球（回轉攻擊）與下前重拳滑行」、肯的「龍尾腳」、嘉米的「重旋轉拳（Spin Knuckle）／極限技版螺旋箭」都能在抓準時機時突破彈幕。</li>
+<li><strong>強力動力箭步（綠衝）與專屬破彈角色</strong>：
+<ul>
+<li><strong>韓蛛俐／迪傑</strong>：生綠衝速度極快，中距離看到 JP 抬手放波可直接綠衝 <code>5HK</code>／<code>2MK</code> 穿過暗影貼身壓制。</li>
+<li><strong>盧克</strong>：生綠衝接前重拳（<code>6HP</code>）距離極遠；極限技版噴沙與 SA1 也能直接遠距反制 JP 施法。</li>
+<li><strong>艾德／瑪麗莎／莉莉／泰瑞／維加（貝卡）</strong>：艾德的綠衝蹲中拳、瑪麗莎的綠衝中拳（或方陣）、莉莉的綠衝前重拳、泰瑞的綠衝重攻擊與能量灌籃、維加的極限技版精神粉碎機與生綠衝重拳，都是抓 JP 施法硬直的利器。</li>
+<li><strong>春麗</strong>：生綠衝較慢，建議在中距離用「強霸山蹴」（過波屬性）從遠處打斷。</li>
+<li><strong>桑吉爾夫／瑪濃</strong>：機動性較受限，需耐心用「前走蹲防＋晚按撥擋」推進，把 JP 逼入中距離死角後再用長拳腳施壓。</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>三、破解「空間門與瞬移（出發 Departure）」：站對位置就贏一半</h2>
+<p>JP 架出空間門<strong>出發（Departure，214P）</strong>時，千萬不要慌張亂跳或按後墊步，因為站位錯了會直接變成無解猜拳！記住最高原則：<strong>空間門在場期間先保底不被廉價引爆打中，能直擊 JP 本體則所有空間門都會同步消失。</strong></p>
+<h3>1. 空間門出現時的「站位鐵則」</h3>
+<ul>
+<li><strong>最危險的位置</strong>：站在空間門的<strong>「正下方」</strong>（他瞬移出來約 45 度角落下，最難分辨正面或繞背），或是被<strong>「夾在兩座極限技版空間門中間」</strong>。</li>
+<li><strong>最安全的位置</strong>：空間門在你的<strong>「前方或後方」</strong>。
+<ul>
+<li><strong>空間門在身後時</strong>：其實你幾乎完全破解了這招！你可以一直往前走逼近 JP，順便把身後的空間門擠到畫面外。</li>
+<li><strong>空間門在前方時</strong>：不要後退到門底下，稍微調整步伐讓門保持在斜前方，準備看他瞬移打對空。</li>
+</ul>
+</li>
+<li><strong>看到空間門別急著長按撥擋，粒子出現別亂跳</strong>：高手專門用空間門騙你按住撥擋，然後瞬間發動<strong>出發-窗口（214P~214LP/MP）</strong>瞬移過來落地直接摔你！空間門設置後會在第 <strong>150 幀（2.5 秒）</strong>自動爆出尖刺（極限技版為第 <strong>110 幀與 140 幀</strong>），若看到空間門出現粒子代表他要手動引爆，這時千萬別跳；但在全螢幕極遠距離時，可算準延遲前跳在尖刺冒出來前越過所有陷阱，同時也要提防他直接從門裡跳出來打你。在快引爆前先盯著 JP 本體有沒有轉杖瞬移，沒瞬移再擋尖刺。</li>
+<li><strong>藍防複合昇龍與掃倒清門（破解夾攻）</strong>：應對空間門時，在按住 Parry 的同時可在搖桿預先輸入對空無敵技（<code>623P</code>）——處於連續防禦時無敵技不會漏出，但只要運氣好觸發完美撥擋且 JP 剛好從空間門瞬移或前跳過來，無敵對空就會瞬間自動擊墜本體！若 JP 趁空間門即將引爆時開生綠衝想夾擊你，迎面按出<strong>下重腳（<code>2HK</code>）掃倒 JP 本體</strong>，場上尚未引爆的空間門就會直接消失。</li>
+<li><strong>全螢幕防住暗影與貼近後的風險</strong>：全螢幕防住暗影後別急著亂動，否則起跳或衝刺都會被後續尖刺抓到（要等防住尖刺後、在他下一次出招前移動閃掉，且移動不能太可預測）；就算突破彈幕貼到他臉上，也要提防他的<strong>極限技版失憶（OD Amnesia，22KK）</strong>，靠近後多用退康微移、垂直空跳或飛道具去騙。若不小心在門前防住 JP 的 <code>5HK</code>（+2）陷入夾攻，可果斷按出 <strong>D 反（Drive Reversal，6HPK）</strong> 把他震飛重置平地立回。</li>
+</ul>
+<h3>2. 怎麼把瞬移（出發-窗口）打下來？</h3>
+<ul>
+<li><strong>掌握官方幀數破綻</strong>：JP 發動<strong>出發-窗口（214P~214LP/MP）</strong>總長 44 幀，雖然<strong>第 6～25 幀完全無敵</strong>，但<strong>第 26 幀起解除無敵並視為空中狀態，且直到第 31 幀才能出空中攻擊</strong>！也就是說他從紫光現身到能出招之間有明顯空檔，看到轉杖紫光或聽到音效，立刻用你最穩的<strong>對空技</strong>、<strong>空對空</strong>或反應不及時直接出<strong>最速站輕拳（<code>5LP</code>）高打點點落</strong>把他打下來（打中會強制進入浮空追打狀態，務必練一套最高傷害的對空連段！）。</li>
+<li><strong>站錯在正下方怎麼辦？</strong>：如果真的不小心停在空間門正下方，地面對空技很容易揮空，請改用<strong>「前墊步穿過門下」</strong>或<strong>「跳輕腳／跳中拳空對空」</strong>往外跳攔截，順便逃離正下方。</li>
+<li><strong>極限技版雙空間門（214PP）</strong>：第一座門會在第 110 幀先爆，第二座在第 140 幀爆。被夾擊時先穩穩防住第一座，再看他是否瞬移處理第二座。看到 JP 花 2 格動力槽架出「OD 雙炸彈」時，硬衝上去通常會吃虧，不如「不硬碰硬、拉開不動」，讓 JP 白白浪費 2 格氣又打不到傷害。</li>
+<li><strong>空間門期間的小知識與強制設置反擊點</strong>：場上存在空間門期間，JP <strong>無法使用遠距指令投「擁抱（214K）」</strong>，防守時可以少猜一個遠距指令投！另外 JP 設置全體動作高達 50 幀，且常在「<code>2HP</code> 對空後」或「前摔後」強制設置，這兩點都是極佳反擊點——<code>2HP</code> 對空後設置幾乎確定吃前衝 <code>2LP</code>（高點落地至少能用輕連段消掉設置），前摔後設置（中央前摔不構成柔道，不必急著受身或亂動）原地衝刺突進技即可確反（OD 設置改用中版衝刺突進）。已被成功設置後，除抓紫球爆破時機前跳或飛刺時跳 <code>MK</code> 壓制外，SA1／SA3 命中後若 JP 敢設置，倒地受身也能用衝刺突進確反（CA 除外）。</li>
+</ul>
+<hr />
+<h2>四、破解「失憶（當身技 22K / 22KK）」與「SA2 拉夫舒克」</h2>
+<p>近距離好不容易把 JP 逼進角落打倒了，卻每次壓起身都被他的當身技<strong>極限技版失憶（OD Amnesia，22KK）</strong>反打一套甚至換邊，怎麼辦？</p>
+<h3>1. 極限技版失憶（OD Amnesia，22KK）的數據真相與破解法</h3>
+<ul>
+<li><strong>第 1 幀發生、當身打擊與投技</strong>：官方數據顯示極限技版失憶為<strong>第 1 幀立即生效（持續 1～20 幀，揮空硬直 35 幀）</strong>，可同時當身<strong>打擊、普通投、指令投與超必殺技</strong>，連安全跳打在上面也會觸發當身！成功後會在身邊生成 2 顆延遲追蹤炸彈（單發 600、合計 <strong>1200 傷害</strong>，後續追打自第 3 擊起套用 <strong>50% 起手連段補正</strong>）。</li>
+<li><strong>看準 JP 動力量表決定打投比例</strong>：當 JP 動力槽<strong>僅剩 2 格以下</strong>時，一旦按出 <code>OD 失憶（22KK）</code> 就會直接進入燒盡（Burnout）狀態！因此面對低氣量的 JP 時，他極度不敢交 OD 當身，壓起身可大膽改用<strong>普通投</strong>施壓；相對地，當他手握滿氣時切忌無腦直接重疊摔，改用以下兩條鐵則處理。</li>
+<li><strong>鐵則一：壓起身「務必用輕攻擊（如 4 幀蹲輕拳）重疊」或「先點小技再投」</strong>：
+<ul>
+<li><strong>絕對不要無腦用中／重攻擊、必殺技或直接摔壓起身</strong>！中重攻擊或投技硬直長，被當身抓到時你還在收招硬直，JP 可以直接用史詩（6HK）打全套連段或後摔把你換邊關進角落。</li>
+<li>反之，<strong>用 4 幀蹲輕拳（2LP，全體僅 15 幀）重疊壓起身</strong>時，就算觸發了極限技版失憶，<strong>你會比 JP 更早恢復行動（JP 反而不利）</strong>！破綻小的輕打擊被當身到時，我方幀數依然有利，完全不需要怕到退縮，可以繼續進攻甚至確認命中接 SA1（且切忌在當身後習慣性按住 Parry，會被 JP 抓破綻直接摔）。實戰也極推薦「<strong>先讓 JP 防住一下輕攻擊，再接普通投（当て投げ／Tick Throw）</strong>」——就算小技撞上 OD 當身，你也只觸發輕攻那顆極小破綻的炸彈，大幅降低直接被投反殺的風險。</li>
+</ul>
+</li>
+<li><strong>鐵則二：用「微後退騙招（退康）」、「垂直跳」或「壓持續飛行道具」釣他揮空</strong>：
+<ul>
+<li>失憶揮空後有長達 <strong>35 幀的收招硬直</strong>（全程處於懲罰反擊狀態）！壓起身時先假裝貼身再微退一步，或是「<strong>假裝走過去要摔 → 直接原地垂直空跳</strong>」，一旦騙到他當身揮空，落地直接用整套跳入全連段打出最大懲罰反擊。</li>
+<li><strong>飛行道具無效化當身</strong>：失憶（22K/22KK）<strong>只能當身打擊與投技，無法當身飛行道具（氣功／波）</strong>！有飛行道具的角色（如隆、肯、蓋爾、豪鬼）在擊倒 JP 後直接用「壓持續飛行道具（Meaty Fireball）」壓起身，他的當身就會直接失敗並吃下氣功！</li>
+</ul>
+</li>
+<li><strong>在場中／版邊被極限技版失憶抓到後的應對</strong>：
+<ul>
+<li><strong>防範技巧與中央／角落差異</strong>：站立時多用「後退走路」本身就能有效防範 JP 的 OD 當身（JP 想抓後退必須用風險較高的 <code>2HK</code>）。萬一在<strong>中央</strong>被抓到，頂多只是重置態勢，用後跳 <code>MK</code> 安全拉開即可（別原地硬防導致被摔或跳入壓制）；在<strong>角落</strong>被抓到打擊時其實幾乎是五五開（JP 持續 <code>5MP</code> 重疊約 <code>+2</code> 幀、一般 <code>5MP</code> 為 <code>-5</code> 幀），JP 常想靠前跳或搶摔偷襲，可用速摔、暴打 4 幀輕拳或撥擋後跳 <code>MK</code> 反制。</li>
+</ul>
+</li>
+<li><strong>在版邊被極限技版失憶抓到「輕攻擊」後的進階反制</strong>：
+<ul>
+<li>在場中被抓時 JP 會向後跳開；但在<strong>版邊 JP 背後是牆無法後退，且你用輕攻擊壓起身會比他先動</strong>：</li>
+<li><strong>無敵超必殺技直接反打</strong>：恢復行動後看準時機直接開無敵的 <strong>SA2 或 SA3</strong> 把還在收招的 JP 捲進去（把炸彈無敵穿掉）。</li>
+<li><strong>1 次後墊步抓跳逃</strong>：恢復行動後立刻按「1 次後墊步」拉開並防禦炸彈；若看到 JP 想趁炸彈掩護前跳逃出角落，在第 1 顆炸彈爆開前直接對空攔截！</li>
+<li><strong>完美撥擋炸彈／輕拳×2 接 DI 吸收爆炸</strong>：若對「第 1 顆炸彈」成功觸發完美撥擋，第 2 顆炸彈引爆前的間隔會拉長，能爭取更多反制空間（甚至接著用微後跳出空中縮身技閃過第 2 顆炸彈）；若是在安全跳後看清觸發了炸彈，也可以交 <strong>動力反攻（Drive Reversal）</strong> 脫身。高階玩家也可在輕攻擊觸發當身後，於恢復行動時再補<strong>兩下輕拳校準時間並立刻按 Drive Impact（DI）</strong>，利用 DI 霸體吸收第一顆炸彈並直接崩防／反擊 JP（注意若 JP 握有 SA3 或提早後跳／反 DI 則有風險，需視情況使用）。</li>
+</ul>
+</li>
+</ul>
+<h3>2. 破解二級超必殺「拉夫舒克（Lovushka，SA2，214214P）」與燒盡陷阱</h3>
+<ul>
+<li><strong>牢記四發暗影固定順序</strong>：SA2 拉夫舒克（29 幀發生，JP 本體硬直僅 13 幀）召喚的四發暗影順序固定為：
+<ul>
+<li><strong>第 1 發：中段（必站防）</strong></li>
+<li><strong>第 2 發：上段（站蹲皆可防）</strong></li>
+<li><strong>第 3 發：下段（必蹲防）</strong></li>
+<li><strong>第 4 發：中段（必站防）</strong></li>
+</ul>
+</li>
+<li><strong>怎麼應對最安全？</strong>：
+<ul>
+<li><strong>還沒貼身、且沒進入防禦硬直時</strong>：看到他遠距離裸開 SA2 畫面凍結，結束瞬間直接<strong>前跳飛越</strong>、<strong>生綠衝衝臉打斷他</strong>（打中 JP 本體四發暗影就會全部消失！），或連續後退逃離範圍；若對方單獨裸開 SA2，防完第 1 下後直接<strong>「後跳」</strong>即可輕鬆逃脫（少數高大體型如桑吉爾夫、瑪莉莎、迪傑在近距連攜起手時較難跳走）。</li>
+<li><strong>已經被密着連防啟動時</strong>：當 JP 先用 <code>5HP</code> 等攻擊打中你防禦並暗轉取消 SA2 時，可在黑屏期間嘗試<strong>同時拉住後防＋按住動力撥擋（Option Select）</strong>——若對方接出無縫連防會自動進撥擋，若沒接緊則維持安全防禦。發動後可持續按住動力撥擋並專心防中段（寧可被摔約 <code>2,000</code> 傷害也不要中補正破防大連段）；若看到 JP 往前走想摔你，立刻放開撥擋按<strong>解摔、無敵昇龍／超必殺技，或在擋住第 1 發後的空隙按動力反攻（Drive Reversal，6HPK）</strong>把他推開！若自己已經處於 <strong>Burnout 狀態</strong>被開 SA2 幾乎等同回合結束，只能直接起跳閃避拼減少傷害（只會擦到 1～2 發）。</li>
+</ul>
+</li>
+<li><strong>警戒 JP 自身燒盡時的「普通技取消一般失憶」與「版邊削血循環」</strong>：
+<ul>
+<li><strong>別對燒盡的 JP 在中距離裸按 DI</strong>：JP 處於 Burnout 時，仍可用普通拳腳取消無氣的<strong>一般失憶（<code>22K</code>，3 幀當身打擊）</strong>或取消 SA1／SA3 反制你的 DI！進攻鐵則就是<strong>務必先讓他防住一招（進入防禦硬直）後再按 DI</strong>，切勿中距離直接裸按。</li>
+<li><strong>嚴防版邊燒盡無限削血循環</strong>：當你在版邊陷入 Burnout 時，JP 會用 <code>5MK → OD 拐袋魔（236KK）→ 重風神（236HP）</code> 構成幾乎無空隙的連續防禦循環瘋狂削血，若有 SA 量表隨時準備用無敵超必殺穿透中斷。</li>
+</ul>
+</li>
+<li><strong>SA3 禁忌（<code>236236K</code>）全畫面穿波警戒</strong>：千萬別以為退到畫面另一端就很安全，JP 的 SA3 具備<strong>極遠距離穿波能力</strong>，就算在版邊到版邊的距離發波一樣會被 SA3 穿過來打中，看到對方握有 3 格氣時發波務必小心！</li>
+</ul>
+<hr />
+<h2>五、各角色對陣 JP 實戰補充</h2>
+<ul>
+<li><strong>蓋爾（Guile）</strong>：地面單純對波容易被戰神（地刺）抓硬直。實戰應多用<strong>音速爆擊（Sonic Boom）後接動力箭步</strong>逼近，並在架設<strong>音速刃（Sonic Blade）後混入快速音速十字（Blade 接弱 Sonic）</strong>反制想看準 Blade 出地刺抓破綻的 JP（讓地刺被打潰或相殺）；一旦 JP 忌憚而不敢亂出地刺、被迫在原地待機防跳，就放弱音速十字跟在彈幕後方貼臉取得有利二擇。中遠距離若確認 JP 是預判音速爆擊而先揮拐杖，也可直接前跳讓他的 <code>2HP</code> 來不及對空。</li>
+<li><strong>盧克（Luke）</strong>：遠距離 JP 進入砲台模式時，最簡單有效是用 <strong>OD 噴沙（OD Sand Blast）</strong>擊倒對手同時拉近距離；進階玩家可練習高回報的「綠衝膝蓋」或「站中手（<code>5MP</code>）」切入（現代盧克靠站中手帶入 Assist 中連段接 SA3 約可打出 <strong>4,600</strong> 高傷）。若在空間門炸彈洞口稍微後方，可用蹲重手（<code>2HP</code>）應對或前走後「後跳中腳」閃避反擊；<strong>絕對禁止亂凹昇勾拳（Rising Upper）</strong>，一旦空振就會直接輸掉該回合。</li>
+<li><strong>莉莉（Lily）</strong>：用蹲輕拳（2LP）壓起身被極限技版失憶（22KK）抓到時，恢復行動後可立刻發動具飛行道具無敵的<strong>極限技版兀鷹穿刺（OD Condor Spire）</strong>穿過炸彈直接撞飛 JP；中距離也可趁 JP 施法時用帶風纏的突進壓制。</li>
+<li><strong>布蘭卡（Blanka）／本田（E. Honda）</strong>：布蘭卡除了滾球穿波與指令投壓制外，還可善用<strong>下前重拳滑行（Amazon River Run）</strong>鑽過暗影擊倒拿 Punish Counter、用<strong>趴地架式（Coward Crouch）</strong>蹲低躲開上段暗影（注意別趴太久以免起身撞彈）、跳過波接<strong>空中滾動衝撞</strong>急速拉近，以及開 <strong>SA2</strong> 時遠距懲罰發波；本田則以超級頭槌貫穿暗影，近身後以頭槌／百貫落與指令投壓縮空間。</li>
+<li><strong>隆（Ryu）／肯（Ken）／豪鬼（Akuma）</strong>：中距離是道服系的優勢區（對上 JP 不需在遠距離丟火球對波，改以普通攻擊與切入手段作戰即可；但 JP 的中距離 <code>5HP</code>、<code>2MP</code> 判定極強且持續時間長，切勿盲目走路或起跳），倒地後多用<strong>壓持續波動拳</strong>封鎖 JP 的失憶當身；抓到 JP 蹲重腳（2HK，-6）或惡作劇（3HP，-14）破綻時務必打滿確反。</li>
+<li><strong>傑米（Jamie）</strong>：
+<ul>
+<li><strong>下重腳（<code>2HK</code>）與綠衝穿波／偷喝</strong>：JP 對 Jamie 的下重腳幾乎難以給出高回報確反（近距理論上雖可用 <code>5MK</code> 接綠衝確反，但有效距離極短極易失誤、一失誤就是送 Jamie 喝酒，多數情況 JP 頂多改用 <code>2MK</code> 確反），因此抓 JP 揮技空振時直接按 <code>2HK</code> 就對了！<code>OD 醉疾步（OD 推掌）</code> 可直接穿過 JP 的拐袋魔幽靈，全螢幕距離也可用 <code>生綠衝 6HK</code> 穿波打出 Punish Counter 再接 <code>2MK</code> 連段喝酒；當 JP 忌憚綠衝壓力不敢亂放波或地刺時，Jamie 更能反過來開綠衝過去什麼都不按直接「偷喝一口」；而反應窗口極短、幾乎無法被 4 幀小技點掉的綠衝 <code>5HP</code> 也能充當壓制盾牌並潰掉 JP 飛行道具接 <code>2HP</code> 打滿。</li>
+<li><strong>Lv.1 無影腳釣對空、Lv.4 OD 流酔拳差合與 OD 當身對策</strong>：實戰優先拿至少 1 層醉意解鎖空中急降踢（無影腳），能改變空中落地軌道專門釣出 JP 強勢的 <code>2HP</code> 對空空振再反打 Punish Counter（可混用 OD 無影腳、落身前誘騙或假喝酒突襲前跳）；目標連段命中接輕張弓腳 → 兩次前衝黏住 JP，在空間門傳送後用 DP 對空也能接連段以輕張弓腳收尾帶入安全跳（現代模式單鍵昇龍對空輕鬆，想找副角針對 JP 也很推）。壓 JP 起身疊招若對方開 OD 當身（失憶），可用 <code>5MP</code> 接輕拳再出昇龍（張弓腳）利用無敵時間穿過，逼 JP 猜跳走或被直接摔；升到醉意 Lv.4 後，對 JP 遠距離牽制可直接用發生僅 <strong>13 幀</strong>的 <code>OD 流酔拳（236PP）</code> 做差合（Punish Counter 還有 <strong><code>+8</code> 幀</strong>可接 <code>2MK</code> 大連段）。</li>
+</ul>
+</li>
+<li><strong>維加（Vega / M. Bison）</strong>：若 JP 不停垂直跳躲雙膝，對方空中出招可用 <code>5HK</code> 打下來、純垂直跳觀察則走到可用 <code>j.MP</code> 打到的距離（剛好在 JP <code>2MK</code> 射程外）；見 JP 氣功接假動作或地刺後可直接「生綠衝雙膝」打穿，被設置空間門時也可用邪影飛昇飛走或 <code>OD 念力粉碎擊</code> 強行突進。</li>
+<li><strong>阿鬼（A.K.I.）</strong>：保持中距離耐心走位，利用猛毒牙（穿波屬性）或前跳抓他放地刺的瞬間；壓起身時多用安全跳與「先點小技再投」／空跳交錯，防範他的極限技版失憶。</li>
+<li><strong>桑吉爾夫（Zangief）／瑪濃（Manon）</strong>：在死角距離待機，JP 跳開就往角落逼、空間門設置期間因 JP 無法出遠距指令投可大膽前走施壓；面對瞬移過來，看得清前側落點就用雙重金臂勾（<code>2PP</code>）或對空技打下，不確定正逆向時則可用<strong>後跳輕腳（<code>j.LK</code>）</strong>邊攔截邊拉開安全距離；面對彈幕看不清時寧可普通防禦往前走，別在遠處亂按撥擋被遠距指令投抓爆。</li>
 </ul>
 <hr />
 <h2>確反懲罰速查</h2>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th style="text-align: left;">傑米招式（指令／俗稱）</th>
+<th style="text-align: left;">JP 招式（指令／名稱）</th>
 <th style="text-align: center;">被防幀數</th>
-<th style="text-align: left;">推薦確反與注意重點</th>
+<th style="text-align: left;">推薦確反方式與注意重點</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>SA1 武麗禽（<code>236236K</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-60</code> / <code>-93</code></strong></td>
-<td style="text-align: left;">無按 <code>↓</code> 中斷喝酒時大破綻，務必目視確認後再出重確反</td>
+<td style="text-align: left;"><strong>惡作劇（<code>3HP</code>）</strong></td>
+<td style="text-align: center;"><strong><code>-14</code></strong></td>
+<td style="text-align: left;">無論直接防住或完美撥擋都確定吃 <strong>DI</strong> 與重攻擊連段</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>流醉腳第 3 段（<code>236P~6K~6K</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-49</code></strong></td>
-<td style="text-align: left;">第 2 段 <code>-15</code>、第 3 段喝酒高達 <code>-49</code>，前衝打滿最大連段</td>
+<td style="text-align: left;"><strong>風神（<code>236P</code>）輕／中版</strong></td>
+<td style="text-align: center;"><strong><code>-10</code> / <code>-8</code></strong></td>
+<td style="text-align: left;">輕版 <code>-10</code>、中版 <code>-8</code> 皆可確反（<strong>重版 <code>+4</code>、OD 版 <code>+2</code> 為 JP 正幀，勿搶！</strong>）</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>張弓腳（<code>623K</code>，昇龍）</strong></td>
-<td style="text-align: center;"><strong>輕 <code>-45</code>／中重OD <code>-43</code></strong></td>
-<td style="text-align: left;">第 1 段沒中不會派生，落地超過 40F 空檔直接打最痛連段</td>
+<td style="text-align: left;"><strong>拐袋魔（<code>236K</code>）近距離</strong></td>
+<td style="text-align: center;"><strong>輕 <code>-6</code>／中重 <code>-8</code></strong></td>
+<td style="text-align: left;">近距離防住可直接確反（遠距視彈道改善；<strong>OD 版為 <code>+25</code> 正幀</strong>）</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>幻醉舞（<code>2HK~HK~P</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-28</code></strong></td>
-<td style="text-align: left;">蹲重腳後硬派生第 2 段轉身踢，直接 DI 或前衝重攻擊痛罰</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>疾步仙掌（<code>214P~6P</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-23</code></strong></td>
-<td style="text-align: left;">Lv4 專屬醉疾步追加掌擊，無論普通或 OD 版被防皆重確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>爆迴（<code>236K</code>，穿波迴旋踢）</strong></td>
-<td style="text-align: center;"><strong>輕 <code>-12</code>／中 <code>-16</code>／重 <code>-17</code>／OD <code>-43</code></strong></td>
-<td style="text-align: left;">Lv2 解鎖，全版本大破綻（小心 3 格氣時最後一段可取消 SA3／OD 可取消 SA2）</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>亂醉旋（<code>6HK &gt; 4HK &gt; P</code>）</strong></td>
-<td style="text-align: center;"><strong>立即 <code>-13</code>／延遲 <code>-9</code></strong></td>
-<td style="text-align: left;">Lv4 解鎖，只要沒取消必殺技皆可直接用中／重攻擊確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>圓月腳（<code>6MK &gt; MK</code>）／酩酊襲（<code>4HP &gt; HP &gt; HK</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-14</code>／<code>-11</code>（3 段 <code>-20</code>）</strong></td>
-<td style="text-align: left;">第 1 段皆 <code>-3</code> 安全，看到第 2 段以上衍生被防一律重確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>蹲重腳（<code>2HK</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-11</code></strong></td>
-<td style="text-align: left;">即使最遠距離被防或空振，多數角色皆可用 <code>2HK</code> 或 10F 內重攻擊確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>銳鐘打（<code>5LP &gt; 5LK &gt; 5MP</code>）</strong></td>
-<td style="text-align: center;"><strong>2 段 <code>-8</code>／3 段 <code>-10</code></strong></td>
-<td style="text-align: left;">Lv1 解鎖，防到第 2 段用 8F 內長技插斷，打完第 3 段重確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>天晴腳（<code>2KK</code>）／蹲重拳（<code>2HP</code>）</strong></td>
-<td style="text-align: center;"><strong><code>-8</code></strong></td>
-<td style="text-align: left;">單發未取消時可用 8 幀以內中攻擊（<code>2MP</code>/<code>2MK</code>）確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>流醉拳（<code>236P</code>，Lv0～3）</strong></td>
-<td style="text-align: center;"><strong>1 段 <code>-6</code>／2 段 <code>-9</code>～<code>-13</code>／3 段 <code>-13</code>～<code>-17</code></strong></td>
-<td style="text-align: left;">Lv0～3 第 1 段近距可罰，遠距先防等第 2～3 段重罰；<strong>Lv4 第 1 段與 OD 前兩段皆為 <code>-3</code> 安全</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>醉疾步（<code>214P</code>，推掌）</strong></td>
-<td style="text-align: center;"><strong>輕中 <code>-6</code>／重 <code>-3</code>／OD <code>-1</code></strong></td>
-<td style="text-align: left;">輕中版貼身可罰、尖端壓持續安全；重版與 OD 版全距離安全</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>空掃腳（<code>6HPK</code>，動力反攻）</strong></td>
+<td style="text-align: left;"><strong>蹲重腳（<code>2HK</code>）／蹲重拳（<code>2HP</code>）／站中拳（<code>5MP</code>）／雷箭第 2 段</strong></td>
 <td style="text-align: center;"><strong><code>-6</code></strong></td>
-<td style="text-align: left;">貼身擋到可用 5～6 幀輕拳或中拳確反</td>
+<td style="text-align: left;">貼近防住可用 4～6 幀輕／中攻擊確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>史詩（<code>6HK</code>）／飛龍濟蘭特（<code>5HK~HP</code> 收尾）</strong></td>
+<td style="text-align: center;"><strong><code>-5</code> / <code>-4</code></strong></td>
+<td style="text-align: left;"><code>6HK</code> 被防 <code>-5</code>、<code>5HK~HP</code> 中／下段收尾被防 <code>-4</code>，輪到我方反擊</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>戰神（<code>22P</code>，地刺）</strong></td>
+<td style="text-align: center;"><strong>普通 <code>-2</code>／OD <code>+3</code></strong></td>
+<td style="text-align: left;">防住普通版後前墊步／生綠衝搶空間來得及；OD 版為 JP 有利</td>
 </tr>
 </tbody>
 </table></div>
 <hr />
-<h2>七、實戰情境、S4 版本調整與訓練場菜單</h2>
+<h2>訓練模式對策練習菜單</h2>
+<p>對陣 JP 最靠肌肉記憶，建議在訓練模式為假人錄製以下 4 組隨機播放槽位，每次開打前熱身 5 分鐘：</p>
 <ol>
-<li><strong>已由官方數據裁決之常見誤區（請以本篇數據為準）</strong>：
+<li><strong>槽位 1（全螢幕地刺推進）</strong>：錄製 <code>22MP / 22HP</code>（戰神地刺）連續牽制，練習遠距離「走半步 → 拉斜下 Parry」回氣推進，以及中距離防住普通地刺後立刻「生綠衝」搶進 2.5 身位內。</li>
+<li><strong>槽位 2（高低暗影與假動作／指令投）</strong>：混合錄製 <code>236MK</code>（中段）、<code>236HK</code>（下段）、<code>236[K]</code>（假動作）與 <code>214K</code>（擁抱），練習「等暗影飛近再按 Parry」，一聽到擁抱高音調／紅光立刻前跳打滿 Punish Counter。</li>
+<li><strong>槽位 3（空間門瞬間瞬移與夾攻）</strong>：錄製 <code>214P</code> 架門後隨機接「瞬移（<code>214P~214LP/MP</code>）」、「手動引爆（<code>214P~214HP</code>）」或「綠衝前壓」，練習站在門前／後、見紫光立刻用對空技或 <code>5LP</code> 擊墜瞬移，以及用 <code>2HK</code> 掃倒綠衝過來的本體順便消門。</li>
+<li><strong>槽位 4（起身 OD 當身與 DI／Just Parry 反制）</strong>：設定假人倒地起身隨機出「<code>22KK</code>（OD 失憶）」或「站防」，練習 <code>2LP</code> 輕攻壓起身後的應變，以及假裝靠近後微後退／垂直空跳騙出 35 幀揮空後打滿最大懲罰連段；進階可另錄「<code>5HP → 236K</code>」練習抓空隙按 DI 與 Just Parry 複合重攻擊。</li>
+</ol>
+<hr />
+<h2>版本變化與 S4 平衡調整動態</h2>
+<p>相較於早期版本，Season 4（包含 S4 開季與 8 月平衡調整）針對 JP 的逼防與部分壓制進行了細節調整，實戰面對 JP 時可特別留意以下變化（S4 調整，建議以訓練模式實測確認）：</p>
 <ul>
-<li><strong>醉意等級與傷害倍率</strong>：官方完整設定為 <strong>Lv0 <code>90%</code> → Lv1 <code>95%</code> → Lv2 <code>100%</code> → Lv3 <code>105%</code> → Lv4 <code>110%</code></strong>（SA2 絕唱魔身期間固定為 <code>105%</code>），並非喝滿 4 杯才回到 100%。</li>
-<li><strong>醉疾步（<code>214P</code>）與流醉拳（<code>236P</code>）被防幀數</strong>：輕／中版醉疾步與 Lv0～3 普通流醉拳第 1 段被防皆為 <strong><code>-6</code> 幀</strong>（舊影片標示 <code>+6</code> 幀為從防守方視角表述之「我方有利 6 幀」）；重版醉疾步（<code>214HP</code>）在現行版本已調整為 <strong><code>-3</code> 幀</strong>（安全無確反），OD 流醉拳第 2 段也已調整為 <strong><code>-3</code> 幀</strong>（安全無確反）。</li>
-<li><strong>蹲重腳（<code>2HK</code>）確反判定</strong>：現行版本傑米 <code>2HK</code> 被防為 <strong><code>-11</code> 幀</strong>（第 1 段被防時額外 +1 幀硬直且受擊框前伸），除極少數手極短且站在最極限尖端的狀況外，絕大多數角色皆可用 10～11 幀技或自身蹲重腳穩定確反。</li>
+<li><strong>重拳與前＋拳系近距離逼防（Proximity Block）調整</strong>：<code>5HP</code> 等長距離牽制命中或防禦時，對手更快脫離強制原地站防判定範圍，讓你在中距離更容易透過後退走位避開後續壓制（S4 調整，建議以訓練模式實測確認）。</li>
+<li><strong>空間門傳送操作與「後投接空間門」削弱</strong>：S4 新增了以中拳、重腳、蹲輕／中腳等多種按鍵直接從空間門傳送的派生方式，並允許依前後方向微調部分必殺技強度；同時過去 JP 依賴「後投＋引爆空間門」輕鬆帶入完整角落壓制的套路遭到調整，投技後的追打有效幀窗口變得更嚴格，部分特定攻擊命中後也無法再用投技反擊對手，整體讓防守方在吃投或被設置後較有喘息空間（S4 調整，建議以訓練模式實測確認）。</li>
 </ul>
-</li>
-<li><strong>S4（Year 4）近期平衡調整對策重點</strong>：
-<ul>
-<li><strong>立回注意 <code>5HK</code> 判定變長</strong>（S4 調整，建議以訓練模式實測確認）：<code>5HK</code> 第 2 個有效幀延伸判定後中遠距更易命中，若對手頻繁甩 <code>5HK</code> 摸獎，立回請多置放<strong>垂直跳</strong>同時克制 <code>5HK</code>、醉疾步與生綠衝。</li>
-<li><strong>Lv3 角落警戒「酩酊襲（<code>4HP &gt; HP &gt; HK</code>）」撞牆</strong>（S4 調整，建議以訓練模式實測確認）：第 2 段現可取消必殺技，且第 3 段在角落命中可觸發撞牆並改為擊倒有利，使傑米在 Lv3 以上取得貼牆壓制與點辰的威脅大增。</li>
-<li><strong>OD 流醉拳第 2 段與重／OD 醉疾步更易延續壓制</strong>（S4 調整，建議以訓練模式實測確認）：OD 流醉拳第 2 段被防現為 <code>-3</code> 幀安全（切勿照舊印象按確反）；重版與 OD 醉疾步在有利命中時減少推離距離並新增震動提示，須留意他更貼近後的壓起身與點辰威脅。</li>
-</ul>
-</li>
-<li><strong>面對「狂飲流」與「壓制流」傑米的策略調整</strong>：
-<ul>
-<li>遇到開場不管三七二十一就後退裸喝、連段只接流醉腳喝酒的「狂飲流」傑米，請積極往前推進壓縮他的畫面空間，讓他每喝一口酒都必須付出退到版邊角落的代價。</li>
-<li>遇到在 Lv2 就開始大量用輕張弓腳／輕爆迴接安全跳與綠衝黏人的「壓制流」傑米，則不要急著搶招，優先利用「防住 <code>DR 5HP</code> 後往後走一步」與「原地受身」瓦解他的攻勢，消耗他的動力量表後再反守為攻。</li>
-</ul>
-</li>
-<li><strong>訓練模式特訓菜單（對策傑米 4 大實戰錄影）</strong>：
-<ul>
-<li><strong>槽位 1（<code>5LK</code> 偷幀 DI vs 42F 安全跳）</strong>：在角落錄製「輕張弓腳擊倒 → 空揮 <code>5LK</code> → DI」與「輕張弓腳擊倒 → 前跳安全跳（混用跳攻擊與空跳摔）」隨機播放，練習看到 <code>5LK</code> 空揮秒按反 DI，並切換「精準防禦 vs 模糊 4 幀輕拳」拆解安全跳。</li>
-<li><strong>槽位 2（角落前摔喝 1 杯 → <code>5MK</code> 壓起身）</strong>：錄製傑米在角落前摔按住喝酒後出 <code>5MK</code>，專注練習起身抓準 <code>5MK</code> 時機按出完美撥擋（Just Parry），戒除亂凹 OD 無敵技的習慣。</li>
-<li><strong>槽位 3（<code>5HP</code> 第 2 段條件式反 DI）</strong>：錄製傑米打「<code>5HP</code> 前兩段取消 DI」與「<code>5HP</code> 打完三段防禦停手」，練習在第 2 段被防瞬間按 DI 的條件式反制與三段後搶 4～6 幀反擊。</li>
-<li><strong>槽位 4（<code>DR 5HP</code> 後續讀心）</strong>：錄製傑米開生綠衝接 <code>5HP</code> 後分別接「<code>2LP×2</code>」、「前走摔」與「<code>2MK</code>」，練習防住後微後退閃摔並防輕拳，以及看到 <code>2MK</code> 前搖改搶 4 幀輕拳打斷。</li>
-</ul>
-</li>
+<hr />
+<h2>實戰情境與流派差異提醒</h2>
+<ol>
+<li><strong>遠距離「動力撥擋」與「普通防禦」的比例取捨</strong>：面對喜愛在全螢幕連發戰神（地刺）與拐袋魔的 JP，<strong>晚按撥擋（甚至狙擊完美撥擋接生綠衝）</strong>是維持動力量表健康的核心；但若對手頻繁混入<strong>拐袋魔佯攻（236[K] 假動作）</strong>與<strong>擁抱（214K 遠距指令投）</strong>，則應降低預先撥擋頻率，改以「前走＋最後一刻看清動作再擋／前跳」為主。</li>
+<li><strong>空間門（出發，214P）出現時的突進判斷</strong>：當 JP 在中近距離強行裸架空間門（一般版總長 50 幀、極限技版 40 幀）時，若我方已在生綠衝可及範圍內，直接<strong>生綠衝打中 JP 本體即可讓空間門直接消失</strong>；但若距離過遠、空間門已成形且即將引爆（第 150 幀／110 幀），切勿盲目綠衝撞進尖刺，應先穩守防住爆炸再推進。</li>
 </ol>
 <hr />
 <h2>相關影片實戰手冊</h2>
 <p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
 <ul>
-<li><a class="xref" href="../m/468.html">468 新手應援：傑米對策完全版 Year4對應新角色徹底對策2</a> — Year 4 傑米全覽對策、流醉拳三段心理博弈、補正切偷幀 DI、吃連段按上防點辰與訓練場 3 大錄影菜單。</li>
-<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a> — 第 4 季傑米 <code>5HK</code> 判定延伸、酩酊襲撞牆、OD 流醉拳第 2 段安全化與醉疾步推離調整解析。</li>
-<li><a class="xref" href="../m/106.html">106 吉米戒酒防守與流派招式破綻解析</a> — 維持 <code>5MK</code> 外側蹲防黃金站位，以及防住 <code>DR 5HP</code> 後「微後退 vs 搶 4 幀」完整決策樹。</li>
-<li><a class="xref" href="../m/856.html">856 傑米對戰攻略：如何有效應對與克制傑米</a> — 遠距離隨機 OD 醉疾步（20F）反制、<code>2HK</code>／<code>5HK</code>／中醉疾步距離陷阱破解，以及抓無影腳後賭 OD 張弓腳技巧。</li>
-<li><a class="xref" href="../m/067.html">067 吉米戒酒拳法與三連擊破解</a> — 被 OD 醉疾步擊倒防誤出後受身的「前、Parry、前」綠衝追擊操作，以及 <code>5HP</code> 不可 DI 反制重點。</li>
-<li><a class="xref" href="../m/802.html">802 別被騙了！8種常見假壓制序列與破解方法指南</a> — 防住 <code>5HP</code> 第 2 段即時按 DI 條件式反制，以及完美撥擋 <code>DR 5HP</code> 第 1 段後的 5 幀搶招門檻。</li>
-<li><a class="xref" href="../m/1033.html">1033 【快打 6 新手應援】一邊閱讀觀眾留言一邊補充解說角色對策！maitan 努力讀留言中！【角色對策番外篇】</a> — 角落安全跳循環「模糊輕拳 vs 精準防禦」進階切換，以及輕拳×2 後用 <code>2MP</code> 反擊 <code>2MK</code> 的距離原理。</li>
-<li><a class="xref" href="../m/650.html">650 現代莉莉對策：OD無影蹴與雙擇防守解析（MR 1800）</a> — 應對安全跳與 OD 無影腳的「前走 Fuzzy」閃避法，以及 <code>j.LK</code> 接 OD 點辰的預兆辨識。</li>
-<li><a class="xref" href="../m/1439.html">1439 傑米全新調整與實戰技巧（設定與重疊攻擊）</a> — 拆解傑米角落前摔喝酒（<code>+7</code> 幀）接 <code>5MK</code> 與 SA1 喝酒套路，從進攻方視角反推防禦時機。</li>
-<li><a class="xref" href="../m/1929.html">1929 【M莉莉角色對策】傑米綠衝重P與中足取消的對策【大師】</a> — 解析傑米生綠衝「初速慢、後半段加速」的誘投特性與防住 <code>DR 5HP</code> 後的後退防摔思路。</li>
-<li><a class="xref" href="../m/225.html">225 全角色特殊篇最新版大典</a> — 警惕 Lv0 傑米起身極高機率凹 OD 張弓腳的誘招防守，以及中距離後撤飲酒的綠衝懲罰要領。</li>
-</ul><nav class="pager"><a href="c75.html">← C75 應對英格麗特（Ingrid）</a><a href="../index.html">返回總覽目錄</a><a href="c77.html">C77 對遠程牽制型角色（JP 等）的應對重點 →</a></nav>
+<li><a class="xref" href="../m/063.html">063 JP 快打甘道夫遠程牽制徹底破解</a>：詳解原地起身原則、全螢幕三階段接近法、<code>OD 當身</code> 後反擊與 <code>SA2</code> 防禦節奏。</li>
+<li><a class="xref" href="../m/095.html">095 擊潰 JP 遠程牽制全方位對策大典</a>：涵蓋 <code>2HK</code> 掃倒消門、<code>5HP</code> 微走一步差合、<code>SA2</code> 暗轉複合防禦與燒盡防範鐵則。</li>
+<li><a class="xref" href="../m/115.html">115 全角色關鍵死穴與速效對策寶典</a>：精簡彙整空間門禁隨意撥擋、中距空跳騙招與單開 <code>SA2</code> 後跳脫逃三要訣。</li>
+<li><a class="xref" href="../m/118.html">118 最新版JP空間牽制徹底破解指南</a>：日本職業選手 ACQUA 拆解空跳誘騙 <code>2HP</code> 揮空、<code>5HP</code> 取消 DI 反擊、<code>2MK</code> 命中後插招前跳與先打小技再投防當身。</li>
+<li><a class="xref" href="../m/155.html">155 最新版 JP 射擊模式與棘刺陷阱完全破解</a>：深入說明步進撥擋推進、2.5 身位黃金臨界點、空間門在場無法出指令投與 4 槽位訓練場菜單。</li>
+<li><a class="xref" href="../m/483.html">483 Pugera：快打6鬼門 JP 戰，MR 2000 肯對戰回放教練課</a>：職業教練拆解減少廉價被彈、藍防複合昇龍／<code>5HK</code> 確反與 <code>5HK</code> 防後交 D 反消解夾攻。</li>
+<li><a class="xref" href="../m/562.html">562 【現代莉莉角色對策】OD 記憶體對策！懲罰過於賴皮的性能！【MR 1800】</a>：詳解 <code>OD 失憶</code> 炸彈與 Just Parry 拉長間隔的隱藏機制，以及版邊 <code>SA2/SA3</code> 與 1 次後墊步反制。</li>
+<li><a class="xref" href="../m/604.html">604 對決 JP 的波動戰！蓋爾如何製造機會讓跳攻擊手順過版</a>：專篇解析蓋爾如何用音速刃接音速十字壓制 JP 地刺並創造安全前跳時機。</li>
+<li><a class="xref" href="../m/707.html">707 快打 6：JP 的對策與使用方式</a>：整理對戰 JP 的 Parry 擋中下彈、穿波突進、中近距取消必殺按 DI 與垂直跳懲罰當身。</li>
+<li><a class="xref" href="../m/1432.html">1432 【快打6】環境強角「JP」的有利角色就是這隻。覺得頭痛時非常值得一試的選擇</a>：職業選手 Shuto 示範傑米如何用 <code>2HK</code>、綠衝偷喝與無影腳釣 <code>2HP</code> 全面壓制 JP。</li>
+<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a>：說明第 4 季逼防範圍調整與空間門傳送／後投接門的實戰改動方向。</li>
+<li><a class="xref" href="../m/2076.html">2076 快打旋風 6 S4 8 月更新全角色平衡調整詳解</a>：整理 S4 8 月更新對 JP 必殺技方向強度與追擊限制的調整重點。</li>
+</ul><nav class="pager"><a href="c75.html">← C75 傑米（Jamie）對策</a><a href="../index.html">返回總覽目錄</a><a href="c77.html">C77 韓蛛俐（Juri）對策 →</a></nav>
     </section>
   </main>
 </div>

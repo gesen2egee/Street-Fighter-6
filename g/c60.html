@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隆對策與相關立回｜快打旋風 6 實戰指南</title>
+<title>阿鬼（A.K.I.）對策｜快打旋風 6 實戰指南</title>
 <link rel="stylesheet" href="../style.css">
 <script>try{var t=localStorage.getItem('sf6-guides-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
@@ -19,396 +19,246 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C60 Ryu 隆（ryu） 對策</div><header class="ph"><span class="pnum">C60</span><h1>隆對策與相關立回</h1></header><p>面對隆（Ryu）的時候，最讓人煩躁的就是他遠遠丟波動拳消耗你的耐心、抓你跳入就用昇龍拳打下來，一不小心被摸到進了角落，血條直接少一半。這篇指南會帶你拆解隆的波動拳節奏、電刃練氣後的強化電刃波動拳與波掌擊，以及他在中距離最愛按的拳腳與特殊技陷阱，適合經常被隆壓著打、想突破龜波節奏的玩家。</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / 角色對策（C60–C91）</div><header class="ph"><span class="pnum">C60</span><h1>阿鬼（A.K.I.）對策</h1></header><p>阿鬼（A.K.I.）最讓人頭疼的，就是她一邊丟出<strong>紫煙炮（俗稱毒球，214LP）</strong>與<strong>紫泡泉（214MP）</strong>佈陣，一邊透過<strong>蛇輕功（236K）</strong>、<strong>動力箭步（綠衝）</strong>與<strong>惡鬼蛇行（2PP）</strong>欺近貼身。一旦我方中毒，只要吃到一記<strong>毒破裂（Toxic Blossom）</strong>觸發招式或「補正切（Reset）」陷阱就會瞬間失血過半。這篇已依 Capcom 官方最新幀數與系統規則全面校對，帶你用正確觀念破解阿鬼的彈幕、逃跑與毒破裂連攜。</p>
 <blockquote>
 <p><strong>⚡ 一分鐘懶人包</strong><br />
-1. <strong>別留在遠距離跟隆耗</strong>：用<strong>動力撥擋（Drive Parry）</strong>邊擋邊往前走（普通防禦會損耗較多動力量表且擊退距離較大），進到「能跳入打完整連段」的中距離給他壓力。<br />
-2. <strong>區分波動強度，善用垂直跳與向後受身</strong>：輕波動（16 幀發生、彈速慢）有安全波動距離套路，可於近距離垂直跳（沒動力槽時特別推薦）或抓完美撥擋瞬間微緩衝前跳；重波動（12 幀發生、彈速快）多靠撥擋前走或近距離拚完美撥擋反打。場中被普通投摔倒記得長按兩顆以上攻擊鍵<strong>向後受身（Back Rise）</strong>拉開距離蹲防化解連續摔。<br />
-3. <strong>面對電刃波動拳與波掌擊（<code>214P</code>）別誤判幀數</strong>：<code>電刃波動拳</code>貼身被防 <strong>-1 幀</strong>（<code>電刃極限（OD）波動</code> <strong>+2 幀</strong>）；<code>輕波掌擊</code>被防 <strong>-3 幀</strong>（常當波動假動作釣撥擋）；<code>中波掌擊</code>被防為 <strong>-6 幀</strong>（並非 -11，要用 <strong>4～6 幀快招</strong>確反，9 幀蹲重腳來不及！）；<code>重波掌擊</code>發生 <strong>30 幀</strong>、被防 <strong>+2 幀</strong>（可預讀或看動作按 DI／動力反攻插斷）；<code>電刃波掌擊</code>（20 幀、<strong>+3</strong>）與 <code>OD 波掌擊</code>（18 幀、<strong>+3</strong>，電刃 OD <strong>+4</strong>）防住後切勿亂伸手！<br />
-4. <strong>上段足刀、龍捲旋風腳與 OD 昇龍確反要訣</strong>：<code>輕／中／OD 上段足刀</code>被防分別為 <strong>-11 / -8 / -18 幀</strong>（中攻擊取消中足刀非真連防，可完美撥擋或 DI 插入）；<code>重上段足刀</code>發生 <strong>27 幀</strong>、被防僅 <strong>-3 幀</strong>（不會受到普通確反，改用後退差返或重拳後看動作按 DI）。<code>龍捲旋風腳（全強度 -13～-15 幀）</code>一律改用<strong>站防</strong>，看隆落地瞬間出招即可穩定確反。<br />
-5. <strong>分清「鳩尾碎擊（<code>6HP</code>）」與「鎖骨碎擊（<code>6MP</code>）」</strong>：<code>鳩尾碎擊（前重拳 6HP，大ゴス）</code>發生 20 幀、被防 <strong>+3 幀</strong>，為<strong>上段攻擊（蹲防即可擋）</strong>；近期 S4 調整縮短了其被防推開距離，近身防住後隆幾乎可直接進入投距，遠端防住則可用微延遲後跳躲摔，且搶招須防範他接 <code>7F 上突（4HP）</code>與我方 <code>4F</code> 輕拳相殺。<code>鎖骨碎擊（前中拳 6MP）</code>發生 20 幀、被防 <strong>-3 幀</strong>，才是必須站防的<strong>中段攻擊</strong>。起身多用<strong>延遲解摔（Delay Tech）</strong>化解打擊與投二擇。<br />
-6. <strong>識破「現代隆」與「消幀持續中段」破綻</strong>：現代操作隆刪除了 <code>站中腳（5MK）</code>與 <code>斧踢（4HK）</code>，且<code>輔助輕連段</code>結尾會自動接輕龍捲（被防 <strong>-15 幀</strong>直接痛打滿連段）、<code>上段雙連擊（5HP~HK）</code>被防 <strong>-8 幀</strong>；擊倒後看到隆原地空揮輕龍捲或重上段足刀，實為刻意消幀壓第 1 幀持續中段<code>鎖骨碎擊（6MP）</code>，起身務必站防。</p>
+1. <strong>看到紫煙炮（毒球）不要一直後退</strong>：遠距純防毒球太虧，請邊防邊往前走縮短距離；普通輕版<strong>紫煙炮（214LP）</strong>總動作長達 <strong>52 幀</strong>，但要注意她從 <strong>第 35 幀起可取消 OD 蛇輕功</strong> 閃避，抓準時機再前跳或進攻。<br />
+2. <strong>區分 OD 紫煙炮與衍生追擊</strong>：<strong>OD 紫煙炮（214PP）被防是阿鬼 +1 幀有利</strong>（別以為有空檔就亂搶）；若她接著按出<strong>OD 紫煙追（214PP~6P）</strong>被防則是 <strong>-13 幀</strong>大破綻（但 S4 後被防也會上毒，用撥擋 Parry 可避免中毒）。<br />
+3. <strong>角落抓「OD 蛇輕功」靠投技，同時盯緊前跳逃脫</strong>：<strong>OD 蛇輕功（236KK）</strong>第 1～34 幀（穿過換邊時第 1～48 幀）對打擊與飛行道具完全無敵，想阻止她逃出角落，請用<strong>普通投（投技重疊）</strong>或<strong>「輕拳＋複合投」</strong>來抓，並隨時盯防她前跳搶換邊。<br />
+4. <strong>中毒後別亂按解摔，記住「命中阿鬼就會立刻解毒」</strong>：中毒狀態下被<strong>蛇頭鞭（236P）</strong>、<strong>猛毒牙（2PP~P）</strong>或<strong>紫煙追（214P~6P）</strong>打中會觸發毒破裂（崩潰或強制浮空），寧可吃普通投也別亂按解摔；只要成功打中阿鬼就能馬上解除毒素，連段中看到她突然蹲下進架式，趕快按跳躲補正切！<br />
+5. <strong>防範「惡鬼蛇行（2PP）」雙擇靠模糊跳或延遲輕拳</strong>：看到她用重攻擊取消進<strong>惡鬼蛇行（2PP／↓＋兩拳鍵）</strong>，先蹲防擋住 11 幀發生的<strong>蛇連咬（2PP~K，被防 -3）</strong>，再抓 <strong>約 12～14 幀的窗口拉「上」</strong>（模糊跳）或點按 <strong>延遲 4 幀輕拳</strong>，就能同時應對 23 幀發生的指令投<strong>雁字縛（2PP~LP+LK）</strong>。</p>
 </blockquote>
 <hr />
-<h2>一、破除波動拳節奏：別在遠距離傻傻陪他耗</h2>
-<p>先掌握隆各版本波動拳的官方幀數基準，判斷防禦後誰能先動：</p>
+<h2>一、破除「紫煙炮（毒球）」彈幕壓制：前走縮距與抓取消空檔</h2>
+<h3>情境：阿鬼拉開距離一直丟紫煙炮，或是放球後跟著衝過來壓制</h3>
+<ul>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>千萬別一直後退</strong>：在防住毒球的同時抓空檔往前走，把距離穩步推進到中距離。</li>
+<li><strong>抓硬直反擊（留意取消 OD 蛇輕功的改動）</strong>：普通版<strong>紫煙炮（<code>214LP</code>）</strong>整體動作長達 <strong>52 幀</strong>（17 幀發生），中距離抓準出手時機可直接<strong>前跳</strong>或用<strong>動力衝擊（DI，26 幀發生）</strong>懲罰；但要注意她可在<strong>第 30～36 幀取消紫煙追（<code>214LP~6P</code>）</strong>，且<strong>第 35～52 幀可取消 OD 蛇輕功（<code>236KK</code>）</strong>閃避，單純看球後才放慢速穿波技容易被她取消躲開，必須在她第 35 幀前打出反擊或算好落點。</li>
+<li><strong>近距離防住毒球後的應對</strong>：如果貼身防住普通紫煙炮（近距被防為 <strong>-10</strong>，視距離遞減），她若強行接衍生攻擊（如<strong>紫煙追 <code>214LP~6P</code>，被防 -16</strong>）就會送出巨大破綻；而若是對上<strong>OD 紫煙炮（<code>214PP</code>）</strong>，記住第一段毒球<strong>被防是阿鬼 +1 幀有利</strong>（且距離越遠越有利），<strong>千萬別硬用走近防守</strong>以免送她免費繼續壓制，先穩住防禦；若她接著出 <strong>OD 紫煙追（<code>214PP~6P</code>）</strong>，要留意 S4 調整後這招<strong>即使被防也會強制上毒</strong>，遠距可用<strong>撥擋（Parry）</strong>避免中毒，近距擋住則抓準她 <strong>-13 幀大破綻</strong>重攻擊確反（打中她就能同時解毒！）。另外她的毒泡硬直在所有飛道具角色中算非常長，中距離看到毒泡或輕鞭出手用 DI 常常都能撞到，連她的「輕拳連打接泡泡」壓制也能隨時用 DI 打斷；但遠距離時她的飛撲跟滑行其實很不安全，自己別亂丟過多火球送她穿波機會。</li>
+<li><strong>看穿「OD 紫煙炮／紫煙炮跟進綠衝」的壓制縫隙與反應反制</strong>：<ul>
+<li><strong>綠衝跟進後哪些能插招、哪些不能亂動</strong>：阿鬼在綠衝進場後最常接 <strong><code>6HK</code>（<code>+2 + 4 = +6</code> 幀）</strong>、<strong><code>2MK</code>（<code>+1 + 4 = +5</code> 幀）</strong>、<strong><code>5MP</code>（<code>-3 + 4 = +1</code> 幀）</strong>或<strong><code>3MP</code> 中段（<code>-3 + 4 = +1</code> 幀）</strong>。注意：<strong>綠衝 <code>5MP</code> 被防其實只有 <code>+1</code> 幀</strong>，若她貪心想貼近走路抓投，直接點 <strong>4 幀輕攻擊就能打掉她的投技</strong>！至於連續壓制，<strong>「綠衝 <code>6HK &gt; 2MK</code>（1 幀空隙）」</strong>與<strong>「綠衝 <code>2MK &gt; 2MK</code>（2 幀空隙）」</strong>皆無法用 4 幀輕拳插招（亂點必被打康）；但<strong>「綠衝 <code>6HK &gt; 6HK</code>（8 幀空隙）」</strong>與<strong>「綠衝 <code>2MK &gt; 6HK</code>（9 幀空隙）」</strong>中間空隙極大，不但能插 <strong>4 幀輕拳打斷</strong>，因為 <code>6HK</code> 無法取消必殺技，抓準節奏按 <strong>動力衝擊（DI）</strong> 也能穩穩吃掉！</li>
+<li><strong>精準撥擋後的搶攻與「原地受身穿波」</strong>：若在遠距被普通投倒地後發現阿鬼喜歡立刻丟 <code>214LP</code> 佈陣，改用<strong>原地受身</strong>配合角色專屬的無敵穿波技或穿波 SA，往往能直接穿過 52 幀的紫煙炮反殺她；中距離用撥擋擋住毒球或輕鞭時，只要成功觸發精準撥擋（Just Parry），就能利用回復加速的優勢立刻搶進反擊。</li>
+</ul></li>
+<li><strong>動力反攻（Drive Reversal）的最佳施放與避坑時機</strong>：防住 <strong>綠衝 <code>6HK</code>（+6 幀）</strong> 或 <strong>OD 兇襲刺（+2 幀）</strong> 後立刻輸入<strong>動力反攻（<code>6HP+HK</code>，防禦中 20 幀發生、1～22 幀完全無敵）</strong>，幾乎都能穩定把阿鬼彈開並消耗她剛花費 2 格氣後的優勢節奏（僅極少數尖端擦到除外）；但若是防住 <strong>OD 紫煙炮</strong> 就得特別小心，若她停手防禦或取消 <strong>OD 蛇輕功</strong>閃開，<strong>動力反攻被防固定 -6 幀</strong>，會被阿鬼 4 幀蹲輕拳（<code>2LP</code>）或 6 幀站中拳（<code>5MP</code>）穩穩確反。</li>
+<li><strong>對付「慢速紫煙炮＋同步跟進」</strong>：當她丟出輕／OD 紫煙炮並跟著往前走或開<strong>動力箭步（綠衝）</strong>跟在球後面壓過來時，不要急著先跳，<strong>等那顆毒球飛到你身前約 1.5 身位時，果斷拉前大跳「連人帶球一起越過」</strong>！只要成功跳過，阿鬼不但白白浪費氣槽（OD 泡 2 格＋綠衝 1 格），若她有出招還會被你從背後打出懲罰反擊（Punish Counter）滿額連段。</li>
+<li><strong>立回反制鞭子、站重拳（<code>5HP</code>）與「逆向／空跳釣對空」</strong>：<ul>
+<li><strong>蛇頭鞭立回細節</strong>：<strong>中蛇頭鞭（<code>236MP</code>）對蹲姿對手會打空</strong>，中距離保持蹲防即可不讓她白摸；<strong>輕蛇頭鞭（<code>236LP</code>，被防 -8）</strong>揮出時手臂受傷框會往前延伸，中距離防住請用打點較遠的 4～8 幀攻擊（如 <code>5LK</code>／<code>2MK</code>）確反其延伸受傷框，別按太短的 <code>2LP</code> 揮空；而<strong>重蛇頭鞭（<code>236HP</code>）</strong>揮空後手臂受傷框殘留極長，在中距離誘騙她揮空時可用長距離重攻擊（如 <code>5HP</code>）輕鬆差合懲罰。</li>
+<li><strong>跳入與空跳騙招</strong>：阿鬼沒有第 1 幀對打擊完全無敵的昇龍拳，對空主靠接近正上方才穩、且<strong>打不到身後的「重蛇頭鞭（<code>236HP</code>）」</strong>與 <code>2HK</code>，因此進攻阿鬼時<strong>多使用「逆向跳躍（Cross-up）」與「跳重拳（<code>j.HP</code>）」</strong>能有效壓過她的偏慢對空。若她常用 <code>236HP</code> 攔截跳入，可刻意在跳攻擊最前端距離<strong>空跳（Empty Jump）</strong>讓她完全揮空並打出重攻擊懲罰反擊（相對地，她用來抓遠跳的 <code>2HK</code> 打中空跳只會觸發空中重置不會倒地，回報較低）；若她在近距離只揮 <code>5HP</code>（被防 -4）或單發試探，抓節奏出 DI 或前跳也能給予極大壓力。</li>
+</ul></li>
+<li><strong>為什麼</strong>：<br />
+  阿鬼最喜歡你在遠距離乖乖防守毒球與<strong>紫泡泉（<code>214MP</code>）</strong>，這樣她就有充裕時間鋪毒沼、逼迫你或免費跟進衝刺。當你持續前走壓縮她的空間，她就無法安全在視野內無腦放球。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>看到毒球就反射性一直往後跳或後退，結果自己退進角落，被毒陷阱與正幀壓制關到死。</li>
+<li>誤以為 OD 紫煙炮被防是破綻而亂搶招，結果被她 <strong>+1 有利</strong> 的後續搶招反打成截擊（Counter Hit）。</li>
+</ul>
+<hr />
+<h2>二、角落別讓她跑了：破解 OD 蛇輕功、惡鬼蛇行與前跳逃脫</h2>
+<h3>情境：好不容易把阿鬼逼進角落，她卻想用「OD 蛇輕功」、前跳或「惡鬼蛇行」鑽出來</h3>
+<ul>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>壓起身多用「投技重疊（Meaty Throw）」與「輕拳＋複合投（OS）」</strong>：
+  <ul>
+    <li><strong>安全重疊輕拳防無敵 SA</strong>：在阿鬼起身瞬間重疊站輕拳或蹲輕拳後立刻拉防（收招極快），即使她起身暗轉交 <strong>SA1（10F，對打／飛道無敵）</strong> 或 <strong>SA3（10F，完全無敵）</strong>，你都來得及防住並確反她的 <strong>-46／-36 幀</strong>大破綻。</li>
+    <li><strong>抓穿身逃跑的複合輸入（Meaty Light OS）</strong>：先輸入一次重疊輕拳，緊接著第二下故意按<strong>「輕拳＋輕腳（<code>LP+LK</code> 普通投）」</strong>（微延遲連按節奏）！若阿鬼原地防禦或搶按 4 幀輕拳，連按出的第二下輕拳會正常打出壓制或連段；若她發動打擊無敵的 <strong>OD 蛇輕功</strong>穿身，第一下輕拳揮空後系統就會自動執行投技，直接把滑行中的阿鬼抓出來吃<strong>懲罰反擊投（Punish Counter）</strong>！</li>
+  </ul>
+</li>
+<li><strong>高度警戒角落「必前跳逃脫」</strong>：因為沒有第 1 幀完全無敵的 OD 昇龍，加上 <code>j.2HP</code> 與 <code>j.LK</code> 逆向性能很強，絕大多數阿鬼在角落都會頻繁嘗試<strong>前跳換邊</strong>。壓制時切忌無腦每次都零距離硬貼，適度留出一點能反應對空的距離與節奏，看到她起跳直接用對空技或空中投把她砸回角落。</li>
+<li><strong>用 DI 懲罰角落強行續毒</strong>：如果她在角落貼身取消施放<strong>紫煙炮（17F 發生、總長 52F）</strong>或<strong>紫泡泉（26F 發生、總長 46F）</strong>想強行續毒，這段期間有極大的空隙可以隨時按<strong>動力衝擊（DI，26 幀發生、2 次霸體）</strong>穿過去打上牆（但要瞄一眼她有沒有 3 格氣放 <strong>SA3 睚眥</strong> 破甲）。</li>
+<li><strong>為什麼</strong>：<br />
+<strong>OD 蛇輕功（<code>236KK</code>）</strong>在一般移動時第 1～34 幀對打擊與飛行道具無敵，一旦穿過對手身體換邊更延長為<strong>第 1～48 幀全程對打擊與飛行道具無敵</strong>，因此單純壓拳腳或飛行道具會直接穿空讓她換邊逃脫。但 <strong>OD 蛇輕功完全沒有投技無敵</strong>！至於<strong>惡鬼蛇行（<code>2PP</code>／↓＋兩拳鍵）</strong>則只是低姿態伏地移動（<strong>並非耗氣的 OD 招式</strong>，也沒有任何無敵幀），只要被普通投抓到或被下段攻擊掃中就會直接破招，所以<strong>壓起身投技重疊與複合投</strong>是把她留在角落最有效的手段。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>在角落壓阿鬼起身時只顧著出中拳、重拳或飛行道具，結果被一發 OD 蛇輕功穿過換邊，瞬間攻守互換。</li>
+<li>只顧著埋頭貼身打打摔猜拳，忽略阿鬼在角落高頻率「前跳換邊」的逃生習性。</li>
+</ul>
+<hr />
+<h2>三、中毒防禦與混合擇保命術：解毒原則、防毒破裂、破解惡鬼蛇行與兇襲刺</h2>
+<h3>情境：已經中毒了，阿鬼貼身開始打惡鬼蛇行雙擇、蹲中腳綠衝與兇襲刺</h3>
+<ul>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>核心解毒鐵則：只要命中阿鬼就能立刻解毒，中毒時絕不亂按解摔</strong>：
+  <ul>
+    <li><strong>搶攻解毒</strong>：中毒雖然會持續扣血（最多扣到剩 1 滴）並讓阿鬼觸發毒破裂，但<strong>只要我方任何攻擊實質命中阿鬼，身上的中毒狀態就會立刻解除</strong>！因此一旦抓到確反窗口（例如防住 <code>-13</code> 幀的 OD 紫煙追或 <code>-8</code> 幀的輕蛇頭鞭／<code>2HP</code>），務必果斷反擊，既賺傷害又馬上把毒清掉。</li>
+    <li><strong>寧可吃普通投也別亂按延遲解摔</strong>：中毒狀態下被<strong>蛇頭鞭（<code>236P</code>）</strong>、<strong>猛毒牙（<code>2PP~P</code>）</strong>、<strong>紫煙追（<code>214P~6P</code>）</strong>或<strong>窮奇第 2 段（<code>5HP~HP</code>）</strong>擊中會觸發<strong>毒破裂（Toxic Blossom）</strong>，直接進入<strong>崩潰（Crumple）</strong>或<strong>強制浮空</strong>，無氣或低氣都能打掉 3500～4000+ 體力；被普通投摔一下僅 1200 傷，且場中投完阿鬼缺乏無縫壓制。此外，當你中毒且被逼近角落時，阿鬼非常喜歡在<strong>「穿波擊中後」直接疊動力衝擊（DI）</strong>，發波角色一旦被穿波打中，務必第一時間盯緊她的迸發動作準備反制。</li>
+    <li><strong>用後撤步（Backdash）制裁「盲猜後退 <code>5HK</code>（Shimmy）」</strong>：多數阿鬼玩家在正幀壓起身後並非目視確認，而是「預判你會解摔而直接後退按 <code>5HK</code>」；若你直接使出<strong>後撤步</strong>（或垂直跳），不但能閃過普通投，更會讓她這發 <code>5HK</code> 在面前大揮空（總長 31 幀、收招硬直達 19 幀），回頭目視揮空就能打出滿額懲罰反擊連段！</li>
+  </ul>
+</li>
+<li><strong>躲補正切（Reset）與閃避伏地指令投</strong>：被阿鬼連段打到一半時，如果發現她故意中斷節奏或突然出現「可疑的伏地蹲下動作（進惡鬼蛇行）」，<strong>立刻按跳</strong>！她很可能是想用<strong>雁字縛（指令投）</strong>或補正切偷一輪全新高傷起手；尤其伏地指令投的動作硬直極長（總長長、收招達 55 幀），用「向後跳」閃開後，落地幾乎都能穩穩接上站重腳等大招打最高回報確反。</li>
+<li><strong>破解「惡鬼蛇行（<code>2PP</code>）」與「<code>5HK</code> 取消」雙擇：三大實戰方案與訓練場菜單</strong>：
+  當阿鬼用<strong>站重腳（<code>5HK</code>）</strong>等可取消技接進<strong>惡鬼蛇行（<code>2PP</code>）</strong>時，主要會拆成「快打擊」<strong>蛇連咬（<code>2PP~K</code>，11 幀發生、兩段踢、被防 -3）</strong>與「指令投」<strong>雁字縛（<code>2PP~LP+LK</code>，23 幀發生）</strong>（另有一發 19 幀發生、被防 <strong>-25</strong> 的<strong>猛毒牙 <code>2PP~P</code></strong>），兩者之間存在 <strong>12 幀</strong>的明顯時間差：
+  <ul>
+    <li><strong>方案 A — 模糊跳（Fuzzy Jump）／微延遲後跳</strong>：先保持蹲防擋住 11 幀 <code>2PP~K</code> 的時機，接著在防禦後約 <strong>12～14 幀的窗口點按「上」拉跳</strong>（或對站重腳接猛毒派生重腳與指令投的二擇時，在第一段被防時機微延遲向後跳），就能「既防住打擊、又剛好跳過指令投」，成功閃過指令投時落地報酬最高；同時記住<strong>防住 <code>2PP~K</code> 後是阿鬼 -3 幀（我方 +3 幀先動）</strong>，輪到我方用輕拳或投技反過來搶攻！</li>
+    <li><strong>方案 B — 延遲輕拳（Fuzzy Jab／遅らせコパン）</strong>：若想降低跳躍風險、穩定留在地面反擊，可在防住 <code>5HK</code> 後維持蹲防，<strong>略微延遲約 12～15 幀才點按 4 幀蹲輕拳（<code>2LP</code>）或站輕拳（<code>5LP</code>）</strong>。若阿鬼出 11 幀 <code>2PP~K</code>，你按下的輕拳會被防禦硬直直接吞掉而安全擋住；若她出 23 幀 <code>2PP~LP+LK</code>，你的 4 幀輕拳會在第 16～19 幀搶先打中她（比 23 幀指令投早發生），直接打出截擊連段！但要注意高手阿鬼若刻意<strong>延遲按出 <code>2PP~K</code></strong> 就能抓你的延遲輕拳，此時改用最速輕拳搶招、垂直跳或直接交無敵技反打即可反制。</li>
+    <li><strong>方案 C — 訓練場雙軌錄影菜單</strong>：進訓練場替阿鬼錄製兩組行為：<strong>欄位 1「<code>5HK → 2PP~LP+LK</code>（指令投）」</strong>、<strong>欄位 2「<code>5HK → 2PP~K</code>（蛇連咬）」</strong>。先只開啟欄位 2 練習，確認自己在「蹲防完兩段踢後」指令歷史才剛好出現輕拳（代表時機夠晚不會被打康）；熟練後再同時開啟欄位 1 與欄位 2 隨機播放，練到能連續成功 5～10 次即大功告成。</li>
+  </ul>
+</li>
+<li><strong>破解兇襲刺（<code>214K</code>）的正確幀數觀念與「通常技對空（<code>2HP</code>）錯身反殺」</strong>：
+  <ul>
+    <li><strong>輕／中／重兇襲刺（<code>214LK/MK/HK</code>）</strong>：<strong>被防全部都是 -3 幀</strong>！雖然無法用 4 幀輕拳直接確反，但<strong>輪到我方 +3 幀先動</strong>；尤其重版被防後距離較遠（往往不在投距內），防住後可用 <strong>4～6 幀快速中距離拳腳搶攻</strong>、點下段抓她後退，或看對手習慣防她偷凹無敵技。若對重版這種多段技抓到<strong>精準防禦（Just Parry）</strong>，直接用發生 5 幀以下的招式（如輕拳或普通摔）就能在無敵時間結束前確實反擊（註：S4 調整後<strong>輕兇襲刺命中升為 +2 幀</strong>、截擊 +4、懲罰反擊 +6 且起手抗低，不要用低打點輕拳隨便摸它，被命中後也要乖乖防禦）。</li>
+    <li><strong>OD 兇襲刺（<code>214KK</code>）</strong>：<strong>被防是阿鬼 +2 幀有利</strong>（且命中上毒），擋住後<strong>千萬別亂搶</strong>，可用前面提過的<strong>動力反攻（Drive Reversal）</strong>彈開！更實戰的破解法是在空中直接擊落：由於 OD 版飛撲速度極快，用 <code>623</code> 昇龍輸入容易來不及或飛過頭慘吃大確反，<strong>建議直接按向上判定強的地面通常技對空（例如部分角色的蹲重拳 <code>2HP</code>）</strong>！不但零指令門檻更好反應，就算極近距離與她<strong>在空中錯身而過（<code>2HP</code> 揮空）</strong>，阿鬼落地仍帶有 <strong>18 幀落地硬直</strong>，留在地面自動轉身的你依然能用最快中／輕攻擊搶先打出懲罰反擊連段！</li>
+  </ul>
+</li>
+<li><strong>蹲中腳（<code>2MK</code>）與囚牛／前重腳（<code>6HK</code>）的正幀細節與微步後退解法</strong>：阿鬼在無綠衝時全角色只有 <code>2MK（+1）</code>、<code>6HK（+2）</code> 與 <code>OD 兇襲刺（+2）</code> 三招被防正幀。其中常態 <strong><code>2MK（+1）</code></strong> 與 <strong><code>6HK（+2）</code> 都不在貼身投距內</strong>！防住這兩招後最穩的汎用對策是<strong>「直接微步後退」</strong>——阿鬼慣性補出的 <code>2LK</code> 與 <code>5MP</code> 都會在空氣中揮空，她想追打後退的你只能按破綻極大的 <code>2HP（-8）</code> 或前衝（而 <code>2HK</code> 雖長但被防只有 -3 安全，蹲防擋好即可）。唯有她透過<strong>綠衝出 <code>2MK</code>（被防 +5）</strong>或<strong>綠衝出 <code>6HK</code>（被防 +6）</strong>才會進入真正近身猜拳；且 <code>6HK</code> 無法取消必殺技，讀到她頻繁綠衝或安全跳後疊 <code>6HK</code> 時，直接按 <strong>DI</strong> 也能硬吃下來！</li>
+<li><strong>強蛇頭鞭（<code>236HP</code>）擊倒後的受身切換策略與假安全跳</strong>：
+  <ul>
+    <li><strong>面對前跳安全跳（混用受身）</strong>：阿鬼在 <code>236HP</code> 擊倒後前跳壓起身時，空中無法依你的受身中途變軌——選<strong>「原地受身」</strong>會讓她落點偏向<strong>逆向</strong>（若她預設打正向按 <code>j.HK</code> 就會跨過頭揮空），選<strong>「向後受身」</strong>則會讓她留在<strong>正向</strong>（若她預設打逆向按 <code>j.2HP</code> 就會打空）。對戰中<strong>隨機混用兩種受身</strong>，就能大幅提高她的失誤率並伺機落地搶招！</li>
+    <li><strong>面對中蛇輕功（<code>236MK</code>）滑行壓起身（優先原地受身）</strong>：當阿鬼擊倒後用中蛇輕功貼地滑近壓起身時，<strong>請優先選擇「原地受身」</strong>！這樣起身後會剛好與她形成零距離貼身，讓阿鬼在有效幀數內完全無法拉後走進行 Shimmy（退步誘摔），直接廢掉她最具威脅的起攻選擇。</li>
+    <li><strong>角落「假安全跳」陷阱</strong>：若在角落看見阿鬼空跳卻什麼都不按，小心她故意利用落地 +3F 優勢去抓你反射按 <strong>撥擋（Parry）</strong>，進而直接用<strong>懲罰反擊投（PC 投）</strong>重創你——面對空跳不要每次都長按 Parry！</li>
+  </ul>
+</li>
+<li><strong>綠衝中下段與防禦節奏破局</strong>：很多人以為阿鬼開綠衝後的中下段快到看不出來，其實 <code>3MP</code> 中段發生達 24 幀，只要養成「<strong>蹲防為主、看到中段動作才轉站防或按 Parry</strong>」的習慣就能大幅化解；進訓練場把她的綠衝 <code>2MK</code> 與 <code>3MP</code> 錄起來多練幾次，防禦率會立即顯著提升。另外<strong>千萬別在「站重腳 → 輕腳／蛇連咬」框架陷阱中間亂按</strong>，但擋完她<strong>兩到三下輕攻擊後搶按 <code>2MP</code></strong>（或看穿她喜歡在普通技被防後硬塞蛇頭鞭／紫煙炮時，<strong>防住第 1 下普通技就立刻按 DI 單防衝擊</strong>），往往能打穿只會打固定連攜的阿鬼。</li>
+<li><strong>為什麼</strong>：<br />
+  只要能抓準反擊機會命中阿鬼立刻解毒、並在中毒期間忍住不亂按解摔，阿鬼的單發傷害威脅就會從毀滅級降回一般水準。</li>
+<li><strong>常見踩雷</strong>：</li>
+<li>誤以為輕／中／重兇襲刺被防還是阿鬼正幀而傻傻一直防禦，白白把 +3 的先手回合送給她；或是沒看清 OD 版（+2）就亂點輕拳被打康。</li>
+<li>中毒後還維持固定節奏延遲解摔，被她用退步誘投（Shimmy）或猛毒牙直接帶走半條血。</li>
+</ul>
+<hr />
+<h2>四、燒盡（Burnout）弱點與各角色對戰小抄</h2>
+<h3>阿鬼燒盡（沒動力槽）時的弱點</h3>
+<p>當阿鬼進入<strong>燒盡狀態</strong>時，她無法使用 <strong>OD 蛇輕功</strong>、<strong>OD 兇襲刺</strong>與<strong>動力反攻（封豨）</strong>，逃命手段只剩下消耗超必殺槽的招式：</p>
+<ul>
+<li><strong>SA1 死屍累累（<code>236236K</code>）</strong>：10 幀發生，<strong>第 1～12 幀對打擊與飛行道具無敵，但沒有對投無敵（懼怕投技！）</strong>，被防 <strong>-46 幀</strong>。</li>
+<li><strong>SA2 紫煙裂爪（<code>214214P</code>）</strong>：7 幀發生，<strong>完全沒有無敵幀</strong>，被防 <strong>-19 幀</strong>，不能拿來當無敵凹招。</li>
+<li><strong>SA3／CA 睚眥（<code>236236P</code>）</strong>：10 幀發生，<strong>第 1～12 幀完全無敵</strong>（打擊、飛行道具、投技全部無敵），被防 <strong>-36 幀</strong>。</li>
+</ul>
+<blockquote>
+<p><strong>燒盡應對口訣</strong>：若阿鬼燒盡且<strong>沒有 3 格氣（放不出 SA3）</strong>，壓她起身時<strong>貼身投技（普通投）就能同時壓死她所有無敵防禦選擇</strong>（既抓普通防禦，也能在無敵前破掉不抗投的 SA1 與無無敵的 SA2）；就算我在角落進攻用 DI，她沒 3 格氣也只能交 <code>SA1</code> 應急（無法靠無無敵的 <code>SA2</code> 硬擋），同時她的通常技與必殺技大多偏慢，我方打 Burnout 壓制的風險相對更低！此外，當<strong>阿鬼在燒盡時反過來貼身打</strong>「蛇連咬（<code>2PP~K</code>）接蹲輕拳」的連攜時，其實中間存在空檔（第二次被防或推開距離後更快露出破綻），抓對時機用輕攻擊或無敵技就能打斷搶回回合。同時別忘記，若變成<strong>我方燒盡</strong>，防住阿鬼所有攻擊都會額外多吃 <code>+4 幀</code> 硬直（例如她常態被防 -4 的站重拳會變 ±0、被防 -3 的 <code>2PP~K</code>／<code>214K</code> 會變 +1、被防 +1 的蹲中腳會變 +5），務必更早保留動力槽。</p>
+</blockquote>
+<h3>各角色對戰阿鬼小抄</h3>
+<ul>
+<li><strong>韓蛛俐（Juri）</strong>：注意自己的<strong>中版風破刃（<code>214MK</code>）被防是 -6 幀</strong>，太貼近阿鬼防禦很容易被她 4 幀蹲輕拳（<code>2LP</code>）或 6 幀站中拳（<code>5MP</code>）確反，踢招要控好前端距離。</li>
+<li><strong>布蘭卡（Blanka）</strong>：可活用低姿勢滑鏟<strong>亞馬遜奔流（<code>3P</code>）</strong>或<strong>膽小趴地（<code>2P</code>）</strong>穿過／閃避遠距毒球彈幕，但注意亞馬遜奔流<strong>被防高達 -18 幀</strong>，一定要在能擦過或閃過毒球的距離使用，避免直接撞上防禦吃大確反。</li>
+<li><strong>豪鬼（Akuma）</strong>：抓準距離善用 <strong>8 幀蹲重拳（<code>2HP</code>）</strong>與長距離拳腳，能輕鬆懲罰阿鬼揮空，或是防住她的<strong>蹲重拳（<code>2HP</code>，被防 -8）</strong>、<strong>蛇頭鞭（-8 至 -20）</strong>等大破綻招式（注意阿鬼的掃倒蹲重腳 <code>2HK</code> 其實被防只有 -3，並不能用 8F 蹲重拳直接確反）。</li>
+<li><strong>盧克（Luke）</strong>：整體對局約五五開到盧克略微吃虧，需依靠中距離穩健立回與<strong>噴沙（<code>236P</code>）</strong>控制距離，避免陷入純遠距互丟波的節奏。</li>
+<li><strong>埃德蒙·本田（E. Honda）</strong>：可以用<strong>超級百貫落（<code>[2]8K</code>）</strong>從空中軌道越過毒球與地上毒沼，或用<strong>超級飛頭槌（<code>[4]6P</code>）</strong>突進干擾（但小心重版蛇頭鞭 <code>236HP</code> 有第 6～16 幀對空無敵，出百貫落時要錯開節奏）。</li>
+<li><strong>沙加特（Sagat）</strong>：中近距離可多運用長距離拳腳牽制、投技壓制以及<strong>猛虎波</strong>／<strong>猛虎膝（<code>236K</code>）</strong>的進退節奏與阿鬼周旋。</li>
+<li><strong>傑米（Jamie）</strong>：對戰時多用 <strong><code>2MP</code>（蹲中拳）</strong> 牽制，因為 <code>2MP</code> 的受擊判定框非常優秀且遠離身體前方，不易被反打；相對地，站輕拳（<code>5LP</code>）雖然發生快，但距離短容易揮空，且容易從上方打空並被阿鬼低姿態的 <code>2MK</code> 鑽過反擊。另外阿鬼遠距離放總長 52 幀的 <code>214LP</code> 或投後發波時，也是傑米從容拉開喝酒或穿波偷襲的好機會。</li>
+<li><strong>肯（Ken）</strong>：站重拳（<code>5HP</code>，被防 <strong>-4</strong>）貼近可用 4 幀輕拳（<code>5LP</code>／<code>2LP</code>）懲罰康打接目標連段／轉龍捲推版（距離稍遠可能揮空）、下重拳（<code>2HP</code>，被防 <strong>-8</strong>）近距直接用 <code>2HP</code> 或 <code>5MP</code> TC 確反（注意前重拳 <code>6HP</code> 現為 <strong>-3 安全</strong>，切勿誤用 4 幀硬搶）。肯的<strong>奮迅重腳</strong>被防雖是 -4 幀，但擊退距離讓阿鬼 4 幀蹲輕拳摸不到而無法確反，可放心用 <code>5HP &gt; 奮迅重腳</code> 壓制亂動再混入奮迅中腳破防；肯前摔阿鬼後建議蹲守原地盯綠衝，看到綠光立刻昇龍擊落。</li>
+</ul>
+<hr />
+<h2>五、實戰必抓大破綻確反清單（速查表）</h2>
+<p>防住阿鬼以下招式後請別客氣，直接按下對應確反連段：</p>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th style="text-align: left;">波動拳版本（<code>236P</code>）</th>
-<th style="text-align: center;">發生</th>
-<th style="text-align: center;">總幀數</th>
-<th style="text-align: center;">命中</th>
-<th style="text-align: center;">被防（貼身基準）</th>
-<th style="text-align: center;">傷害</th>
-<th style="text-align: left;">對策重點</th>
+<th style="text-align: left;">阿鬼出招</th>
+<th style="text-align: left;">被防幀數</th>
+<th style="text-align: left;">推薦應對方式</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">輕波動拳（<code>236LP</code>）</td>
-<td style="text-align: center;">16</td>
-<td style="text-align: center;">47</td>
-<td style="text-align: center;">+2</td>
-<td style="text-align: center;">-5</td>
-<td style="text-align: center;">700</td>
-<td style="text-align: left;">彈速最慢，容易構成安全波動，留意別隨意前跳</td>
+<td style="text-align: left;"><strong>SA1 死屍累累（<code>236236K</code>）</strong></td>
+<td style="text-align: left;"><strong>-46</strong></td>
+<td style="text-align: left;">全遊戲級大破綻，前衝或直接接最痛懲罰反擊連段</td>
 </tr>
 <tr>
-<td style="text-align: left;">中波動拳（<code>236MP</code>）</td>
-<td style="text-align: center;">14</td>
-<td style="text-align: center;">47</td>
-<td style="text-align: center;">0</td>
-<td style="text-align: center;">-7</td>
-<td style="text-align: center;">700</td>
-<td style="text-align: left;">彈速居中，撥擋前走壓縮空間</td>
+<td style="text-align: left;"><strong>SA3／CA 睚眥（<code>236236P</code>）</strong></td>
+<td style="text-align: left;"><strong>-36</strong></td>
+<td style="text-align: left;">擋住就是滿套高傷懲罰反擊起手</td>
 </tr>
 <tr>
-<td style="text-align: left;">重波動拳（<code>236HP</code>）</td>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;">47</td>
-<td style="text-align: center;">-2</td>
-<td style="text-align: center;">-9</td>
-<td style="text-align: center;">700</td>
-<td style="text-align: left;">彈速最快；實戰中遠距因飛行時間補正，隆不利幀會減少</td>
+<td style="text-align: left;"><strong>猛毒牙（<code>2PP~P</code>）</strong></td>
+<td style="text-align: left;"><strong>-25</strong></td>
+<td style="text-align: left;">惡鬼蛇行重型突擊，擋住直接重攻擊滿套連段</td>
 </tr>
 <tr>
-<td style="text-align: left;">電刃波動拳（電刃 <code>236P</code>）</td>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;">40</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;"><strong>-1</strong></td>
-<td style="text-align: center;">1000</td>
-<td style="text-align: left;">多段判定、總幀快 7 幀；貼身僅 -1 幀，遠距偏安全</td>
+<td style="text-align: left;"><strong>重蛇頭鞭（<code>236HP</code>）</strong></td>
+<td style="text-align: left;"><strong>-20</strong></td>
+<td style="text-align: left;">對空鞭打空或被防就是送頭，重攻擊起手確反</td>
 </tr>
 <tr>
-<td style="text-align: left;">極限波動拳（OD，<code>236PP</code>）</td>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;">40</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;"><strong>-1</strong></td>
-<td style="text-align: center;">1000</td>
-<td style="text-align: left;">彈速快且多段，撥擋穩擋為主</td>
+<td style="text-align: left;"><strong>紫泡泉（<code>214MP</code>）</strong></td>
+<td style="text-align: left;"><strong>總長 46F</strong></td>
+<td style="text-align: left;">放毒沼毫無防禦，中近距離看到直接前跳或 DI 撞破</td>
 </tr>
 <tr>
-<td style="text-align: left;">電刃極限波動拳（電刃 OD）</td>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;">38</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;"><strong>+2</strong></td>
-<td style="text-align: center;">1200</td>
-<td style="text-align: left;">即使貼身被防隆依然 <strong>+2 幀</strong>有利，擋住後切勿亂搶招</td>
+<td style="text-align: left;"><strong>SA2 紫煙裂爪（<code>214214P</code>）</strong></td>
+<td style="text-align: left;"><strong>-19</strong></td>
+<td style="text-align: left;">擋住鎖鏈後可直接前走或重攻擊懲罰；若她放完留有殘留毒泡／毒沼，須稍晚開綠衝或改用長手重攻擊切入，避免太早衝撞進泡泡判定</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>紫煙追（<code>214LP~6P</code>）</strong></td>
+<td style="text-align: left;"><strong>-16</strong></td>
+<td style="text-align: left;">大破綻，近中距離擋到直接重攻擊確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>窮奇第 2 段（<code>5HP~HP</code>）</strong></td>
+<td style="text-align: left;"><strong>-15</strong></td>
+<td style="text-align: left;">兩段重目標連段被防必死，直接重攻擊懲罰</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OD 蛇頭鞭（<code>236PP</code>）</strong></td>
+<td style="text-align: left;"><strong>-14</strong></td>
+<td style="text-align: left;">擋到後視距離用中／重攻擊或前衝確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OD 紫煙追（<code>214PP~6P</code>）</strong></td>
+<td style="text-align: left;"><strong>-13</strong></td>
+<td style="text-align: left;">雖會上毒，但被防 <strong>-13</strong> 可直接重攻擊確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>中蛇頭鞭（<code>236MP</code>）</strong></td>
+<td style="text-align: left;"><strong>-12</strong></td>
+<td style="text-align: left;">中攻擊或長距離重攻擊穩穩確反</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>紫煙炮（<code>214LP</code>，近距離）</strong></td>
+<td style="text-align: left;"><strong>-10</strong></td>
+<td style="text-align: left;">若阿鬼太貼身放毒球未遠距補正，可用中／輕攻擊搶打</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>輕蛇頭鞭（<code>236LP</code>）／蹲重拳（<code>2HP</code>）</strong></td>
+<td style="text-align: left;"><strong>-8</strong></td>
+<td style="text-align: left;">用 4～8 幀的中、輕攻擊視距離確反（近距離可用自身 <code>2HP</code> 或穩定中攻擊 TC）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站重拳（<code>5HP</code>）</strong></td>
+<td style="text-align: left;"><strong>-4</strong></td>
+<td style="text-align: left;">貼近時可用 4 幀最速輕攻擊（如 <code>2LP</code>／<code>5LP</code>）起手確反，距離較遠時注意勿揮空</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>動力反攻・封豨（<code>6HP+HK</code>）</strong></td>
+<td style="text-align: left;"><strong>-6</strong></td>
+<td style="text-align: left;">全角色統一 -6 幀，貼身直接 4～6 幀輕／中攻擊確反</td>
 </tr>
 </tbody>
 </table></div>
-<h3>情境：隆在遠距離一直丟波動拳，想跳又怕被昇龍拳對空</h3>
-<ul>
-<li><strong>怎麼做</strong>：</li>
-<li><strong>看到波動拳再按動力撥擋往前走</strong>：不要留在遠距離對峙或一直後退，用動力撥擋（Drive Parry）擋掉波動拳後往前逼近（一般而言隆需用到發生 7 幀的重昇龍拳才容易打到較遠距離的起跳，再遠一點即可勇敢前跳搶位），把距離拉近到「只要抓到他發波，就能前跳進攻打一整套連段」的範圍。</li>
-<li><strong>區分波動強度應對</strong>：<ul>
-<li><strong>輕波動拳（發生 16 幀、彈速慢）</strong>：隆在特定距離交替發「輕波動 → 重波動」會形成跳入也來得及對空的安全波動。對策一是<strong>在輕波動時狙擊完美撥擋並在成功瞬間接前跳</strong>（實戰可按 Parry 後瞬間推一下斜前跳再拉回防禦的複合指令，唯有精防成功時才會自動前跳，只要成功一次就能讓隆不敢無腦連發）；對策二是<strong>在較近距離看到就垂直跳躍</strong>，躲過後下一發波動就不再安全，且我方動力量表偏少時用垂直跳閃避更能讓動力量表自動回復。</li>
-<li><strong>重波動拳（發生 12 幀、彈速快）</strong>：重波動被防後雖然貼身基準為 -9 幀，但遠距離因彈道飛行時間補正，隆能更快恢復行動，最穩是撥擋後往前走拉近距離；若在近距離看到發波動作就按撥擋拚完美撥擋，不論是否成功都順勢按下反擊招式，成功即可用最速動力箭步（綠衝）或長距離重攻擊搶下確反。</li>
-<li><strong>破解「發波 vs 輕波掌假動作」的模糊輸入與 JPR 博弈</strong>：<ul>
-<li><strong>Option Select 模糊輸入</strong>：在中距離預估隆發波的節奏下，拉防同時微延遲輸入長距離下段或掃腿（如 <code>2MK &gt; 取消綠衝</code> 或 <code>2HK</code>）。若隆真的發波，你的招式會被防禦硬直吞掉而安全擋住；若隆改出起手相似的輕波掌假動作或想前衝偷近，你的長手腳會直接伸出來截斷他！</li>
-<li><strong>完美撥擋接綠衝（JPR）的正確觀念</strong>：綠衝本身<strong>沒有任何霸體</strong>（被任何攻擊打中都會吃截擊），JPR（完美撥擋亮白光瞬間輸入 <code>66</code>）的真正價值在於消除飛道防禦硬直後高速貼身搶先手打擊或投擲。即使知道隆可能用輕波掌假動作釣撥擋走摔，成功 JPR 後的近身連段與回合回報仍遠大於吃一次普通摔，維持 JPR 威脅才能逼隆不敢無腦發波。</li>
-</ul>
-</li>
-<li><strong>盯低動力槽搶 DI 與血量領先穩守</strong>：當隆滿 6 格動力量表時極常準備 <code>2MK → 取消綠衝</code>，場中盲凹 DI 容易被反打；但當隆只剩約 <strong>2 格動力槽以下</strong>不敢輕易取消綠衝時，在場中預判發波出 DI 不僅風險大幅下降，命中還常能直接把隆打進燒盡。反之若我方已取得血量領先，切忌在遠距急著前跳送對空，退開回復動力槽等落後的隆自己急著前壓即可。</li>
-</ul>
-</li>
-<li><strong>為什麼</strong>：<br />
-  用動力撥擋接波有兩大好處：不會像普通防禦一樣被削掉不少動力量表，而且撥擋的防禦擊退距離比普通防禦小，更容易拉近與隆的距離。另外《快打旋風 6》規定畫面上同時只能存在一發波動拳，當你垂直跳過一發波動拳時，那顆波還沒飛出畫面，隆是沒辦法連續發第二顆的，這就是你往前拉線搶空間的空檔。</li>
-<li><strong>常見踩雷</strong>：</li>
-<li><strong>擋到輕波動拳就急著前跳</strong>：安全波動距離下隆還是來得及用昇龍拳（輕版 5 幀、重版 7 幀）對空；跳入前先確認距離與他的手勢。</li>
-<li><strong>在燒盡（Burnout）時硬扛波動</strong>：燒盡狀態下防禦所有攻擊都會<strong>額外承受 +4 幀防禦硬直</strong>且必殺技防禦會被削血，很容易被他連續壓制甚至直接用 SA（超必殺技）削血收頭，沒動力時盡量靠垂直跳閃波，避免被遠遠關在波陣裡。</li>
-</ul>
+<blockquote>
+<p><strong>安全／正幀避坑提醒</strong>：阿鬼常用壓制字串 <code>2LK（-2）→ 2LP（-1）→ 紫泡撒（214HP，-4 且距離常拉開）</code> 沒有確反；且<strong>蹲重腳（<code>2HK</code>）被防只有 <code>-3</code></strong>、<strong>前重拳螭吻（<code>6HP</code>）被防為 <code>-3</code> 安全</strong>（千萬別跟 <code>-8</code> 的 <code>2HP</code> 或 <code>-4</code> 的 <code>5HP</code> 搞混而亂搶招）。另外 <strong>囚牛（<code>6HK</code>）<code>+2</code></strong>、<strong><code>2MK</code> <code>+1</code></strong>、<strong>OD 紫煙炮（<code>214PP</code>）<code>+1</code></strong>、<strong>OD 兇襲刺（<code>214KK</code>）<code>+2</code></strong> 全是阿鬼正幀，防住後請耐心守住。</p>
+</blockquote>
 <hr />
-<h2>二、電刃練氣後的殺招：電刃波動拳與波掌擊（214P）對策</h2>
-<p>隆開啟<code>電刃練氣（Denjin Charge，22P）</code>後，只會在使用<strong>重版或極限（OD）版</strong>波動拳／波掌擊時消耗電刃強化，輕／中版則會保留電刃繼續牽制。先把各版本<code>波掌擊（Hashogeki，214P）</code>官方數據看清楚：</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th style="text-align: left;">波掌擊版本（<code>214P</code>）</th>
-<th style="text-align: center;">發生</th>
-<th style="text-align: center;">硬直</th>
-<th style="text-align: center;">命中</th>
-<th style="text-align: center;">被防</th>
-<th style="text-align: center;">傷害</th>
-<th style="text-align: left;">實戰破解對策</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">輕波掌擊（<code>214LP</code>）</td>
-<td style="text-align: center;">12</td>
-<td style="text-align: center;">18</td>
-<td style="text-align: center;">+2</td>
-<td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: center;">700</td>
-<td style="text-align: left;">總幀短，常混在波動拳裡釣撥擋；被防安全但輪到我方反擊</td>
-</tr>
-<tr>
-<td style="text-align: left;">中波掌擊（<code>214MP</code>）</td>
-<td style="text-align: center;">19</td>
-<td style="text-align: center;">17</td>
-<td style="text-align: center;">+2</td>
-<td style="text-align: center;"><strong>-6</strong></td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;"><strong>有確反破綻！</strong>被防為 <strong>-6 幀</strong>，須用 <strong>4～6 幀快招</strong>懲罰（9 幀蹲重腳來不及）</td>
-</tr>
-<tr>
-<td style="text-align: left;">重波掌擊（<code>214HP</code>）</td>
-<td style="text-align: center;"><strong>30</strong></td>
-<td style="text-align: center;">19</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;"><strong>+2</strong></td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;">發生長達 <strong>30 幀</strong>！通常技取消出來時可用 <strong>DI（26F）或動力反攻（20F）</strong>打斷；防住後隆 +2，需蹲防</td>
-</tr>
-<tr>
-<td style="text-align: left;">電刃波掌擊（電刃 <code>214P</code>）</td>
-<td style="text-align: center;"><strong>20</strong></td>
-<td style="text-align: center;">19</td>
-<td style="text-align: center;">D</td>
-<td style="text-align: center;"><strong>+3</strong></td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;">發生加快至 <strong>20 幀</strong>，看到閃光才按 DI 容易來不及！防住後隆 +3，應以蹲防／延遲解摔應對</td>
-</tr>
-<tr>
-<td style="text-align: left;">極限波掌擊（OD，<code>214PP</code>）</td>
-<td style="text-align: center;">18</td>
-<td style="text-align: center;">20</td>
-<td style="text-align: center;">+3</td>
-<td style="text-align: center;"><strong>+3</strong></td>
-<td style="text-align: center;">1100</td>
-<td style="text-align: left;">耗 2 格動力，發生 18 幀且被防 +3；防住後乖乖低姿勢蹲防</td>
-</tr>
-<tr>
-<td style="text-align: left;">電刃極限波掌擊</td>
-<td style="text-align: center;">18</td>
-<td style="text-align: center;">19</td>
-<td style="text-align: center;">D（39F崩潰）</td>
-<td style="text-align: center;"><strong>+4</strong></td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;">命中造成 <strong>39 幀崩潰硬直</strong>；被防高達 <strong>+4 幀</strong>，務必防穩勿搶招</td>
-</tr>
-</tbody>
-</table></div>
+<h2>六、版本變化（S4 平衡調整動態）與實戰情境提醒</h2>
+<h3>S4 版本平衡調整應對重點（S4 調整，建議以訓練模式實測確認）</h3>
 <ul>
-<li><strong>情境：隆開了電刃練氣，開始用「電刃波動拳」或「波掌擊」壓過來</strong></li>
-<li><strong>心態總則</strong>：當隆身上持有電刃練氣時，千萬別跟他對波也別急著強壓，最遠距離也要透過良好牽制壓迫，不讓他免費蓄出電刃練氣（否則他將取得全遊戲最強波權）；當他已蓄好電刃時，無論普通或 OD 電刃波動拳命中都能讓他直接獲得起身壓制並逼你猜拳，此時應稍微被動防禦，讓他把強化火球交掉再進攻（若他有電刃且握有 1 格 SA 氣，波戰中可用 EX 飛行道具誘騙他放掉強化 SA1 雷射波消耗其氣條）。</li>
-<li><strong>怎麼做</strong>：</li>
-<li><strong>對付電刃波動拳（2 段以上判定）</strong>：遠距離瞄準時機按<strong>完美撥擋</strong>，就算沒抓到完美撥擋變成普通撥擋也不吃虧。若是在近中距離被他用多段電刃波動拳或「通常技 → 重波掌擊」壓住，另一個很乾脆的反制是在<strong>第一段防住／撥擋後，立刻按「動力反攻（Drive Reversal，6HPK，20 幀發生、1～22 幀完全無敵）」</strong>直接打斷他的後續壓制把隆彈開！</li>
-<li><strong>對付各強度波掌擊（<code>214P</code>）</strong>：<ul>
-<li><strong>輕波掌擊（<code>-3</code>）</strong>：發生最快、收招僅 18 幀，隆常拿來當成波動拳的假動作釣你按撥擋，再藉綠衝過來摔你。若被釣出撥擋，可在<strong>撥擋中立刻接動力箭步（綠衝）</strong>反潰對手的綠衝摔；若看到他用「<code>5LP &gt; 弱波掌</code>」雖理論可 DI 但看反應來不及，通常防住後確反或用完美撥擋應對，而「<code>2LP &gt; 弱波掌</code>」則完全不連防，直接搶點就能打斷！若看到他用「<strong>輕攻擊點 3 下接輕波掌擊</strong>」的抓搶招連攜，切忌在防完 3 下輕攻擊後急著搶招（一點讀可用 DI 破），防住弱波掌擊後隆為 <code>-3</code> 幀雖無確反但輪到我方進攻，比起隨便反打，隆更討厭對手直接走上來<strong>摔他</strong>，建議第一次先以投技反擊建立壓力；若想直接懲罰波動假動作誘招，不要每個波動都條件反射按撥擋，應刻意放掉普通波動、專心盯著波掌擊並用長距離攻擊（或預讀後用下重腳）打斷。</li>
-<li><strong>中波掌擊（<code>-6</code>）</strong>：常從蹲中拳、蹲中腳或 <code>5HP</code> 延遲取消出來（用來壓起身或削氣槽）。注意官方被防為 <strong><code>-6 幀</code></strong>（並非 -11 幀），要用發生 <strong>4～6 幀的輕／中攻擊連段</strong>進行確定反擊（但先端可能摸不到），切忌按發生 9 幀的蹲重腳反被防住吃大康；中波掌看反應也不會吃 DI，可改靠完美撥擋或貼近防禦前面的 <code>5HP</code>。</li>
-<li><strong>重波掌擊（30 幀、<code>+2</code>）vs 電刃／OD 波掌擊（20／18 幀、<code>+3</code>～<code>+4</code>）</strong>：若隆沒有電刃而從通常技取消<strong>重波掌擊（發生 30 幀）</strong>，一般防禦時隆會在摔距內取得 <code>+2</code> 幀優勢，但任何通常技取消強波掌都有空隙可打斷——除了「<strong>看到波掌動作延遲按 Drive Impact（DI）</strong>」（遇到弱／中波掌會先防住、只有強波掌會吃 DI，但需提防對手取消 SA3）之外，還可採用兩種高穩定解法：<ul>
-<li><strong>按住撥擋「第 1 階段動力反攻」與「<code>2MK</code> 模糊打斷」</strong>：防禦中先按住撥擋觀察，一旦看到隆雙手蓄力進重波掌擊第 1 階段抬手，<strong>立即輸入動力反攻（<code>6HP+HK</code>）必定確定命中</strong>（切勿拖到第 2 階段揮出後才按，否則隆來得及防禦）；也可在防住輕攻擊後微延遲輸入 <code>2MK &gt; 取消綠衝</code>，遇到輕波掌時還在防禦硬直裡安全擋下，遇到慢速蓄力重波掌則剛好踢斷起手進大連段（僅須小心 18 幀的 OD 波掌擊）。</li>
-<li><strong>完美撥擋第 1 段後放心用重招確反</strong>：精準防禦成立後（1～2 幀動作），緊接著的 <strong>3～7 幀（共 5 幀）擁有完全無敵時間</strong>，而重波掌擊第 2 段判定剛好落在第 6～7 幀，會直接從無敵時間內揮空，因此精防第 1 段後請放心按最速重招打懲罰反擊！</li>
+<li><strong><code>OD 紫煙追（214PP~6P）</code>被防強制上毒</strong>：S4 調整後這招只要擊中或被普通防禦都會強制讓我方中毒（用<strong>撥擋 Parry 格擋則不會中毒</strong>）；但近距離被防仍有 <strong>-13 幀</strong>大破綻，一旦防住請立刻確反命中順便解毒。</li>
+<li><strong><code>2HP</code>（蹲重拳）懲罰反擊會帶毒起身</strong>：被 <code>2HP</code> 抓到差合懲罰反擊後，起身時就已處於中毒狀態，切勿再依賴習慣動作延遲解摔。</li>
+<li><strong>窮奇第 2 段（<code>5HP~HP</code>）命中未中毒者可雙前墊步壓起身</strong>：以往這招擊中未中毒對手距離較遠，但 S4 調整延長倒地時間並縮近距離，阿鬼可連續兩次前墊步上來壓起身，倒地後不可大意。</li>
+<li><strong>輕版兇襲刺（<code>214LK</code>）起手抗低與命中正幀提升</strong>：起手前 5 幀下方受擊判定縮小且命中升為 <strong>+2 幀（截擊 +4、懲罰反擊 +6）</strong>、空中命中也更容易追擊；不要在遠距亂按低打點輕拳點它，被命中也要立刻守住防禦。</li>
+<li><strong><code>6HP</code>（螭吻）被防改為安全 <code>-3</code> 幀</strong>：持續判定增加 1 幀、被防由舊版 -4 調整為 <strong>-3 幀</strong>，別再套用舊記憶去搶 4 幀確反。</li>
 </ul>
-但若他身上有<strong>電刃（20 幀）或使用 OD 波掌擊（18 幀）</strong>，發生快且被防高達 <strong>+3／+4 幀</strong>（電刃強化期間隆的中足等招式普通命中就能接連段），此時請保持低姿勢蹲防與延遲解摔，不要亂伸手搶招或盲目按 DI。</li>
-</ul>
-</li>
-<li><strong>為什麼</strong>：<br />
-<code>重／電刃／OD 波掌擊</code>會大幅削減防守方的動力量表，若不適時利用動力撥擋、對無電刃重版抓 30 幀空隙按 DI／動力反攻插斷，動力量表很快就會見底陷入燒盡（Burnout）。</li>
-<li><strong>常見踩雷</strong>：</li>
-<li>誤以為中波掌擊被防 -11 幀而亂按重攻擊或掃倒（9 幀），結果被隆防住反吃滿血確反。</li>
-<li>在隆保有電刃練氣時看到抬手就想按 DI，結果撞上 20 幀電刃波掌擊或 12 幀波動拳取消而被反制。</li>
-</ul>
-<hr />
-<h2>三、中距離立回與壓制陷阱：看穿他最愛按的拳腳</h2>
-<p>隆的中距離主力特殊技其實分成兩招完全不同性質的攻擊，<strong>千萬不要把「鳩尾碎擊（前重拳 6HP，大ゴス）」和「鎖骨碎擊（前中拳 6MP）」搞混</strong>：</p>
-<h3>情境：隆在中距離一直用前重拳、前中拳、站重拳或蹲中腳摸你</h3>
+<h3>實戰情境與流派差異提醒</h3>
 <ul>
-<li><strong>怎麼做</strong>：</li>
-<li><strong>站重拳（<code>5HP</code>，發生 10、持續 10-14、硬直 18，總幀 32 幀，被防 -2）</strong>：站在他站重拳剛好打不到的範圍外，等他揮空收招時，近一點用<strong>蹲中拳</strong>、遠一點用<strong>蹲中腳</strong>做差返（Whiff Punish）反擊。若你使用的角色擁有比隆更遠的 <code>5HK</code>（如肯、韓蛛俐、不知火舞），可站在他 <code>5HP</code>/<code>6HP</code> 射程外牽制逼他主動往前走，他往前走時極易吃下段與空振懲罰。另外防住 <code>5HP</code> 後也可預輸入（Buffer）OD 無敵技：若隆接 EX 或重版波掌擊就會被直接打掉，若他沒出招則無敵技不會誤出。</li>
-<li><strong>鳩尾碎擊（前重拳 <code>6HP</code>，俗稱大ゴス；發生 20 幀、命中 +6、被防 <code>+3 幀</code>）</strong>：<ul>
-<li><strong>性質澄清與 S4 距離變化</strong>：現行官方版本被防為 <strong><code>+3 幀</code></strong>，但<strong>這招是「上段攻擊」，蹲防就能輕鬆擋住（不是中段技）</strong>！因為它會強制觸發較遠距離的防禦判定，後退走位常常閃不開；且近期 S4 更新縮短了 <code>6HP</code> 的被防擊退距離（<strong>S4 調整，建議以訓練模式實測確認</strong>），貼近防住時隆幾乎不必前走就能直接摸到普通摔，近距離被壓住時相當於直接進入「普通投／打擊／退步誘拆（Shimmy）」三擇。</li>
-<li><strong>反制手段</strong>：若對手習慣在固定距離按這招，可預判其 20 幀發生，用橫向判定長的<strong>垂直跳攻擊</strong>壓制，或看動作抓<strong>完美撥擋（Perfect Parry）</strong>——只要在第 1 持續幀成功撥擋，隆剩餘 4 幀持續與 16 幀硬直扣除撥擋的 1 幀收招，你將直接取得高達 <strong><code>+19 幀</code></strong> 的懲罰反擊大確反！</li>
-<li><strong>防住後搶斷空隙、微延遲後跳與相殺陷阱</strong>：若在稍遠距離防住（隆仍須微前走才能投），可使用<strong>微延遲後跳（Fuzzy Back Jump）</strong>——先拉蹲防一瞬間擋下最速打擊，再立刻後跳即可同時躲掉前走摔；就算在中距後走拉開，也常能讓隆的投技揮空吃滿確反（遠距離防住時用後閃甚至能躲開 <code>2MK</code>）。若預測他想續接<strong>蹲中腳（<code>2MK</code>，發生 8 幀）</strong>，中間存在 <strong><code>4 幀空隙</code></strong>（<code>8 - 3 - 1 = 4</code>）可用 <strong>4 幀最速輕攻擊</strong>搶贏；但切忌無腦搶 4 幀！因為他若改接 <strong><code>6 幀</code> 的站中拳／蹲中拳</strong>會形成 2 幀空隙打康你，若接 <strong><code>7 幀</code> 的<code>上突（4HP）</code></strong>（<code>7 - 3 = 4F</code>）更會與我方 4 幀輕拳<strong>必定相殺（Trade）</strong>並讓隆大有利直接接重昇龍或 SA3 爆發！貼身被壓進 <code>6HP</code> 時，穩健輪替<strong>延遲解摔</strong>、偶爾用 <strong><code>2LK</code> 偷點他後退誘拆的腳步</strong>，或直接開<strong>動力反攻（Drive Reversal，耗 2 格動力）</strong>解圍最安全。</li>
-</ul>
-</li>
-<li><strong>鎖骨碎擊（前中拳 <code>6MP</code>，發生 20 幀、命中 +3、被防 <code>-3 幀</code>）</strong>：<ul>
-<li>這招才是隆真正的<strong>中段攻擊（Overhead，必須站防）</strong>！被防 <code>-3 幀</code> 後就會結束隆的進攻回合。習慣節奏後可在看到動作時站防或拚完美撥擋；若發現對手習慣在特定時機使用，也可以直接用 <strong>DI</strong> 乾淨擊敗（收招慢多半來不及反 DI）。另外隆的前進型中長距離牽制技（如鳩尾碎擊、<code>2MK</code>、旋風腳等）都會被<strong>垂直跳</strong>反制，遇到愛按這些招的隆時，在中距離適度混入垂直跳或抓時機後閃（注意別太近以免被對空），就能讓他不敢隨意出招。</li>
-</ul>
-</li>
-<li><strong>輕拳（<code>5LP</code>/<code>2LP</code>）與站中拳（<code>5MP</code>，發生 6 幀、命中 +7、一般被防 <code>-1 幀</code>）</strong>：<ul>
-<li>隆是少數輕拳與站中拳在一般情況下<strong>被防都是 -1 幀（並不是有利！）</strong>的角色（只有在<strong>動力箭步／綠衝</strong>或我方處於<strong>燒盡</strong>狀態時才會變成 <code>+3 幀</code>）。在近期 S4 調整中隆的輕拳防禦推開距離縮短（<strong>S4 調整，建議以訓練模式實測確認</strong>），使得「<code>2MK</code> 取消綠衝 → 輕拳 → 原地投」更易穩定進入投距。隆常以「連點三下輕攻擊接站立輕腳」壓制並試圖接第 4 下或轉進攻；若他後續出 7 幀或更慢的招式（如 8 幀蹲中腳 <code>2MK</code>），我方只要用 <strong>6 幀或更快的按鍵</strong>就能搶贏或形成交換賺傷。同樣地，防住 <code>5MP</code> 後雖然他理論上能用 4 幀輕拳設陷阱，但多數隆玩家仍想繼續接中攻擊，應勇於用 <strong>4 幀招式</strong>搶回回合。</li>
-<li>此外，隆的<strong>「站立輕腳（<code>5LK</code>）取消接波動拳（含重波動拳）」不是無縫真連段，中間存在 6 幀空檔</strong>；若看到對手愛用「站輕腳接波動拳」或「中腳接 OD 波掌擊」蹭動力量表，務必果斷出招打斷，別讓他白白消耗你的防禦槽。而隆的<strong>站重拳（<code>5HP</code>）取消必殺技</strong>時，除了取消重波掌擊（30F）與重上段足刀（27F）之間有空隙可按 DI 破防外，其餘多為連防或極小空隙（若隆持有 SA3 可反取消 SA3 破 DI，出 DI 前務必確認對手氣量）。</li>
-<li>若隆使出<strong>「生綠衝 <code>5HP</code> ＞ 取消綠衝 <code>6MP</code>（鎖骨碎擊）」</strong>，因 <code>5HP</code> 防禦硬直最長，只有<strong>最速 <code>4 幀</code> 搶招</strong>或<strong>無敵技</strong>能打斷（<code>5 幀</code> 普通摔會輸給打擊勝投，被 <code>5 幀</code> 搶招相殺隆仍可接連段；若我方處於燒盡狀態空隙更只剩 <strong><code>1 幀</code></strong>，僅能靠無敵技中斷）。</li>
-</ul>
-</li>
-<li><strong>防禦蹲中腳（<code>2MK</code>，發生 8 幀、被防 -6）與站重腳（<code>5HK</code>）的細節</strong>：<ul>
-<li>遇到隆愛踢蹲中腳，不需要全程一直死蹲，只要在<strong>他可能踢到的那一瞬間蹲下，接著立刻轉回蹲後退（拉後防）的切換節奏</strong>就好。注意他取消的招式（接重波動為真連防、接中足刀或重波掌擊則可找空隙反制）。</li>
-<li>隆的<strong>站重腳（<code>5HK</code>）</strong>以及部分上段踢技「<strong>蹲下就能完全閃過</strong>」，一旦蹲姿讓他的站重腳從頭頂揮空，就會露出大破綻，立刻順勢反擊即可。</li>
-</ul>
-</li>
-<li><strong>常見踩雷</strong>：</li>
-<li>被隆壓進角落還亂按小技拼招：隆在角落吃了懲罰反擊或搭配<code>上突（後重拳 4HP）</code>與資源連段時傷害非常恐怖，隨便一波往往直接打掉 5,000 以上血量，沒把握時寧可防穩也不要亂賭。</li>
-</ul>
-<hr />
-<h2>四、上段足刀（236K）、龍捲旋風腳（214K）與極限（OD）昇龍的穩定確反</h2>
-<p>對戰隆時，「他放這招被我防住，到底能不能反擊？」看這張官方數據對照表就不會算錯：</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-<th style="text-align: left;">隆的必殺技／指令</th>
-<th style="text-align: center;">發生</th>
-<th style="text-align: center;">被防幀數</th>
-<th style="text-align: left;">穩定確反與對應手段</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">輕／中／重昇龍拳（<code>623P</code>）</td>
-<td style="text-align: center;">5 / 6 / 7</td>
-<td style="text-align: center;"><strong>-23 / -32 / -36</strong></td>
-<td style="text-align: left;">破綻極大，防住或閃過後直接前走打滿最痛懲罰反擊連段</td>
-</tr>
-<tr>
-<td style="text-align: left;">極限昇龍拳（OD，<code>623PP</code>）</td>
-<td style="text-align: center;">6</td>
-<td style="text-align: center;"><strong>-40</strong></td>
-<td style="text-align: left;">第 1～8 幀完全無敵；防住後有高達 -40 幀破綻！想用 DI 確反時記得<strong>先微退半步再按 DI</strong>，避免穿過隆跑到另一側，或直接前走打滿懲罰反擊（+4 幀且傷害 120%）連段</td>
-</tr>
-<tr>
-<td style="text-align: left;">輕上段足刀（<code>236LK</code>）</td>
-<td style="text-align: center;">14</td>
-<td style="text-align: center;"><strong>-11</strong></td>
-<td style="text-align: left;">破綻極大，直接用蹲重腳（大足）或重攻擊滿血確反</td>
-</tr>
-<tr>
-<td style="text-align: left;">中上段足刀（<code>236MK</code>）</td>
-<td style="text-align: center;">18</td>
-<td style="text-align: center;"><strong>-8</strong></td>
-<td style="text-align: left;">「中攻擊 → 中足刀」<strong>非真連防</strong>（存在空隙），可完美撥擋或 DI 插入；雖然隆會盡量控距，但實戰仍常打太近，務必熟記自己角色近距 <code>-8</code> 的最痛確反（如肯可用 8 幀中攻擊）或用撥擋緩衝綠衝反搶</td>
-</tr>
-<tr>
-<td style="text-align: left;">重上段足刀（<code>236HK</code>）</td>
-<td style="text-align: center;"><strong>27</strong></td>
-<td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: left;"><strong>不會被普通確反</strong>（會削約 1 格動力量表）；發生偏慢，重拳後出招可看動作按 DI，立回則比平時<strong>多退半步目視揮空打差返</strong>（改用中段判定強的中攻擊／拳系或上鉤拳系，勿用易被閃的掃腿）</td>
-</tr>
-<tr>
-<td style="text-align: left;">極限上段足刀（OD，<code>236KK</code>）</td>
-<td style="text-align: center;">17</td>
-<td style="text-align: center;"><strong>-18</strong></td>
-<td style="text-align: left;">巨額破綻，直接前走重攻擊打滿懲罰反擊連段</td>
-</tr>
-<tr>
-<td style="text-align: left;">輕／中／重龍捲旋風腳（<code>214K</code>）</td>
-<td style="text-align: center;">12 / 14 / 16</td>
-<td style="text-align: center;"><strong>-15 / -13 / -13</strong></td>
-<td style="text-align: left;">一律改用<strong>站立防禦</strong>，看到隆<strong>落地瞬間</strong>再按攻擊鍵即可全強度穩穩確反！</td>
-</tr>
-<tr>
-<td style="text-align: left;">極限龍捲旋風腳（OD，<code>214KK</code>）</td>
-<td style="text-align: center;">13</td>
-<td style="text-align: center;"><strong>-14</strong></td>
-<td style="text-align: left;">同樣改用<strong>站防</strong>看落地出招；因擊退距離較遠，記得選距離足夠的長招懲罰</td>
-</tr>
-<tr>
-<td style="text-align: left;">蹲重拳（<code>2HP</code>）</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;"><strong>-7</strong></td>
-<td style="text-align: left;">破綻明顯，貼近防住後可用 4～7 幀輕／中攻擊穩穩確反</td>
-</tr>
-<tr>
-<td style="text-align: left;">蹲重腳（<code>2HK</code>）</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;"><strong>-12</strong></td>
-<td style="text-align: left;">大多數距離可直接用蹲重腳掃倒懲罰並接綠衝浮空；僅在踢到最前端尖端時才改用站重拳去撈</td>
-</tr>
-<tr>
-<td style="text-align: left;">不破三連擊（<code>5MP~LK~HK</code>）／上段雙連擊（<code>5HP~HK</code>）</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>-8</strong>（收尾）</td>
-<td style="text-align: left;">目標連段收尾皆為 <strong>-8 幀</strong>，防到最後一段直接用中／輕攻擊確反</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>SA1 / SA2 / SA3</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: left;">SA1／SA2 防住後距離太遠時 DR 可能摸不到（<strong>對 SA2 真波掌擊若被迫猜時機防禦，改用 Parry 不會被推太遠，擋完可直接綠衝過去確反</strong>；SA2 蓄力版被防可用長距離突進技確反、無蓄力版原地重攻擊確反）；SA3 防住後原地重攻擊或 OD 技即可確反</td>
-</tr>
-</tbody>
-</table></div>
-<h3>實戰小提醒：立回中上段足刀的「撥擋＋緩衝綠衝」技巧</h3>
-<p>面對愛在立回中距離甩<code>中上段足刀（236MK）</code>的隆，可在先端距離<strong>看到隆有任何抬手起腳動作時按撥擋並預先緩衝動力箭步（綠衝）</strong>（同時應對波動拳與中足刀）。就算沒抓到完美撥擋或他沒出招，綠衝帶出的中攻擊大多也能打中硬直大的中足刀（<code>19 幀硬直</code>），實戰心態可設為「沒打到剛好變衝刺搶距離」。</p>
-<h3>對戰「現代操作隆（Modern Ryu）」必抓的三個破綻</h3>
-<p>排位遇到現代隆時，他雖具備一鍵昇龍對空與一鍵 SA 反制（手上有 SA3 時切忌在可見距離隨意放慢招或 DI），但操作機制也留下極明顯的立回弱點與送分確反點：</p>
-<ul>
-<li><strong>中距離牽制工具縮水</strong>：現代隆刪除了<strong>站中腳（<code>5MK</code>）</strong>與<strong>斧踢（<code>4HK</code>）</strong>，也無法單獨按出重上段足刀，手動龍捲則固定為中版，中距離地面搶點能力較經典隆弱，可更積極用長拳腳壓縮他的走位。</li>
-<li><strong>輔助輕連段（Assist Light）結尾 <code>-15 幀</code></strong>：該自動連段末尾固定接出輕龍捲旋風腳，看到他點小技轉出龍捲務必站防並打出最高傷滿額確反！</li>
-<li><strong>輔助重連段（Assist Heavy）與目標連段（<code>5HP~HK</code>）破綻</strong>：輔助重固定以 <strong>20 幀的 <code>6HP</code> 起手</strong>並自動接招，習慣節奏後容易在空隙用無敵技或 DI 穿斷；此外現代隆常以 <code>5HP~HK</code> 目標連段代替單發站重腳（<code>5HK</code>），第 2 段高踢只要蹲姿就能閃過，被防更達 <strong><code>-8 幀</code></strong>，防住或閃過後立刻給予重懲罰！</li>
-</ul>
-<hr />
-<h2>五、起身防禦：用「延遲解摔」破解點摔二擇</h2>
-<h3>情境：被隆打倒在地，他貼上來準備打「打擊」或「普通投」二擇</h3>
-<ul>
-<li><strong>怎麼做</strong>：</li>
-<li><strong>場中（畫面中央）被普通投摔倒記得向後受身</strong>：全角色普通投為 <strong>5 幀發生</strong>；被一般投技擊倒時長按 2 個以上攻擊鍵使出<strong>向後受身（Back Rise）</strong>，起身會向後移動拉開距離，使隆的連續摔摸不到（僅剩打擊能重疊），此時保持<strong>蹲防</strong>即可大致化解後續壓起身。（注意：若吃到<strong>懲罰反擊投（2040 傷害）</strong>會轉為<strong>強制倒地（Hard Knockdown）</strong>，此時無法受身！）另外隆在中央前摔後因 DR 較慢，直接生 DR 壓進來時無法壓實摔技，面對生 DR 壓 <code>5HP</code> 或 <code>2MK</code> 時先「蹲防＋延遲拆摔」最穩（若常接打擊潰し可偶爾用 4 幀輕拳點他，不建議凹無敵技）；若改用蓄力波動（可用昇龍／突進技穿過，強波 J.Parry 後可用輕拳或大腳確反）或中足刀（可用 DI 反制持續重疊）壓起身則依況應對。</li>
-<li><strong>貼身壓制用延遲解摔（Delay Tech）與角落換邊後投</strong>：起身先拉蹲防擋住第一時間的壓起身打擊，<strong>慢個幾幀再按投鍵</strong>。如果對方沒有立刻出手，你甚至可以連做兩次節奏穩定的延遲解摔；若想改用<strong>模糊輕拳（Fuzzy LP）</strong>取代延遲解摔，按鍵時機須比延遲解摔<strong>再稍微早一點</strong>，否則仍會被抓到（同幀落地與 5 幀投相殺時，4 幀輕拳必贏並打出截擊）。另外注意隆在<strong>前摔後接站輕拳消耗幀數可取得 <code>+4</code> 幀</strong>，這時他想後走是退不開你的早拆（延遲解摔）的，可放心用延遲解摔應對；但也要小心隆在版邊前摔柔道時混入中段<strong>鎖骨碎擊（<code>6MP</code>，最速輸入於起身第 3 幀命中，除無敵技外不怕 4 幀搶點且命中 <code>+3</code> 幀可往前走 7 幀強行抓摔）</strong>。當我方被逼在角落時，成功按出<strong>後投（後＋LP＋LK）</strong>可以直接把隆甩進角落瞬間換邊脫困！</li>
-<li><strong>提防隆的「<code>5MP</code> 取消綠衝」、雙前衝與「空揮消幀持續中段」</strong>：隆在雙前衝後有 <code>+3</code> 打投擇，且壓起身若出「<code>5MP</code> ＞ 取消綠衝 ＞ <code>5MP</code>」全被防住，後續常切換為① 綠衝後直接摔、② 綠衝 <code>5MP</code> 後退打假壓（Shimmy）、③ <code>5MP</code> 直接接摔、④ 延遲 <code>5MP</code> 抓延遲拆投；另外<strong>重波掌擊（<code>214HP</code>，+2 幀）與電刃極限波掌擊（+4 幀）</strong>被防後剛好在投距內（一般 OD 版則會把人推太遠）。防禦中適時搭配動力反攻推開，或開 Parry 避開削條（但小心 Parry 中被投傷害接近兩倍且強制倒地）。特別留意：若隆在擊倒後故意原地<strong>空揮輕龍捲（<code>214LK</code>）或重上段足刀（<code>236HK</code>）</strong>，實為刻意消幀（Frame Kill），緊接著起身必定壓第 1 幀持續中段<strong>鎖骨碎擊（<code>6MP</code>）</strong>，看到這兩招空揮務必切換<strong>站防</strong>！</li>
-<li><strong>反制隆「投後／SA3／OD 昇龍後盲目生綠衝」與防範「OD 龍捲 → 蓄電刃」<code>+5</code> 幀陷阱</strong>：隆的生綠衝速度偏慢，在前後投（向後受身後）、<code>SA3／CA</code> 或 <code>OD 昇龍</code> 命中後若貪心直接開生綠衝想貼身壓起身，因距離拉開且前衝過程無法防禦，防守方起身果斷輸入<strong>無敵技（OD 無敵技或 SA1）</strong>極高機率確定截擊打康！反之，若隆在輕攻擊確認接<strong>OD 龍捲旋風腳（<code>214KK</code>）</strong>後立刻原地蓄<strong>電刃練氣（<code>22P</code>）</strong>，起身瞬間他剛好手握 <strong><code>+5 幀</code></strong> 貼身優勢並帶著電刃，切莫誤以為他在貪氣而亂搶招，應視為標準貼身打投真二擇穩健防守。</li>
-<li><strong>為什麼</strong>：<br />
-  如果隆打擊重疊，你的防禦會擋下來，這時解摔按不出來所以不會破防；如果他選擇直接投你，延遲的解摔剛好會把投拆掉。</li>
-<li><strong>常見踩雷</strong>：</li>
-<li>起身一瞬間就急著按解摔，會變成「猜對投才活、猜錯被原打擊或遲緩打擊打成截擊（Counter Hit，+2 幀）」或被對手後退騙解摔揮空打出懲罰反擊（Punish Counter，+4 幀），吃一整套角落大連段。</li>
-<li><strong>Burnout 時對「<code>2MK</code> → 弱波掌擊 → SA3」與足刀削血連段</strong>：隆在對手 Burnout 時的足刀削血連段極痛，一套可削掉 <strong>2,500 以上</strong>血量（黃血會被磨死），千萬別輕易進入 Burnout（取消足刀多數有空隙可用 4 幀搶招或後閃脫身）。當我方進入燒盡（Burnout）且隆握有 SA3 時，隆極常出 <code>2MK → 弱波掌擊 → SA3</code>，或不斷重複「<code>2LP</code> 取消輕波掌擊」穿插 EX／重版波掌擊與微前走造成巨額削血（若我方有 Super 氣條只能賭在 <code>2LP</code> 後空隙搶招突圍）；此時<strong>寧可放掉投技也要死守下段防禦</strong>，絕不輕易按 DI。反之若隆自己氣竭，他常會在 <code>5HP</code> 後預輸入 SA1 或用驢踢取消 SA3 反制 DI，也會用 <code>2MK</code> 取消輕波掌擊或跨逆向跳逃離角落，進攻時須提防。</li>
-</ul>
-<hr />
-<h2>六、各角色對戰隆的實戰小抄</h2>
-<ul>
-<li><strong>艾德（Ed）</strong>：這對局大約 5:5 五五開。中距離可以用<strong>念力閃刺拳（Psycho Flicker，236K）</strong>去抓隆伸出來的手部判定，立回上很好打點。</li>
-<li><strong>豪鬼（Akuma）</strong>：可用<code>蹲中拳（2MP）</code>去戳隆的輕拳；面對隆的撥擋動力箭步（生綠衝）壓制時，可以用 <strong>SA2 崩天劫火（214214P）</strong>反擊。</li>
-<li><strong>阿鬼（A.K.I.）</strong>：隆發波時用<strong>猛毒牙（Venomous Fang，2P~P）</strong>穿波懲罰；隆被壓或揮空時，可用<code>蹲重拳（2HP，命中擊倒）</code>或於懲罰反擊時機用<code>蹲重腳（2HK，強制浮空）</code>搶回節奏。</li>
-<li><strong>傑米（Jamie）</strong>：立回面對隆的強力波動拳幾乎沒有空檔直接用<code>魔身（22P）</code>喝酒，必須靠<code>流醉拳（Rekka）</code>或<code>掃倒（2HK）</code>命中確認優先取得第 1 杯酒，才能解鎖<strong>無影腳（<code>j.214K</code>，急降下踢）</strong>突破彈幕；另外注意綠衝重腳接<strong>張弓腳（<code>623K</code>）</strong>之後若直接連 <code>SA3 月牙叉砲（236236P）</code> 有時會揮空，改接 <strong>SA1 武麗禽（236236K）</strong>比較穩。</li>
-<li><strong>韓蛛俐（Juri）</strong>：缺少無敵直接穿過波動拳的突進技（<code>OD 歲破衝</code>與<code>風破刃</code>主要是消波而非像無敵突進穿過打人），面對隆的波陣會比較辛苦一點，更需要耐心靠動力撥擋往前走。</li>
-<li><strong>達爾西姆（Dhalsim）</strong>：善用<strong>瑜珈拱（Yoga Arch，236K）</strong>封鎖隆的跳入與進攻節奏。</li>
-<li><strong>肯（Ken）</strong>：全遊戲唯一能不耗氣直接用<strong>重昇龍拳（<code>623HP</code>，官方第 5～11 幀具飛行道具無敵）</strong>穿過隆輕波動拳破綻的角色；立回蹲在隆 <code>6HP</code> 射程外圍時既能威懾穿波，近身防住<code>中上段足刀（-8 幀）</code>也可用肯優秀的 <strong>8 幀站中腳（<code>5MK</code>）</strong>或 <code>2HK</code> 穩定確反帶入起身壓制。</li>
-<li><strong>拜森（M.Bison，常稱貝卡）</strong>：面對愛發波的隆可直接用 <strong>OD 念力粉碎擊（OD Psycho Crusher，第 13～31 幀飛行道具無敵）</strong>撞過去；逼得對手不敢亂發波後，再用對空、下中拳對轟或裝上<strong>念力地雷（Psycho Mine）</strong>把他逼入版邊。另外隆的蓄力版 <code>SA2</code> 被防禦後，可直接用雙膝壓（剪腳）穩穩確反。</li>
-<li><strong>泰瑞（Terry）</strong>：面對隆近中距離的<code>輕／中上段足刀（-11 / -8 幀）</code>，除非極限先端，防住後幾乎都能穩定用泰瑞的<strong>蹲中腳（<code>2MK</code>）</strong>起手打滿確反連段；若隆在投擲或 <code>OD 昇龍</code> 命中後盲目開生綠衝壓起身，泰瑞起身可直接凹 <strong>SA1／無敵技</strong>截擊反打。</li>
-<li><strong>拉希德（Rashid）</strong>：對戰隆時須控管好動力量表避免陷入燒盡被波掌擊與足刀連攜瘋狂削血；立回可運用旋風氣流與 <strong>SA2「荒漠風暴（<code>214214P</code>）」</strong>壓縮隆的發波節奏，迫使隆在版邊承受混戰壓力。</li>
-<li><strong>蓋爾（Guile，常稱凱爾）</strong>：善用遠距離<strong>音速爆擊（Sonic Boom，[4]6P）</strong>與防空控制節奏；隆需用到重昇龍拳才能打到較遠距離的跳入，因此蓋爾在更遠距離可更積極前跳施壓。</li>
-<li><strong>布蘭卡（Blanka）</strong>：除了可以用<strong>膽小趴地（Coward Crouch，2P）</strong>低姿勢閃避隆的上段足刀，善用貼臉、跳躍、指令投與<strong>旋轉突擊（[4]6P）／空中滾擊（j.[4]6P）</strong>也很容易突破隆的遠距牽制。</li>
-<li><strong>英格麗特（Ingrid）</strong>：可以用假連段或輕腳接<strong>太陽射擊（Sun Shot）／太陽瞬移（Vanishing Sun）</strong>後移擾亂節奏，也有 <strong>SA3 宇宙射線（Cosmic Ray）</strong>可以拿來反制波陣與壓線。</li>
-</ul>
-<hr />
-<h2>七、實戰情境與版本平衡調整動態</h2>
-<ol>
-<li><strong>無電刃重波掌擊（30 幀）vs 電刃／OD 波掌擊（20／18 幀）的 DI 風險</strong>：無電刃的<code>重波掌擊（214HP）</code>發生長達 30 幀，通常技取消出來時很有機會看動作按動力衝擊（DI）或動力反攻打斷；但一旦隆身上蓄有<code>電刃練氣</code>，<code>電刃波掌擊</code>發生會縮短至 <strong>20 幀</strong>（OD 版 <strong>18 幀</strong>），若無法確認對手是不是要出無電刃重版，千萬別反射性按 DI 賭命，乖乖蹲防或抓完美撥擋最穩。</li>
-<li><strong>隆的安全跳（+41～+45 幀）與角落龍捲設置</strong>：隆主要有三種常見的<strong>安全跳（Safe Jump）</strong>起手：① <strong>輕上段足刀（輕驢踢）命中後</strong>、② <strong>角落 OD 龍捲旋風腳接輕波掌擊後</strong>、③ <strong>中距離 OD 上段足刀命中後</strong>（常見前置為輕攻擊接掃腿）；看到這些招式命中時就要準備防禦安全跳。防禦安全跳不一定每次都要賭完美撥擋（容易被空跳摔騙到），最穩健的做法是先防禦並配合<strong>延遲解摔（Delay Tech）</strong>；而在場中遇到一般非懲罰反擊的普通投或部分中輕型龍捲旋風腳擊倒時，務必長按兩顆攻擊鍵<strong>向後受身</strong>拉開距離，破壞隆的連續摔與安全跳節奏。另外，隆在角落常使用<strong>「中版龍捲旋風腳接波動拳」</strong>的設置，這套會讓他取得 <strong><code>+3 幀</code></strong> 的持續壓制（命中還能接重拳連段）；破解方法是刻意練習對這顆波動拳按<strong>完美撥擋（Perfect Parry）</strong>，成功後即可反擊並趁機脫離角落。</li>
-<li><strong>波動拳距離補正與中上段足刀先端體感</strong>：隆波動拳的 -5 / -7 / -9 幀為貼身基準，實戰於中遠距離時會因飛行時間抵銷隆的硬直；同樣地，<code>中上段足刀（236MK，-8 幀）</code>在極限先端被防時擊退較大，手短角色在該距離不一定摸得到確反，需依自身角色的長手招式彈性切換「撥擋緩衝綠衝」、「後退差返」或「直接確反」。</li>
-<li><strong>地面與空中龍捲旋風腳的防範細節</strong>：地面版<code>龍捲旋風腳（214K）</code>在《快打旋風 6》中<strong>並無飛行道具無敵</strong>（隆需靠<code>電刃練氣（22P）</code>蓄氣瞬間或<code>重波掌擊（214HP）</code>來抵銷普通飛道），別因舊代印象而在遠距不敢發波牽制；但部分隆玩家會用<strong>空中龍捲旋風腳</strong>把對手的必殺對空技「釣到揮空」甚至換邊逃出角落（對<strong>傑米、春麗、韓蛛俐、本田、迪傑與沙加特</strong>特別有效），對空時若看到隆跳入角度怪異要先確認再按必殺對空。</li>
-<li><strong>對局評價流派差異</strong>：部分實戰派高手認為強化後的<code>重上段足刀（236HK，-3）</code>與<code>鳩尾碎擊（6HP，+3）</code>搭配動力箭步壓迫極具威脅，但也有玩家認為只要守穩 4 幀搶斷（對 6HP → 2MK）、站防龍捲與遠距差返，隆依然必須老實立回；對策重點請依自己使用角色的距離工具靈活調整。</li>
-<li><strong>S4 近期平衡調整動態（S4 調整，建議以訓練模式實測確認）</strong>：<ul>
-<li><strong>近身推開縮短、零綠衝起身壓制變強</strong>：S4 縮減了<code>鳩尾碎擊（6HP）</code>與輕拳（<code>5LP</code>/<code>2LP</code>）被防的推開距離，近距防住後隆更容易直接進入普通投射程；同時<code>旋風腳（6HK）接龍捲旋風腳（214K）</code>及空中龍捲的擊退／吹飛距離縮短，隆命中後不需花綠衝也能走／衝上來展開起身壓制，被踢飛後勿大意。</li>
-<li><strong>角落 <code>5HP~HK</code> 浮空優化與系統中段統一調整</strong>：角落<code>上段雙連擊（5HP~HK）</code>浮空軌跡改善後，隆在版邊確反或打康能 0 氣直接追接中／OD 昇龍，角落對戰更須保持蹲防、避免誤觸高傷害破綻；另一方面，系統面已將一般中段統一調為被防 <strong>-3 幀</strong>、綠衝中段統一調降為被防 <strong>+1 幀</strong>，並提供<strong>起身 3 幀指令緩衝</strong>，大幅提升防守方起身無敵技與防禦反應的穩定度。</li>
-</ul>
-</li>
-</ol>
-<h3>對戰隆的訓練模式實戰練習菜單</h3>
-<ul>
-<li><strong>4 軌相同起手隨機錄影法（練對空、防 <code>2MK</code> 綠衝與波動反射）</strong>：不要只讓假人單純跳入。將隆的 4 軌錄影開頭全部錄成「前後微步＋空揮輕拳」，再各自隨機接 ① 波動拳（練撥擋前走或 JPR）、② 前跳攻擊（練穩定對空）、③ <code>2MK</code> 取消綠衝（練下段防禦接延遲解摔）、④ 生綠衝前撲（練中近距截擊），開啟隨機播放後再切換站位應對，才能練出不靠猜測的實戰肌肉記憶。</li>
-<li><strong><code>6HP</code> 三擇與足刀／波掌確反專項測距</strong>：另外錄製隆「近距 <code>6HP</code> 後接最速 <code>2LP</code>／前走摔／退步誘拆」練習微延遲後跳與延遲解摔；並逐一錄製<code>輕上段足刀（-11F）</code>、<code>中上段足刀（-8F）</code>與<code>中波掌擊（-6F）</code>，實測自己愛用角色在不同距離下最遠能命中的確反連段。</li>
+<li><strong>已核對修正要點</strong>：本篇已依 Capcom 官方最新數據與譯名清除舊版錯譯與誤解（包含確定 <strong><code>5HP</code> 被防為 -4、<code>6HP</code> 被防為 -3</strong>、<strong>OD 紫煙炮被防為 +1、OD 紫煙追被防為 -13</strong>、<strong>輕／中／重兇襲刺被防一律為 -3（只有 OD 版為 +2）</strong>、<strong>SA1 第 1～12 幀對打擊與飛道無敵但怕投，SA3 則為完全無敵</strong>、以及<strong>惡鬼蛇行 <code>2PP</code> 並非耗氣 OD 技且無無敵</strong>）。</li>
+<li><strong>OD 紫煙炮兩段撥擋的風險取捨</strong>：若近距離面對 <strong>OD 紫煙炮（<code>214PP</code>）接 OD 紫煙追（<code>214PP~6P</code>）</strong>，實戰中第一段要按出完美撥擋（Perfect Parry）的風險極高；多數選手會選擇先普通防禦第一段（接受阿鬼 +1），觀察她若要出第二段引爆再抓節奏完美撥擋、開無敵技反穿，或是擋完直接確反 -13 幀。</li>
+<li><strong>模糊跳（Fuzzy Jump）與延遲輕拳的時間窗口浮動</strong>：從阿鬼以不同前置招式（如站重腳、蹲中拳等）取消進入惡鬼蛇行（<code>2PP</code>）時，會受到該前置招式的防禦硬直影響，實戰中防完打擊再拉跳或出輕拳的窗口大約落在 <strong>12～14 幀</strong>之間（對應 11 幀蛇連咬與 23 幀雁字縛的 12 幀落差），建議進訓練場錄製兩條行為實操手感。</li>
+<li><strong>場中受身切換 vs 角落防守</strong>：場中倒地被前跳安全跳時隨機混用「原地受身」與「向後受身」能打破她的正逆向打點，面對 <code>236MK</code> 中蛇輕功滑入則優先用「原地受身」廢掉她的退步誘摔；但在角落沒有後退空間，需依靠觀察對手動向搭配微延遲閃避、模糊跳與無敵技心理博弈。</li>
 </ul>
 <hr />
 <h2>相關影片實戰手冊</h2>
 <p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
 <ul>
-<li><a class="xref" href="../m/292.html">292 新手應援：隆對策完全版 Year 4 新版角色應對</a> — 解析 Year 4 鳩尾碎擊與輕拳防禦推開距離縮小後的近身三擇、旋風腳接龍捲無綠衝起身壓制及足刀／波掌確反距離判斷。</li>
-<li><a class="xref" href="../m/052.html">052 Capcom 官方 2026 年 8 月 Year 4 隆最新平衡調整全面解析</a> — 整理 Year 4 隆的核心改動（<code>6HP</code> 擊退縮小、空中龍捲吹飛縮短與版邊上段雙連擊 0 氣接昇龍）與實戰定位變化。</li>
-<li><a class="xref" href="../m/280.html">280 SF6 隆的應對與打法攻略</a> — 拆解各強度波掌擊的動力反攻／<code>2MK</code> 模糊防禦解法、無電刃重波掌擊 DI 穿斷時機，以及對常見前進技的垂直跳對策。</li>
-<li><a class="xref" href="../m/310.html">310 Iori Channel：快打 6 講座，傳奇玩家教你徹底對策隆</a> — 講解保持在 <code>6HP</code> 外圍的立回站位、「JPR vs 輕波掌假動作」的期望值博弈，以及投後向後受身接無敵技反制的細節。</li>
-<li><a class="xref" href="../m/311.html">311 Holosoku：快打 6 泰瑞玩家的隆對策總結與確反教學</a> — 以泰瑞視角示範 <code>2MK</code> 確反足刀、<code>5HP</code> 取消非連防 DI 破綻，以及識破空揮輕龍捲／重足刀的持續中段消幀（Frame Kill）。</li>
-<li><a class="xref" href="../m/312.html">312 ACQUA：快打 6 隆對策，給為飛道具苦惱的人的建議</a> — 實戰拆解如何透過「完美撥擋接綠衝（JPR）」主動突破隆的波動拳封鎖並直接轉換近身壓制。</li>
-<li><a class="xref" href="../m/315.html">315 Uryo：重新對策使用率第一名的隆，攻略關鍵在於超必殺撞擊應用</a> — 傳授面對波動拳與輕波掌假動作混用時的「模糊輸入（Option Select）」自動截斷技巧。</li>
-<li><a class="xref" href="../m/295.html">295 學習基礎，狩獵隆！必學對策指南</a> — 對比經典隆與現代操作隆的招式差異，整理現代輔助連段（<code>-15F</code>／<code>20F 6HP</code>）與目標連段（<code>-8F</code>）的送分破綻。</li>
-<li><a class="xref" href="../m/732.html">732 快打 6：完美パリィ（正逆擇）後的無敵時間解說</a> — 以幀數條實測解釋精準防禦成立後的 5 幀完全無敵為何能讓隆重波掌擊第 2 段判定揮空。</li>
-<li><a class="xref" href="../m/1658.html">1658 立川教你3個對策輕鬆戰勝道服角！簡單實用的道服角色應對教學</a> — 說明如何盯著隆的低動力槽場中盲凹 DI、保留資源穿波與血量領先時的穩健拉扯思維。</li>
-<li><a class="xref" href="../m/1773.html">1773 練習對空、確反等的最佳方法！【傑米教學】 — 快打旋風6</a> — 示範以隆為假人的「4 軌相同起手隨機錄影法」，練出對空、防 <code>2MK</code> 綠衝與波動應對的實戰反射。</li>
-</ul><nav class="pager"><a href="c51.html">← C51 桑吉爾夫（Zangief／老桑）</a><a href="../index.html">返回總覽目錄</a><a href="c61.html">C61 阿鬼（A.K.I.）應對合輯 →</a></nav>
+<li><a class="xref" href="../m/061.html">061 阿鬼角色對策完全指南</a> — 涵蓋命中阿鬼立即解毒原則、OD 紫煙炮綠衝壓制縫隙與角落假安全跳陷阱。</li>
+<li><a class="xref" href="../m/075.html">075 たこ煮阿鬼專精玩家親授全死穴與確反大典</a> — 專精玩家拆解正幀招式、綠衝 <code>5MP</code> 破綻與 <code>OD 蛇輕功</code> 怕投弱點。</li>
+<li><a class="xref" href="../m/138.html">138 最新版阿鬼蛇頭鞭與毒泡完全破解指南</a> — 詳解強蛇頭鞭擊倒後的受身切換、越過毒泡前跳與單防 DI 反制。</li>
+<li><a class="xref" href="../m/245.html">245 職業選手 ACQUA 親授阿鬼全面對策</a> — 傳授 <code>2HP</code> 通常技擊落 <code>OD 兇襲刺</code>（錯身反殺）、後撤步反制盲猜 <code>5HK</code> 與逆向跳攻。</li>
+<li><a class="xref" href="../m/246.html">246 5 分鐘速效阿鬼對策指南</a> — 提煉延遲輕拳雙封殺惡鬼蛇行、<code>6HK</code> 微步後退與投後受身穿波速效公式。</li>
+<li><a class="xref" href="../m/870.html">870 MR2100高手教你肯視角的A.K.I.對策解析</a> — 肯視角實戰確反、奮迅腳壓制與微延遲後跳化解猛毒二擇。</li>
+<li><a class="xref" href="../m/896.html">896 快打旋風6：應對A.K.I.的五個核心對策與技巧</a> — 角落輕拳＋複合投（OS）壓起身抓 <code>OD 蛇輕功</code> 與訓練場雙軌錄影練法。</li>
+<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a> — 彙整 S4 版本 <code>OD 紫煙追</code> 被防上毒、<code>2HP</code> 懲罰上毒與 <code>5HP~HP</code> 雙衝壓制等改動。</li>
+<li><a class="xref" href="../m/2076.html">2076 快打旋風 6 S4 8 月更新全角色平衡調整詳解</a> — 整理 S4 輕兇襲刺命中正幀提升（<code>+2/+4/+6</code>）與空中追擊強化重點。</li>
+</ul><nav class="pager"><a href="c51.html">← C51 桑吉爾夫（Zangief）攻略</a><a href="../index.html">返回總覽目錄</a><a href="c61.html">C61 豪鬼（Akuma）對策 →</a></nav>
     </section>
   </main>
 </div>

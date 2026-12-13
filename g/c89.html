@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>拜森（M. Bison／日版名 Vega）反制對策｜快打旋風 6 實戰指南</title>
+<title>泰瑞（Terry）對策｜快打旋風 6 實戰指南</title>
 <link rel="stylesheet" href="../style.css">
 <script>try{var t=localStorage.getItem('sf6-guides-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
@@ -19,206 +19,199 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C89 Vega/M.Bison（vega_mbison） 對策</div><header class="ph"><span class="pnum">C89</span><h1>拜森（M. Bison／日版名 Vega）反制對策</h1></header><blockquote>
-<p><strong>角色名稱說明</strong>：本篇對策目標為<strong>拜森（M. Bison，日文版原名 ベガ／Vega，俗稱將軍／總帥）</strong>。過去跨語系影片常同時出現「拜森」與「維加／貝卡」兩種稱呼，實為同一位角色（<code>vega_mbison</code>）。本篇所有反制幀數與確反窗口皆已依據 Capcom 官方最新幀數表核對修訂。</p>
-</blockquote>
-<p>這篇是給「對上拜森（將軍）時，總覺得他一直飛來飛去、<strong>雙膝壓（剪刀腳）</strong>怎麼防都沒完沒了，或是身上被貼<strong>念力地雷（炸彈）</strong>後不知道該怎麼起身」的玩家看的。拜森雖然進攻壓制極強，但防禦偏弱、<strong>沒有不耗超必殺槽的無敵昇龍</strong>，只要把「雙膝壓距離確反與非連防插招、等待空中變招再對空、身上貼地雷的起身保命原則」搞定，就能反過來把他按在角落打！</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / 角色對策（C60–C91）</div><header class="ph"><span class="pnum">C89</span><h1>泰瑞（Terry）對策</h1></header><p>這篇是給「打泰瑞（Terry）總是被他的燃燒指節（214P）衝過來壓到暈頭轉向、能量波（236P）發完又突進，不知道防住哪招才輪到自己出手」的玩家看的。依據 Capcom 官方最新幀數表，其實泰瑞的一般攻擊除了<strong>站重拳（5HP，被防 <code>+1</code>）</strong>之外，被防住全部都是負幀！他的強勢主要建立在「抓準尖端距離的燃燒指節」與「取消綠衝／必殺技的假連防」，只要看懂畫面震動跟幾個固定確反破綻，你的防禦壓力會瞬間少一大半。</p>
 <blockquote>
-<p><strong>⚡ 一分鐘懶人包</strong><br />
-- <strong>雙膝壓（<code>236K</code>，剪刀腳）必抓距離確反與空間封鎖</strong>：<strong>輕版（13 幀）與中版（17 幀）被防皆為 <code>-5</code> 幀，重版（22 幀）被防為 <code>-4</code> 幀，OD 版被防高達 <code>-15</code> 幀</strong>。記住自己角色「最遠的 4～5 幀輕攻擊（多數為站輕腳）」摸不摸得到：摸得到就立刻確反＋帶入擊倒推版；若他踢在最遠尖端摸不到，千萬別亂按短輕拳揮空，改用 <strong>9 幀以內的長手通常技（如 <code>2MP</code>／<code>5MP</code>／<code>5MK</code>）直接鎖死</strong>、預讀垂直跳或後撤步，看到 <code>5MK／2MP → 弱雙膝壓</code> 取消更可直接插 DI！<br />
-- <strong>頭壓（<code>Head Press</code>）與逆轉魔（<code>Devil Reverse</code>）別急著轉昇龍</strong>：拜森用<strong>邪影飛昇（<code>[2]8K</code>）</strong>升空前半段<strong>沒有任何攻擊判定</strong>，千萬別看到起跳就秒按昇龍拳！等他確定變招後再用<strong>快速跳攻擊空對空（可強制擊倒）</strong>或<strong>蹲重拳</strong>打下來；看不清正背面時直接按住<strong>動力撥擋（Drive Parry）</strong>最安全。<br />
-- <strong>身上被貼「念力地雷（炸彈）」是最高警戒</strong>：有地雷時<strong>防住他的念力粉碎擊（<code>+5～+10</code>）、鞭拳連段（<code>+9</code>）或逆轉魔（<code>+22～+28</code>）全部都是拜森大有利</strong>！保命口訣：地雷單爆只有約 500～600 傷，千萬別因慌張亂按吃懲罰反擊；場中中「輕地雷（<code>214LP</code>）」距離遠可搶招或向後受身拉開（欲用早拆防禦則選原地受身），中「重地雷（<code>214HP</code>）」則要防住綠衝打投。看到他用 <code>5HP／2HP</code> 取消引爆招式時，直接開<strong>動力反攻（Drive Reversal）</strong>或無敵技就能連人帶雷一起拆掉！<br />
-- <strong>死抓拜森「沒無敵 OD 昇龍」的弱點</strong>：他起身只有消耗超必殺槽的 <strong>SA1（10 幀，對打擊／投無敵）</strong>、<strong>SA2（24 幀發生，第 1～25 幀完全無敵）</strong>與 <strong>SA3（10 幀，完全無敵）</strong>，沒有免費 OD 昇龍（不過擁有 <strong>23 幀</strong>優秀後撤步）。一旦將他擊倒，務必勇敢推進壓持續並連續打投二擇，把他關在角落猛打！</p>
+<p><strong>⚡ 一分鐘懶人包</strong></p>
+<ul>
+<li><strong>核心原則（多搶回合）</strong>：泰瑞的一般拳腳除<strong>站重拳（5HP，被防 <code>+1</code>）</strong>外，被防全部是不利幀（蹲輕拳／蹲中拳 <code>-1</code>、站中腳 <code>-2</code>、站中拳 <code>-3</code>）。<strong>養成擋完他沒取消的一般技就用 4 幀輕拳搶回節奏的習慣</strong>，別被假壓制嚇到一直龜著。</li>
+<li><strong>燃燒指節（214P）看「畫面震動」</strong>：防住燃燒指節時，<strong>畫面有震動＝泰瑞踢在最遠尖端（壓持續 <code>+1</code>～<code>+5</code> 有利，別亂按）</strong>；<strong>畫面沒震動＝防禦方有利</strong>（貼身深防中版 <strong><code>-6</code></strong>、重／OD 版 <strong><code>-8</code></strong> 直接打確反；淺防 <code>-1</code>～<code>-4</code> 用 4 幀輕拳或微走投搶先手）！</li>
+<li><strong>破「中段」與 <code>-5</code> 必確反招式</strong>：<strong>快速燃燒（Quick Burn，214LP / OD）</strong>第 2 段下劈是<strong>中段攻擊</strong>，看到第 1 段就要<strong>切站防</strong>；防住<strong>輕版（214LP）為 <code>-5</code></strong> 可用 4～5 幀輕技確反（<strong>S4 調整後 OD 版被防改為安全的 <code>-3</code></strong>，建議以訓練模式實測確認）。<strong>能量驅動（5MP~5HP 目標連段）</strong>被防同樣是 <strong><code>-5</code></strong>；單發中段<strong>重錘拳（6HP）</strong>被防則為 <strong><code>-3</code></strong>。</li>
+<li><strong>看到雙手高舉蓄力＝反制 23 幀重突進</strong>：<strong>重燃燒指節（214HP）</strong>與<strong>重崩裂噴射（214HK）</strong>發生都長達 <strong>23 幀</strong>，起手會有明顯高舉雙手／大幅躍起動作，中遠距離看準可直接用動力衝擊（DI）、垂直跳或對空技反制。</li>
+<li><strong>能量衝鋒（Power Charge，236K）與火焰踢（2MK~2HK）必確反</strong>：能量衝鋒全版本被防 <strong><code>-9</code>～<code>-16</code></strong>；蹲中腳派生火焰踢被防高達 <strong><code>-16</code></strong>（若他偷取消崩裂噴射，直接用 <strong>4 幀站輕拳</strong>插斷）。</li>
+</ul>
 </blockquote>
 <hr />
-<h2>一、雙膝壓（<code>Double Knee Press</code>，剪刀腳）怎麼抓距離確反？</h2>
-<h3>情境：拜森不斷用雙膝壓踢過來，防住後不知道能不能反擊</h3>
+<h2>一、泰瑞的整體弱點：別被「假壓制」嚇唬</h2>
+<h3>情境：覺得泰瑞一直衝、一直連招，根本找不到空檔反擊</h3>
 <ul>
-<li><strong>牢記官方確反幀數與「拒絕只點小拳刮痧」</strong>：<strong>輕雙膝壓（<code>236LK</code>）</strong>與<strong>中雙膝壓（<code>236MK</code>）</strong>被防後皆為 <strong><code>-5</code> 幀</strong>；<strong>重雙膝壓（<code>236HK</code>）</strong>被防為 <strong><code>-4</code> 幀</strong>；<strong>OD 雙膝壓（<code>236KK</code>）</strong>被防高達 <strong><code>-15</code> 幀</strong>。拜森本身火力極高但沒有無敵 OD 昇龍，一旦抓到貼身確反，千萬別只點一下輕攻擊刮幾百血就放回立回，務必利用懲罰反擊（Punish Counter）額外 <code>+4</code> 幀取消必殺技或綠衝，直接帶入擊倒並將他推入版邊！</li>
-<li><strong>建立「5 幀輕攻擊射程」參照點</strong>：進訓練模式測試自己角色最遠的 4～5 幀招式（通常是站輕腳 <code>5LK</code> 或站輕拳 <code>5LP</code>），或以拜森自己的站中腳（<code>5MK</code>）外側作為距離尺。只要拜森在不夠遠的距離出輕／中雙膝壓被你防住（<code>-5</code>），立刻按下最遠的 4～5 幀輕攻擊確反轉守為攻。</li>
-<li><strong>尖端防住時「忍住別按短輕拳」，改用「9 幀內長手通常技」強行鎖死</strong>：如果他算準距離踢在最遠尖端，你的短輕拳會揮空（反吃一記 6 幀蹲中拳差返）。但請記住此時拜森仍處於 <strong><code>-4～-5</code> 幀劣勢</strong>——他若想偷按最快的 4 幀輕拳，實際生效也要到第 <strong>8～9 幀</strong>（按 8 幀的 <code>2MK</code> 更要等到第 <strong>12～13 幀</strong>）。因此尖端防住後，直接按下發生在 <strong>9 幀以內的長距離中攻擊（如 <code>2MP</code>、<code>5MP</code>、<code>5MK</code>）</strong>，就能搶先打斷他的偷招與再踢一次的節奏，把空間頂回去！</li>
-<li><strong>區分「真連防」與「非連續防禦（可 DI／垂直跳／快招插斷）」的連攜</strong>：拜森高段玩家常靠前段拳腳推開距離再取消弱雙膝壓，故意讓防守方的 5 幀確反摸不到。實戰中必須分清楚哪些能插動、哪些不能亂動：
-<ul>
-<li><strong>不可亂插（連續防禦或反 DI 陷阱）</strong>：<code>5LP×3 → 弱雙膝壓</code> 屬於連續防禦（中間無縫隙，切勿硬按 DI 或無敵技）；<code>DR 4HK → 弱雙膝壓</code> 雖非完全無縫，但拜森可改出 <code>5HK</code> 等招釣招，且對手短角色幾乎無法確反。</li>
-<li><strong>明確可插斷的空隙</strong>：<strong><code>5MK（單發）→ 弱雙膝壓</code></strong> 與 <strong><code>2MP（先端）→ 弱雙膝壓</code></strong> 中間並非連續防禦，存在明顯空隙，看見取消瞬間可直接拍 <strong>動力衝擊（DI）</strong> 霸體碎甲、垂直跳或交無敵技插斷；<strong><code>5LP×2 → 2MP → 弱雙膝壓</code></strong> 中間亦可用下輕腳（<code>2LK</code>）等快招打斷。</li>
+<li><strong>怎麼做</strong>：</li>
+<li>當你防住泰瑞的一般拳腳（且他沒有取消動力箭步綠衝或圓波時），大膽用你最順手的 4 幀輕攻擊或中距離牽制把回合搶回來。</li>
+<li>開局距離下泰瑞常想摸中燃燒指節或站中腳，<strong>開局往後微退半步觀察</strong>（剛好能讓中燃燒指節在鼻尖前揮空並打出懲罰反擊；不建議開局原地垂直跳，容易被他前衝對空或被強崩裂噴射捲入打康）是最穩健的選擇。</li>
+<li><strong>立回刻意多用站姿通常技</strong>：由於泰瑞的崩裂噴射（214K）能躍過下段拳腳與貼地氣功，若立回過度依賴蹲中腳（2MK）很容易被對手飛越打康；對戰泰瑞時可適當提高站輕拳、站中拳或站中腳的牽制比例，既能攔截起跳中的崩裂噴射，也能隨時維持站防應對中段突襲。</li>
+<li><strong>為什麼（官方幀數依據）</strong>：</li>
+<li>泰瑞絕大多數一般拳腳被防都是負幀：蹲輕拳（2LP）／站輕拳（5LP）／蹲中拳（2MP）被防皆為 <strong><code>-1</code></strong>，站中腳（5MK）被防 <strong><code>-2</code></strong>，站中拳（5MP）被防 <strong><code>-3</code></strong>，蹲重拳（2HP）／站重腳（5HK）被防 <strong><code>-4</code></strong>。</li>
+<li><strong>唯一例外是站重拳（5HP，發生 9 幀）</strong>：被防時泰瑞享有 <strong><code>+1</code> 幀微有利</strong>，常用於近身固防；但單發打完的推開距離偏遠且<strong>恰好在普通投射程之外</strong>，泰瑞無法原地直接抓投（必須先往前走步才有投威脅），擋住後不需慌張，專注防守他的搶招或觀察他是否想走近、取消圓波即可。</li>
+<li>很多玩家打泰瑞覺得喘不過氣，是因為被他「火焰踢（<code>2MK ~ 2HK</code>，被防 <code>-16</code>）→ 偷接崩裂噴射（214K）」或「能量驅動（<code>5MP ~ 5HP</code>，被防 <code>-5</code>）→ 繼續搶按」嚇到不敢動——其實除了他花費 3 格動力打出 <code>火焰踢 → 取消綠衝 → 蹲輕拳（2LP）</code> 是真連防之外，其餘連攜中間都有空隙，<strong>備妥 4 幀站輕拳或無敵昇龍／SA1、SA2 對準空隙反擊</strong>，就能直接拆穿假壓制！</li>
+<li><strong>常見踩雷</strong>：在泰瑞打出「站重拳（<code>+1</code>）」或「綠衝蹲中拳（<code>+3</code>）」的正幀狀態下無腦亂按 4 幀輕拳硬撞，結果被他用幀數陷阱（Frame Trap）打成截擊（Counter Hit）吃全套；另外擋住單發<strong>站中拳（5MP，<code>-3</code>）</strong>時也切忌反射搶 4 幀輕拳，若對手派生目標連段<strong>能量驅動（<code>5MP ~ 5HP</code>）</strong>，兩段間空隙極窄會直接吃第 2 段截擊。分清楚哪些是正幀（5HP、圓波、綠衝拳腳）、哪些是負幀，防守就會非常輕鬆。</li>
 </ul>
-</li>
-<li><strong>中距離立回反制：「垂直跳／前跳／後撤步」與「走步防禦」</strong>：
+<h3>版本變化／S4 近期平衡調整對策重點</h3>
 <ul>
-<li><strong>遠距離垂直跳與前跳破循環</strong>：雙膝壓全體硬直長達 <strong>42 幀</strong>，在遠距離多放<strong>垂直跳</strong>幾乎零風險且能順便抓對手綠衝推進（若對手改用念力粉碎擊對空，反而代表你更容易走步前壓或綠衝）。若對手習慣防住一記雙膝壓後立刻「連續踢第二記」，防住第一記後可直接<strong>前跳</strong>讓第二記從腳下滑過揮空；就算對方反應過來用 <code>2LP</code> 截空，空中挨打傷害極低且完全無法觸發地雷循環，期望值對防守方極為有利。</li>
-<li><strong>後撤步（<code>44</code>）抓揮空與蓄力判斷</strong>：中距離對峙時穿插<strong>後撤步</strong>也能讓直線突進的雙膝壓在眼前揮空，落地後立刻用 <code>5HP</code> 等重攻擊打出懲罰反擊。但須注意：<strong>當拜森蹲下保持蓄力時，垂直跳容易被對空擊落</strong>，此時改以<strong>走步防禦（走一步蹲防）</strong>壓縮踢距或後撤步拉扯更穩。</li>
-<li><strong>中距離忍住少亂伸 <code>2MK</code></strong>：平時習慣的中距離蹲中腳（<code>2MK</code>）牽制極易直接撞上 13 幀雙膝壓吃康，對戰拜森時應刻意克制隨意伸 <code>2MK</code>，改用發生較快的 6～7 幀中／重攻擊截擊，或透過走步防禦逼他打近吃確反或改揮 <code>5HP</code>。</li>
-</ul>
-</li>
-</ul>
-<h3>各角色確反輕／中雙膝壓（<code>-5</code>）實用招式參考</h3>
-<ul>
-<li><strong>隆（Ryu）／肯（Ken）／豪鬼（Akuma）</strong>：用射程較長的 <strong>5 幀站輕腳（<code>5LK</code>）</strong> 確反，取消接輕／中必殺技或 OD 必殺技直接推倒（隆可用 <code>5LK / 2LP → 綠衝 5MP → 4HP → 中旋風腳</code> 全力推入角落）。</li>
-<li><strong>春麗（Chun-Li）／瑪麗莎（Marisa）</strong>：站輕腳或輕攻擊確反距離夠長，若單發難接必殺技，可在有氣時直接取消超必殺技（SA）帶走並取得擊倒壓制；注意兩者對部分小技 3 刻後的先端弱雙膝較易摸空，切忌盲目按短招。</li>
-<li><strong>凱爾（Guile）</strong>：近中距離防住 <code>-5</code> 可直接用 <strong>5 幀重空翻腳刀（Flash Kick）</strong> 確反擊飛，或以站輕腳接音速爆擊。</li>
-<li><strong>桑吉爾夫（Zangief）</strong>：<strong>5 幀輕螺旋打樁機（SPD）</strong> 抓取距離極遠，拜森只要稍微沒踢在最尖端，防住 <code>-5</code> 轉一圈就能直接把他吸進指令投（注意 OD 版 SPD 抓取距離反而比輕版短）。</li>
-<li><strong>艾德（Ed）</strong>：經典操作擁有長距離的 <strong>5 幀蹲輕腳（<code>2LK</code>）</strong>，防住雙膝壓後可穩定確反接重念力迅擊拳；<strong>現代操作</strong>因缺少 <code>2LK</code>，確反距離會明顯變短，多數小技連攜後需改用中攻擊壓回或抓空隙插動。</li>
-<li><strong>泰瑞（Terry）／傑米（Jamie）／拉希德（Rashid）</strong>：泰瑞可用 <code>5LK（PC）→ OD Power Charge</code> 或綠衝 <code>2HP</code> 打高傷推版；傑米用射程長的輕攻擊取消螺旋腳／箭步擊倒；拉希德站輕腳為 4 幀但距離較短，宜依距離改用站輕拳（<code>5LP</code>）或確認後接必殺技。</li>
-<li><strong>JP</strong>：對上拜森時不必硬開空間門（裂縫極易被雙膝壓與突進破解），可先用 <code>5LP</code> 確反雙膝壓接綠衝 <code>2HP</code> 全力將拜森推入版邊，中距離則善用 <code>5HP</code>、7 幀 <code>2HP</code> 截殺 13 幀雙膝壓並控制空間。</li>
-<li><strong>現代操作手短角色留意</strong>：<strong>A.K.I.（現代無 <code>2LK</code>）、現代艾德、現代 JP、現代達爾西姆與現代泰瑞</strong>在面對拜森以輕攻擊 3 刻或 <code>2MK</code> 先端推開後接弱雙膝壓時，常會因射程不足完全摸不到確反，切忌習慣性按輕攻擊揮空，應優先以「非連防插 DI／垂直跳」或「9 幀內中攻擊壓制」反制。</li>
+<li><strong>OD 快速燃燒（214PP）被防轉為安全（S4 調整，建議以訓練模式實測確認）</strong>：舊版快速燃燒無論輕版或 OD 版被防皆為 <code>-5</code>，但 S4 調整後 <strong>OD 快速燃燒被防改為安全的 <code>-3</code></strong>，且版中央命中的擊飛距離縮短、泰瑞前墊步就能直接展開打投或誘投二擇；對戰時防住 OD 版千萬別再當作 <code>-5</code> 硬出輕拳確反，僅<strong>輕快速燃燒（214LP）</strong>仍可穩定確反 <code>-5</code>。</li>
+<li><strong>站中拳（5MP）揮空與重招失誤罰則提高（S4 調整，建議以訓練模式實測確認）</strong>：站中拳受創判定向前延伸、部分重招與大招揮空後的被反擊風險增加，中距離可多利用長手拳腳誘導對手揮空並打懲罰反擊。</li>
+<li><strong>圓波壓制與能量灌籃判定微調（S4 調整，建議以訓練模式實測確認）</strong>：圓波（236HP）被防後依舊強勢且會限縮防守方後退拉開的空間，擋住圓波後務必維持蹲防留意下段；而能量灌籃（<code>5MP ~ 5HK ~ HK</code>）的 Clean Hit 時機放寬且擊倒起身統一，中招後更要習慣以「後受身」破壞對方的預設壓起身節奏。</li>
 </ul>
 <hr />
-<h2>二、空中魔影：邪影飛昇、頭壓與逆轉魔的防空對策</h2>
-<h3>情境：拜森突然飛上天，完全不知道要對空還是擋正面、背面</h3>
+<h2>二、最危險的招：燃燒指節（Burning Knuckle，214P）完全破解</h2>
+<h3>情境：泰瑞在中遠距離隨時準備用「燃燒指節」飛撲過來</h3>
 <ul>
-<li><strong>等他空中變招再對空，千萬別看到起跳就秒轉昇龍</strong>：拜森使出<strong>邪影飛昇（<code>[2]8K</code>）</strong>升空的前半段<strong>完全沒有任何攻擊判定</strong>，要等到第 18 幀起（OD 版第 16 幀起）主動按腳才會出<strong>頭壓（<code>Head Press</code>）</strong>、按拳才會出<strong>逆轉魔（<code>Devil Reverse</code>）</strong>，且能在空中大幅改變落點。你若一看到他跳就反射性輸入昇龍拳，他只要在空中拉後煞車或延遲派生，你的昇龍就會揮空並吃一整套懲罰反擊！</li>
-<li><strong>改用「快速空對空（強制倒地）」或「看清派生再按蹲重拳」</strong>：
-<ul>
-<li>版本調整後，<strong>邪影飛昇</strong>與<strong>逆轉魔</strong>的受擊框（Hurtbox）已經放大，且正面一般版逆轉魔的水平飄移速度減慢。看到他起跳翻滾時，直接<strong>原地垂直跳或後跳按下快速跳攻擊（如跳輕拳、跳輕腳、跳中拳）</strong>空對空攔截，只要在空中擊中他就會造成<strong>強制倒地（Forced Knockdown）</strong>，落地立刻反過來壓拜森起身！（部分向上判定優異的招式如泰瑞跳輕腳、DJ 後重腳 <code>4HK</code> 或 JP 地刺在對應時機也很有效。）</li>
-<li>若他直接用<strong>頭壓（發生 15 幀）</strong>踩向你頭頂，也可冷靜等他下墜時用對空普通技（如 <code>2HP</code>／<code>5HK</code>）踢落，或往後走一步讓他踩空——<strong>強／一般頭壓揮空落地硬直高達 26 幀</strong>，即便你提早按出的通常技揮空了也常能比他先恢復行動，看準他落在你身前誘對空時，直接按 <strong>DI</strong> 或綠衝重攻擊就能打滿大確反！</li>
-<li>不過這類空中變軌技本身單發回報不高，<strong>血量領先時甚至可直接穩防就好，千萬別硬拼高風險昇龍對空</strong>。</li>
+<li><strong>怎麼做</strong>：</li>
+<li><strong>站位與微走步守則</strong>：不要傻傻站在最遠尖端距離當靶子！盡量維持在「他飛過來會變成深防確反」的中近距離，或是看到他準備突進時<strong>往前微走半步再蹲防</strong>，把原本讓他有利的尖端距離強制變成深防（<code>-5</code>～<code>-8</code>）！</li>
+<li><strong>防住後的黃金秒判——看「畫面有沒有震動」</strong>：<ul>
+<li><strong>畫面有震動</strong>（發生在踢到最遠尖端，中版持續 9 幀、重／OD 版持續 14 幀）：代表泰瑞達成了壓持續正幀（約 <strong><code>+1</code>～<code>+5</code> 有利</strong>），<strong>千萬別伸手搶招</strong>，乖乖防禦或看準後續按撥擋。</li>
+<li><strong>畫面沒有震動</strong>（近中距離防禦）：代表<strong>防守方有利（泰瑞 <code>-1</code>～<code>-8</code>）</strong>！</li>
+<li><strong>貼身深防（中版 <code>-6</code>、重／OD 版 <code>-8</code>）</strong>：立刻出 <strong>6 幀中攻擊或 4 幀輕攻擊連段</strong>打確定反擊！</li>
+<li><strong>中距離淺防（沒震動，約 <code>-1</code>～<code>-4</code>）</strong>：立刻按 <strong>4 幀輕攻擊或往前微走摔他</strong>搶回進攻權！</li>
 </ul>
 </li>
-<li><strong>看不清正背面就按「動力撥擋（Drive Parry）」</strong>：動力撥擋不分左右方向，無論他的逆轉魔或翻空碎頭臂飛到正面還是繞背都能自動擋下；若抓準接觸瞬間按出<strong>完美撥擋（Perfect Parry）</strong>，更能直接反打一套。</li>
-<li><strong>防住後的回合判斷（且防住時切勿按 DI）</strong>：注意<strong>逆轉魔（一般版被防 <code>+2～+8</code>、OD 版 <code>+4</code>）</strong>與 <strong>OD 頭壓（被防 <code>+5～+7</code>）</strong>防住後<strong>全部是拜森有利</strong>，且頭壓踩中防禦後還會彈起接派生！因此<strong>已經防住頭壓或逆轉魔時絕對不可按 DI</strong>，沒有按出完美撥擋的話，落地後請乖乖繼續防禦，別搶按拳腳。</li>
-</ul>
-<hr />
-<h2>三、念力粉碎擊（<code>Psycho Crusher Attack</code>）穿波與確反</h2>
-<ul>
-<li><strong>一般版（輕／中／重）防住必死，直接打最大確反</strong>：只要你身上<strong>沒有掛念力地雷</strong>，拜森的一般版念力粉碎擊被防分別為 <strong>輕版 <code>-20</code>、中版 <code>-20</code>、重版 <code>-23</code></strong>——防住後你有超過 20 幀的時間可以走上去打最痛的重攻擊起手連段！</li>
-<li><strong>「前走就絕對出不了穿波」＋ OD 版距離與確反陷阱</strong>：
-<ul>
-<li><strong>蓄力破綻讀心</strong>：念力粉碎擊（<code>[4]6P</code>）與 SA2 都是<strong>後蓄力（<code>4</code> 方向）</strong>指令，只要看見拜森正在往前走路推進，他就<strong>絕對沒有蓄力</strong>，此時發波牽制非常安全；只有當他站定不動或蹲下後拉（尤其被關在角落且手握 2 格以上動力或你身上有地雷時），才要<strong>避免在中遠距離隨便發波</strong>，改用空揮輕拳假動作或垂直跳引誘他誤撞。</li>
-<li><strong>發波距離與無敵生效時間</strong>：OD 念力粉碎擊（<code>[4]6PP</code>）雖然在<strong>第 13～31 幀具備完全飛行道具無敵</strong>，但本身發生為 16 幀、無敵第 13 幀才啟動，因此拜森通常只能在 <strong>3/4 螢幕外</strong>靠反應穿波；中近距離若發快速重波反而能在他無敵生效前把人打下來，或遠距發慢波後立刻停手防禦（穿破近距離火球撞過來時亦可嘗試狙擊完美撥擋）。</li>
-<li><strong>防住 OD 版（<code>-3</code>）別原地亂按普通投</strong>：平時 OD 念力粉碎擊被防為 <strong><code>-3</code> 幀（安全，不可確反）</strong>，但拜森落地慣性會向後拉開一段距離，多數角色（如隆、肯）若以為有利就<strong>原地直接按普通投或短輕拳，極易揮空反吃重創</strong>！防住後應先稍微往前走一步再壓制，或改用長距離中攻擊穩穩拿回回合。</li>
+<li><strong>事前預防與完美撥擋（Perfect Parry）</strong>：<ul>
+<li><strong>重燃燒指節（214HP）</strong>發生長達 <strong>23 幀</strong>，起手時泰瑞會先將<strong>雙手高舉蓄力</strong>再往前衝，在中遠距離看到這個明顯前兆，可直接按<strong>動力衝擊（DI）</strong>、<strong>無敵技</strong>或直接抓<strong>完美撥擋</strong>。</li>
+<li>若泰瑞習慣在遠距離發完能量波後立刻跟進燃燒指節，在安全距離外可放<strong>垂直跳</strong>等他從腳下衝過去揮空（收招硬直 17～20 幀），落地就能打滿一整套懲罰反擊；但在不確定對手要出燃燒指節還是強崩裂噴射的「疑慮距離」，<strong>使用「後撤步（44）」會比垂直跳更安全</strong>——後撤步既能退開讓中燃燒指節揮空，又不會在空中被斜上方判定極大的<strong>強崩裂噴射（214HK）</strong>捲入打康，落地還有充分時間差返確認。</li>
+<li>立回中若已掌握對手突進節奏，也可在他的突進路線上預置長手站立拳腳或前揮型牽制技（如隆的波掌擊）截擊他往前衝刺的受創判定框。</li>
 </ul>
 </li>
 </ul>
 <hr />
-<h2>四、身上被貼「念力地雷（炸彈）」怎麼辦？（關鍵保命守則）</h2>
-<h3>情境：被拜森的鞭拳連段（<code>214P</code>）打中，身上掛了一顆發紫光的念力地雷</h3>
-<ul>
-<li><strong>最高原則：先別被心態嚇垮，但引爆招式被防皆為拜森大有利！</strong>
-<ul>
-<li><strong>心態減壓（關鍵）</strong>：念力地雷本身持續約 5 秒（300 幀），無論自然倒數結束或單純被引爆，爆炸本體只多出約 <strong>500～600 點傷害</strong>（防禦則是大量削動力量表）。真正讓你半條血蒸發的，是因為害怕地雷而起身盲目搶招或亂凹，被打出懲罰反擊連段！所以身上有地雷時反而要更冷靜，寧願穩穩防禦、交 D 反或偶爾吃一次普通投（被投中反而會直接解除地雷！），也不要驚慌亂按。</li>
-<li><strong>引爆幀數陷阱</strong>：掛著地雷時，一旦防住他的<strong>輕／中念力粉碎擊（被防 <code>+6</code>）</strong>、<strong>重念力粉碎擊（被防 <code>+5</code>）</strong>、<strong>OD 念力粉碎擊（被防 <code>+10</code>）</strong>、<strong>輕／中／重鞭拳連段（被防 <code>+9</code>）</strong>或<strong>逆轉魔（被防 <code>+22～+28</code>）</strong>，地雷都會立刻引爆並讓他獲得極大的正幀優勢！這時千萬不能像平時一樣防住就按拳腳確反。</li>
-</ul>
-</li>
-<li><strong>依起手與語音分辨「輕地雷 vs 重地雷」，決定受身與拆投節奏</strong>：
-<ul>
-<li><strong>中「輕／中鞭拳連段（<code>214LP／214MP</code>）」</strong>：通常由小技連段起手（外觀相同但起手與距離不同）。在場中擊倒後<strong>距離偏遠，拜森若直接生綠衝 <code>2MP</code> 壓過來常常無法重疊起身瞬間</strong>，起身按 4 幀輕攻擊或無敵 SA1 即可拆穿假壓制；若想拉開距離純防可選<strong>向後受身（Back Rise）</strong>。<strong>但要注意</strong>：若你在被貼身後想用「早拆（延遲解摔）」防禦，<strong>弱版炸彈後用「後方受身＋早拆」會因距離拉開讓對手退得掉、導致早拆揮空被騙</strong>！想用早拆封鎖後退退康（Shimmy）時，必須刻意選用<strong>「原地受身＋早拆」</strong>。</li>
-<li><strong>中「重鞭拳連段（<code>214HP</code>）」</strong>：通常由中／重攻擊或 OD 招式結尾，命中時語音常會喊出代表性台詞（如英文語音 <em>"It's over!"</em>）。場中倒地後他具備真正的壓起身與綠衝打投能力，切忌盲目按後受身或亂凹吃綠衝誘騙；建議視位置選用<strong>原地受身</strong>，在原地以「延遲拆投」、「完美撥擋」或偶爾混入「立即投（專抓對手走步退康，對方得賭 <code>4HK</code> 等重招才打得贏）」應對。若看到他綠衝故意出 <code>5LP</code>／<code>5LK</code> 假動作騙無敵技，起身直接<strong>往後走</strong>就能輕鬆脫離壓制距離。</li>
-</ul>
-</li>
-<li><strong>拆彈兩大神器——「必中動力反攻（Drive Reversal）」與「無敵技／完美撥擋」</strong>：
-<ul>
-<li>當身上有地雷，看到拜森用 <strong><code>5HP</code> 或 <code>2HP</code> 被防後直接取消 <code>214P</code>（鞭拳連段）或 <code>[4]6P</code>（念力粉碎擊）</strong>想強行引爆時，這兩招之間<strong>存在非連續防禦空隙</strong>！只要防住第一下、看見他取消進入引爆動作瞬間，花 2 格動力按 <strong><code>前 + 重拳 + 重腳</code> 發動動力反攻（Drive Reversal）</strong>幾乎是 100% 必中的確定反擊（有頭上或完全無敵昇龍拳／SA 的角色也能直接穿過這段縫隙打落）——只要擊中或撞飛拜森，身上的念力地雷就會<strong>直接消失</strong>！</li>
-<li>若面對他遠距離直接開念力粉碎擊撞過來想引爆地雷，可集中精神狙擊<strong>完美撥擋（Perfect Parry）</strong>，成功後立刻反擊同樣能直接解除地雷危機。</li>
-</ul>
-</li>
-<li><strong>地雷引爆後的「後撤步博弈」與「後跳複合防守」</strong>：
-<ul>
-<li>當拜森用 <code>214P</code> 引爆地雷取得 <strong><code>+9</code> 幀</strong>時，許多玩家微步前壓 <code>2MP</code> 或偷投反而容易抓不準安全打節奏，可偶爾猜一次<strong>後撤步（<code>44</code>）</strong>拉開距離（但須提防對手預讀直接出 10 幀的 <code>4HK</code> 抓後撤步）。</li>
-<li>如果不幸在防禦中被引爆地雷（拜森獲得 <code>+5～+10</code> 有利）或面對他綠衝壓制，當他想走上來玩「打擊 vs 投技」二擇時，可採用<strong>往後跳同時按輕拳或重腳（Jump Back LP/HK）</strong>的複合操作：對手若出投技或延遲打擊，你會直接跳走脫身；對手若最速連防出招，你則會在起跳前自動防禦住！</li>
-</ul>
-</li>
-</ul>
-<hr />
-<h2>五、近身拳腳壓制破解與大破綻招式懲罰</h2>
-<ul>
-<li><strong>破解 <code>+1</code> 正幀雙核心（站重拳 <code>5HP</code> 與邪惡膝擊 <code>4HK</code>）</strong>：
-<ul>
-<li>拜森在一般技中只有<strong>站重拳（<code>5HP</code>，發生 19 幀）</strong>與<strong>邪惡膝擊（<code>4HK</code>，發生 10 幀）</strong>被防是 <strong><code>+1</code> 幀有利</strong>。</li>
-<li><strong>重點觀念</strong>：<code>+1</code> 代表他比你早 1 幀能動，所以他若直接按 <strong>4 幀蹲輕拳（<code>2LP</code>）</strong> 或 <strong>6 幀蹲中拳（<code>2MP</code>）</strong>，你搶按會輸；<strong>但 <code>+1</code> 並不夠他「往前走一步再摔你」</strong>！在非貼身距離擋住 <strong><code>5HP</code></strong> 時，他幾乎沒有能抓亂動的後續招式（<code>2MK/2MP</code> 容易被反擊），最想做的是接 <code>2MK</code> 取消綠衝（且注意 <code>5HP</code> 可以直接取消進超必殺 SA，<strong>千萬別亂用動力衝擊 DI 撞他的站重拳</strong>！），因此<strong>遠距離擋住 <code>5HP</code> 後直接「後跳（Back Jump）」最穩妥安全</strong>，若對方改用前衝偷襲再改以模糊按鍵（Fuzzy）搶點即可。此外，<code>5HP</code> 發生偏慢（19 幀），在立回看到他抬手瞬間按 Parry 很容易抓到<strong>完美撥擋（Just Parry）</strong>（就算按早也只是普通防禦或普通 Parry，接著再接「後跳」就非常安全，只要成功一次就能大幅嚇阻對手亂揮重手；也可在訓練場錄製假人「垂直跳 &gt; 使出 <code>5HP</code>」反覆抓時機）。</li>
-<li><strong>擋住「邪惡膝擊／前膝踢（<code>4HK</code>）」可直接按 D-Reversal 確反</strong>：如果發現對手習慣在防住 <code>4HK</code> 後往前走一步抓投，或是想連按兩次 <code>4HK → 4HK</code>（中間有 9 幀空隙），除了點 <strong>4 幀輕攻擊</strong>戳回去外，只要擋住 <code>4HK</code> 直接按 <strong>D-Reversal（防禦反擊）</strong> 就能打出 Punish Counter 中斷對方攻勢（尤其連點兩次前膝時必中；但須注意「大技擊倒後接的持續壓起身前膝」與「<code>DR 4HK</code>（被防 <code>+5</code>）接 <code>2MP</code>」會防住或打贏搶招，需區分情境）。</li>
-</ul>
-</li>
-<li><strong>破解 <code>5MP</code>（被防 <code>±0</code>）與無連防地面壓制鏈</strong>：
-<ul>
-<li>拜森的<strong>站中拳（<code>5MP</code>，發生 8 幀）</strong>單發被防為 <strong><code>±0</code> 幀</strong>（平幀），且推開距離不在普通投射程內（唯有角落持續壓起身才可能變成 <code>+1～+2</code>）。若他想在防住後強行續壓 <code>5MP</code>（8 幀）或 <code>2MP</code>（6 幀），防住中遠距離 <code>5MP</code> 後直接點出最速 <strong>4 幀輕拳（<code>2LP</code>／<code>5LP</code>）</strong>就能穩定搶回回合！</li>
-<li>拜森的地面壓制多數存在非連續防禦空隙（如小技停頓接中／下段、<code>5MP</code> 後接變招），適時在縫隙交出無敵技或 SA 反制能大幅嚇阻對手亂壓；若面對節奏固定的中下段目標連段<strong>邪影槌（<code>5MP &gt; 5HP</code>，中段被防 <code>-3</code>）</strong>與<strong>邪影矛（<code>2MP &gt; 2HP</code>，下段被防 <code>-3</code>）</strong>，則可先維持蹲防再目視切換站防或狙擊<strong>完美撥擋</strong>。若拜森在貼身用揮空輕腳或綠衝輕拳誘你按鍵，只要<strong>一直往後走</strong>就能消除他的壓迫。</li>
-</ul>
-</li>
-<li><strong>懲罰「無法必殺技取消」的長手牽制技（<code>5HK</code>／<code>5MK</code>）</strong>：拜森的<strong>站重腳（<code>5HK</code>，發生 13 幀、硬直 19 幀）</strong>與<strong>站中腳（<code>5MK</code>，發生 10 幀）</strong>雖然射程長，但<strong>一律無法取消必殺技、綠衝或 DI</strong>！一旦看準他愛在中距離頻繁擺這兩招摸獎，預讀拍出 <strong>Drive Impact（DI）</strong> 就能硬吃踢擊打出 Punish Counter 壁崩，或是退半步等 <code>5HK</code>／<code>2HP</code> 揮空後出重攻擊差合痛擊。</li>
-<li><strong>看清楚這幾招下段與必殺技，防住直接打大確反</strong>：
-<ul>
-<li><strong>蹲中腳（<code>2MK</code>）裸出</strong>：被防 <strong><code>-6</code> 幀</strong>，近距離防住沒有取消綠衝的話，直接用 6 幀以內的招式（如蹲中拳或輕攻擊）確反！</li>
-<li><strong>蹲重拳（<code>2HP</code>）</strong>：被防 <strong><code>-9</code> 幀</strong>，手臂與上半身受傷框前伸明顯，中近距離防住或揮空皆可直接用中重攻擊懲罰。</li>
-<li><strong>蹲重腳（<code>2HK</code>，掃倒／大足）</strong>：被防高達 <strong><code>-12</code> 幀</strong>（版本調整後更易確反），防住後務必用大足或中距離必殺技確反。</li>
-<li><strong>滑踢（<code>3HK</code>，滑鏟）</strong>：被防高達 <strong><code>-15</code> 幀</strong>，當你忙著走步防禦或後拉準備垂直跳時很容易被遠距離高速滑鏟下段偷襲；愛用滑鏟的對手要刻意蹲防等他滑過來，只要不是在最遠距離末端蹭到，擋住後務必用<strong>最大傷害的 Punish Counter 連段懲罰</strong>（切勿只用輕攻擊點一下），否則對手會一直滑個不停。</li>
-<li><strong>未掛地雷時的鞭拳連段（<code>214P</code>）</strong>：輕／中／重版被防為 <strong><code>-14 / -15 / -15</code> 幀</strong>，OD 版被防高達 <strong><code>-25</code> 幀</strong>，防住直接打最大連段。</li>
-</ul>
-</li>
-<li><strong>得勢後進攻鐵則：「全力推入角落＋連續打投二擇／安全跳」</strong>：拜森沒有免費無敵 OD 昇龍也沒有一般飛行道具，被推入版邊時防守相當被動。一旦將他擊倒，別輕易放回立回，勇敢發動生綠衝壓上去<strong>連打兩輪「打擊 vs 投技」二擇</strong>或使用 <strong>42 幀安全跳</strong>壓起身（同時防住除了 SA 以外的搶招與後跳）；在他進入燒盡（Burnout）狀態時，更可以用飛行道具與中距離壓制徹底封死他的反抗空間！</li>
-</ul>
-<hr />
-<h2>確反懲罰速查</h2>
+<h2>三、能量波（Power Wave，236P）與圓波（Round Wave，236HP）對策</h2>
+<p>先搞清楚泰瑞三種氣功（236P）的官方性能差異，才不會被他騙撥擋：</p>
 <div class="tbl"><table>
 <thead>
 <tr>
-<th style="text-align: left;">招式與版本</th>
+<th style="text-align: left;">招式名稱（指令）</th>
+<th style="text-align: center;">發生 / 總長</th>
 <th style="text-align: center;">被防幀數</th>
-<th style="text-align: left;">實戰確反建議</th>
+<th style="text-align: left;">飛行軌跡與實戰破解法</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>雙膝壓（Double Knee Press，236K）</strong></td>
-<td style="text-align: center;"><strong>輕/中 <code>-5</code>／重 <code>-4</code>／OD <code>-15</code></strong></td>
-<td style="text-align: left;">輕/中/重依距離用 4～5 幀輕攻擊確反推版（尖端摸不到改按 9 幀內長中攻擊或 <code>5MK／2MP</code> 空隙插 DI）；<strong>OD 版 <code>-15</code></strong> 直接痛打！</td>
+<td style="text-align: left;"><strong>輕能量波（236LP）</strong></td>
+<td style="text-align: center;">14 幀 / 49 幀</td>
+<td style="text-align: center;"><strong><code>-9</code></strong></td>
+<td style="text-align: left;"><strong>貼地飛行全畫面</strong>。因打點極低，部分角色較高彈道的飛行道具會直接從上方越過而不相殺（對波時小心互穿反吃下盤），具低空判定的突進技或跳躍也可直接越過；近距離擋住有 <code>-9</code> 可確反。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>鞭拳連段（214P，無地雷）</strong></td>
-<td style="text-align: center;"><strong>輕 <code>-14</code>／中重 <code>-15</code>／OD <code>-25</code></strong></td>
-<td style="text-align: left;">大破綻必罰最大連段（<strong>有地雷引爆變 <code>+9</code>／OD <code>-3</code></strong>，別亂按！看見 <code>5HP／2HP</code> 取消時直接 D 反）。</td>
+<td style="text-align: left;"><strong>中能量波（236MP）</strong></td>
+<td style="text-align: center;">16 幀 / 48 幀</td>
+<td style="text-align: center;"><strong><code>-6</code></strong></td>
+<td style="text-align: left;"><strong>飛出中距離後即消失</strong>。泰瑞常在波消失的位置騙你空按撥擋（Parry），趁你收招硬直直接綠衝進來摔你！</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>念力粉碎擊（[4]6P，無地雷）</strong></td>
-<td style="text-align: center;"><strong>輕中 <code>-20</code>／重 <code>-23</code>／OD <code>-3</code></strong></td>
-<td style="text-align: left;">一般版皆為超大破綻必罰；OD 版安全別原地亂投（<strong>有地雷引爆變 <code>+5～+10</code></strong>，改用動力反攻或完美撥擋拆彈）。</td>
+<td style="text-align: left;"><strong>極限技（OD）能量波（236PP）</strong></td>
+<td style="text-align: center;">15 幀 / 43 幀</td>
+<td style="text-align: center;"><strong><code>-2</code></strong></td>
+<td style="text-align: left;">全畫面雙重氣功，泰瑞極常跟著 OD 波後方直接開<strong>生綠衝</strong>強行貼身，看到 OD 波時應優先專注防禦後續打投擇與中下段突襲。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>滑踢（3HK，滑鏟）／蹲重腳（2HK）</strong></td>
-<td style="text-align: center;"><strong><code>-15</code> / <code>-12</code> 幀</strong></td>
-<td style="text-align: left;">蹲防抓滑鏟後務必打最大 Punish Counter 連段；掃倒 <code>-12</code> 必罰。</td>
+<td style="text-align: left;"><strong>圓波（236HP，重版）</strong></td>
+<td style="text-align: center;"><strong>29 幀</strong> / 51 幀</td>
+<td style="text-align: center;"><strong><code>+5</code></strong></td>
+<td style="text-align: left;"><strong>原地掀起大型火柱（不往前飛）</strong>。被防是泰瑞 <strong><code>+5</code> 大幅有利</strong>，擋住後<strong>嚴禁往後退或搶招</strong>（後退會吃後續下段）！</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>對付能量波的正確習慣</strong>：泰瑞的能量波總幀數偏高（48～49 幀），發波其實很容易被對手跳入，中近距離可抓他發波的節奏前跳懲罰。另外不要一看到泰瑞揮手就反射按住撥擋（容易被中能量波釣魚抓投）。多數時候<strong>往前走步＋一般防禦</strong>推進即可；若想按撥擋，請養成「<strong>點按撥擋 → 稍微延遲輸入前前（綠衝）</strong>」的複合習慣：若真的擋到輕波不會觸發綠衝，若遇到中波提早消失，你就會自動發出綠衝直接衝臉反打他！</li>
+<li><strong>圓波（236HP）怎麼破</strong>：圓波雖然被防 <code>+5</code> 很強，但<strong>發生高達 29 幀</strong>非常慢！當泰瑞習慣在「站重拳（5HP）第 1 段」後取消圓波時，兩段中間有明顯空隙：但因站重拳推開距離大、若無腦盲按輕拳很容易打空反被設陷阱懲罰，建議看準圓波固定的 29 幀緩慢節奏按<strong>下段完美撥擋（Perfect Parry）</strong>，或用無敵超必殺技／昇龍直接打斷。特別是在<strong>版邊被重昇龍摔擊倒後</strong>，泰瑞常直接出圓波壓起身，一旦成功抓到完美撥擋就能立刻<strong>後投</strong>把他反丟進角落逆轉局面！</li>
+</ul>
+<hr />
+<h2>四、目標連段、火焰踢、快速燃燒與其他必殺技確反表</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">泰瑞招式（指令）</th>
+<th style="text-align: left;">官方被防與特性</th>
+<th style="text-align: left;">實戰怎麼反制與確反</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>火焰踢（Fire Kick，2MK~2HK）</strong></td>
+<td style="text-align: left;">被防 <strong><code>-16</code></strong>（第 2 段發生 13 幀，可取消必殺技／綠衝）</td>
+<td style="text-align: left;">1. 他不取消直接停手：打 <strong>16 幀內最大重攻擊連段</strong>確反。<br>2. 他取消<strong>崩裂噴射（214K）</strong>、燃燒指節或波動想混過去：立刻用<strong>最速 4 幀「站輕拳」</strong>（勿用蹲輕拳，避免被崩裂噴射空中判定越過）打斷；若看到他改接無空隙的<strong>輕快速燃燒（214LP）</strong>，則立刻切<strong>站防</strong>擋下第 2 段中段並確反 <code>-5</code>！<br>3. 他花 3 格動力取消<strong>綠衝</strong>：此時不要用輕拳搶招（易被 <code>綠衝 &gt; 2LP</code> 打康），看到綠衝閃光可直接用<strong>無敵昇龍或 SA1／SA2</strong> 凹穿他（若他接 2LP 則是真連防，無敵技會在 2LP 後或中間生效，視空隙而定）。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>蹲重拳（2HP）／蹲中腳（2MK）</strong></td>
-<td style="text-align: center;"><strong><code>-9</code> / <code>-6</code> 幀</strong></td>
-<td style="text-align: left;">近中距離擋住沒取消綠衝直接用 6～9 幀中攻擊確反。</td>
+<td style="text-align: left;"><strong>能量驅動（Power Drive，5MP~5HP）</strong></td>
+<td style="text-align: left;">被防 <strong><code>-5</code></strong>（推開距離偏大）</td>
+<td style="text-align: left;">近距離被防為 <strong><code>-5</code></strong>，用手最長的 <strong>4～5 幀輕攻擊</strong>確反；若推開較遠導致短手輕拳摸不到，切忌在負幀範圍外揮空，可改用長距離蹲中腳／站中腳搶佔空間或等他走前再差返。在第一、二段中間可抓完美撥擋，但<strong>千萬別在第一段後按 4 幀輕拳或亂按 DI</strong>（兩段空隙極窄會被打康，且他不按第 2 段來得及反按 DI）。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>頭壓（Head Press）／逆轉魔</strong></td>
-<td style="text-align: center;"><strong>頭壓 <code>-39～-33</code>（OD <code>+5～+7</code>）／逆轉魔 <code>+2～+8</code>（OD <code>+4</code>）</strong></td>
-<td style="text-align: left;">普通頭壓被防或揮空（落地 26 幀）皆大破綻；OD 頭壓與逆轉魔為拜森正幀，按動力撥擋最穩。</td>
+<td style="text-align: left;"><strong>能量投籃（Power Shoot，5MP~5HK）</strong></td>
+<td style="text-align: left;">被防 <strong><code>-14</code></strong></td>
+<td style="text-align: left;">擋住後他無法派生能量灌籃，直接對著 <code>-14</code> 大破綻打中／重攻擊確反。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>站重拳（5HP）／邪惡膝擊（4HK）</strong></td>
-<td style="text-align: center;"><strong><code>+1</code> 幀</strong></td>
-<td style="text-align: left;">拜森僅有的正幀拳腳（<code>5HP</code> 遠距建議後跳或抓 Just Parry；<code>4HK</code> 連點可用動力反攻打斷）。</td>
+<td style="text-align: left;"><strong>快速燃燒（Quick Burn，214LP / OD）</strong></td>
+<td style="text-align: left;">輕版被防 <strong><code>-5</code></strong>／OD 版 S4 調整為 <strong><code>-3</code></strong>（發生 10 幀，<strong>第 2 段下劈為中段</strong>）</td>
+<td style="text-align: left;"><strong>看到第 1 段出拳就立刻切換「站防」</strong>（一直蹲防必吃第 2 段中段）！站防擋下<strong>輕版（214LP）</strong>後，直接用 <strong>4～5 幀輕攻擊連段</strong>確反（不建議用普通投，打連段回報更高）；若為 <strong>OD 版</strong>（S4 調整後被防改為安全的 <code>-3</code>，建議以訓練模式實測確認），擋下後可搶先手但勿貪確反。</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>SA1 / SA2 / SA3</strong></td>
-<td style="text-align: center;"><strong><code>-41</code> / <code>-34</code> / <code>-46</code> 幀</strong></td>
-<td style="text-align: left;">拜森無免費無敵昇龍，騙出 SA 防住或跳過揮空後全部打滿最大連段。</td>
+<td style="text-align: left;"><strong>能量衝鋒（Power Charge，236K）</strong></td>
+<td style="text-align: left;">輕 <strong><code>-9</code></strong>（尖端 <code>-5</code>）｜中 <strong><code>-11</code></strong><br>OD <strong><code>-14</code></strong>｜重 <strong><code>-16</code></strong></td>
+<td style="text-align: left;"><strong>全版本被防皆不安全！</strong> 重版與 OD 版在被防時<strong>無法</strong>取消其他必殺技，從任何距離擋住都能依距離用輕／中／重攻擊直接確反。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>崩裂噴射（Crack Shoot，214K）</strong></td>
+<td style="text-align: left;">輕／中 <strong><code>-3</code></strong>｜OD <strong><code>-2</code></strong><br>重 <strong><code>-1</code></strong>（重版發生 <strong>23 幀</strong>）</td>
+<td style="text-align: left;">1. 看到他高舉雙手躍起出<strong>重版（23 幀）</strong>，來得及按 <strong>DI</strong> 或對空技擊落。<br>2. 一般防禦下雖無確反，但<strong>泰瑞皆為負幀（<code>-1</code>～<code>-3</code>）</strong>，擋住後立刻用 4 幀站輕拳搶回回合。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>穿越搖擺（Passing Sway，5MP~5MK）</strong></td>
+<td style="text-align: left;">被防 <strong><code>-12</code></strong>（<strong>僅命中時</strong>可派生跳躍臂勾 <code>+3</code>／跳躍膝撞 <code>-2</code>）</td>
+<td style="text-align: left;">1. <strong>第一段被你防住</strong>：他無法飛起來派生，直接對著 <strong><code>-12</code></strong> 硬直打大確反！<br>2. <strong>第一段不幸被打中</strong>：他飛起後會形成正面（跳躍臂勾）與繞背（跳躍膝撞）二擇，此時直接<strong>按住動力撥擋（Drive Parry）</strong>就能自動擋下正反兩邊！</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>一般技確反（5HK / 2MK / 2HK）</strong></td>
+<td style="text-align: left;">5HK <strong><code>-4</code></strong>｜2MK <strong><code>-6</code></strong><br>2HK <strong><code>-11</code></strong></td>
+<td style="text-align: left;">貼身擋住站重腳（5HK）有 4 幀確反；蹲中腳（2MK）裸出不取消為 <code>-6</code>；蹲重腳（2HK）掃倒被防 <code>-11</code> 必打大確反（若最遠尖端防住導致自家站重拳揮空，記得改用前傾距離較長的<strong>蹲重拳或長距離中攻擊</strong>抓他伸出的腿部判定框）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>昇龍摔（623P）與超必殺（SA1/2/3）</strong></td>
+<td style="text-align: left;">623P <strong><code>-25</code>～<code>-42</code></strong><br>SA1 <strong><code>-26</code></strong>｜SA2 <strong><code>-27</code></strong>｜SA3 <strong><code>-50</code></strong></td>
+<td style="text-align: left;">擋住後破綻極大，直接打站重拳／蓄力技等最高傷害懲罰反擊連段（防住 SA2 能量噴泉時，若雙重派生沒打中人不會接三重，可安心重攻擊確反）。</td>
 </tr>
 </tbody>
 </table></div>
 <hr />
+<h2>五、角落生存與燒盡（Burnout）危險期對策</h2>
+<ul>
+<li><strong>燒盡（Burnout）時期（最關鍵防線！）</strong>：</li>
+<li>當<strong>你自己陷入燒盡</strong>（防禦硬直全部 <code>+4</code> 幀）時，泰瑞原本負幀的<strong>輕崩裂噴射（214LK，原 <code>-3</code> 變為 <code>+1</code>）</strong>會變成正幀！他會用 <code>蹲中拳（2MP）→ 輕崩裂噴射（214LK）</code> 形成無縫連防一直把你往角落推並穿插投技。</li>
+<li><strong>破解法</strong>：<ol>
+<li>若你的角色擁有<strong>「第 1 幀起對空無敵」的超必殺技</strong>，可在崩裂噴射起跳瞬間看準凹穿；</li>
+<li>若無氣可用，撐過前兩輪連攜、等推開距離讓他的蹲中拳變遠後，趁他想往前微走重設距離的瞬間，立刻用<strong>前走步摔</strong>或<strong>長手 4 幀輕拳</strong>打斷他的循環，千萬不要原地死防到被削死。</li>
+</ol>
+</li>
+<li><strong>倒地受身與版邊起身防禦優先順序</strong>：</li>
+<li><strong>場中受身鐵律（必按後受身）</strong>：在場中被泰瑞<strong>普通前投</strong>或 <strong>Clean Hit 能量灌籃（<code>5MP ~ 5HK ~ HK</code>）</strong>擊倒時，務必養成<strong>壓住後鍵使用「後受身」</strong>的習慣！若選擇原地受身，泰瑞前投後直接綠衝就能完美貼臉壓投；改用後受身拉開身位後，他的綠衝無法直接對齊貼臉，必須額外往前走步才投得到，能直接破壞他預設定好的中距離壓制與延遲陷阱公式。</li>
+<li>泰瑞在版邊前摔後接前墊步（19 幀）為 <strong><code>+3</code> 幀</strong>，可直接形成連投循環（柔道），但因墊步後極為貼身，泰瑞<strong>無法單靠往後走步做自然誘投（Shimmy）</strong>，想躲解摔只能改用後墊步或垂直跳；反之，若泰瑞改以「前走步投」來保留後退誘投選項，走路按投的精準重疊窗口極窄，一旦觀察到他腳步慢半拍，起身直接點 <strong>4 幀輕拳（2LP）</strong>即可強行打斷。而在重昇龍摔收尾後（<code>+42</code> 幀）則擁有<strong>安全跳</strong>與<strong>前墊步重錘拳（6HP 中段）</strong>雙擇。</li>
+<li>在版邊被壓起身時，泰瑞打擊連段（特別是後退誘投 Shimmy 抓你解摔的 <code>蹲中拳 → 重能量衝鋒 → SA3</code>）傷害高達 4500～5500 以上，遠比被摔一下（1200 傷害）痛得多！因此<strong>切忌每波都習慣性按延遲解摔</strong>，應以「防禦打擊＋看中段」為主，偶爾穿插前跳逃脫或直接吃一發普通投來重置局勢。</li>
+<li><strong>循環壓制與假動作應對</strong>：因為泰瑞走速偏慢，防住輕攻擊後往後退常常能讓他的投技揮空；面對他的循環壓制時，防禦到第 2 輪距離通常會拉開到無法繼續循環，這時別發呆，立刻用<strong>步行投或步行輕拳</strong>搶回節奏！另外面對他在壓制中故意假動作晃你時，適度「立即反擊摔」有時比延遲摔更意外有效；若對手總是在輕拳後亂按中攻擊，刻意延遲等待就能誘出對方的揮空並大確反。當泰瑞使出中腳接火焰踢再派生崩裂噴射時，可在落下時用輕拳擊落。</li>
+</ul>
+<h3>各角色對戰泰瑞重點補充</h3>
+<ul>
+<li><strong>路克（Luke）</strong>：維持在中距離（略近於燃燒指節尖端的距離）用站中拳與蹲中拳壓制是路克的優勢區，退太遠反而讓泰瑞好發波與抓尖端突進。</li>
+<li><strong>隆（Ryu）</strong>：防住昇龍摔、非凡之狼（SA1）或能量噴泉（SA2）後直接用站重拳／站重腳打最大懲罰反擊；防住淺防的燃燒指節時，先用站輕拳（4 幀）點一下搶回回合。</li>
+<li><strong>凱爾（Guile）</strong>：別用固定節奏連發音速手刀（容易被泰瑞算準時間用燃燒指節或前跳抓），發一發手刀後觀察泰瑞是否想用輕能量波互抵或突進，準備腳刀對空。</li>
+<li><strong>達爾西姆（Dhalsim）</strong>：看到泰瑞放 OD 能量波想跟著衝過來時，可直接跳起用空中瞬移或飛撲踢越過攔截；防住目標連段第一段時，可看準空隙用強化版瑜伽瞬移脫出。</li>
+<li><strong>桑吉爾夫（Zangief）</strong>：開局別急著硬抓指令投，先用長距離拳腳與站重拳霸體把泰瑞的燃燒指節與崩裂噴射打回去，等他不敢亂飛亂跳、開始乖乖防禦時，再走上去抓螺旋打樁機。</li>
+</ul>
+<hr />
 <h2>實戰情境與流派差異提醒</h2>
 <ol>
-<li><strong>已核對修正的原片數據與設定誤差</strong>：
-<ul>
-<li>部分影片口述「面對維加的蹲中拳（<code>-12</code>）防住記得直接重腳大確反」，經核對官方數據：拜森的<strong>蹲中拳（<code>2MP</code>）被防為 <code>-1</code> 幀（安全）</strong>，真正被防 <strong><code>-12</code> 幀</strong>的是下段<strong>蹲重腳（<code>2HK</code>，掃倒／大足）</strong>（而下段<strong>蹲中腳 <code>2MK</code></strong> 被防為 <strong><code>-6</code> 幀</strong>、<strong>滑踢 <code>3HK</code></strong> 被防為 <strong><code>-15</code> 幀</strong>）。另拜森的<strong>站中拳（<code>5MP</code>）</strong>官方發生為 <strong><code>8</code> 幀</strong>（非部分影片誤稱 7 幀），<strong>OD 雙膝壓（<code>236KK</code>）</strong>官方被防為 <strong><code>-15</code> 幀</strong>（並非與 OD 念力粉碎擊混淆的 <code>-3</code> 幀）。實戰中防住蹲中拳（<code>-1</code>）時輪到你搶回 4 幀輕攻擊回合，但無法直接用重腳確反；防住蹲重腳（<code>-12</code>）、滑踢（<code>-15</code>）或 OD 雙膝壓（<code>-15</code>）時才能用重攻擊大確反。</li>
-<li>關於「將軍是否有對空無敵」之爭議，官方數據已明確定義：拜森沒有無敵昇龍拳，但其蓄力技<strong>念力粉碎擊（<code>[4]6P</code>）</strong>在輕／中／重版第 <strong>6～15 / 21 / 25 幀</strong>（OD 版第 <strong>7～17 幀</strong>）具備「對空中飛行道具與具對空判定之空中打擊無敵」，若太晚發動或無敵幀結束後仍可能與跳攻擊相打；而超必殺技 <strong>SA1（10 幀發生，第 1～11 幀打擊／投無敵）</strong>、<strong>SA2（24 幀發生，第 1～25 幀完全無敵）</strong>、<strong>SA3（10 幀發生，第 1～15 幀完全無敵）</strong>則具備真正的無敵幀。</li>
+<li><strong>防禦燃燒指節（214P）的站位流派選擇</strong>：</li>
+<li>面對愛出燃燒指節的泰瑞，實戰有兩種主流站位策略：<ul>
+<li><strong>近中距離壓迫派</strong>：主動貼近到中距離內，讓泰瑞一旦出燃燒指節就必定深防（<code>-6</code>～<code>-8</code>）吃確反；</li>
+<li><strong>距離外差返派</strong>：完全退開到燃燒指節射程外，引誘泰瑞揮空在面前或垂直跳踩頭打懲罰反擊。可依自身角色的走速與拳腳長度靈活切換，唯一要避開的就是「剛好站在他最遠尖端（畫面震動 <code>+1</code>～<code>+5</code>）」的被動距離。</li>
 </ul>
 </li>
-<li><strong>燒盡（Burnout）狀態下的連防陷阱變化</strong>：
+<li><strong>該不該對中距離燃燒指節與能量波積極抓完美撥擋（Perfect Parry）？</strong></li>
+<li>由於中／重燃燒指節飛行軌跡明顯，確實是練習完美撥擋的好目標；但高段位泰瑞常會故意用「中能量波（半途消失）」或「提早停住的輕／中燃燒指節」來釣你按撥擋，一旦撥擋揮空（收招硬直 33 幀且全程處於懲罰反擊狀態），被泰瑞前衝抓投就是 <strong>2040 傷害＋強制倒地</strong>。建議只在看清重燃燒指節（23 幀）與圓波（29 幀）時才抓完美撥擋，其餘時候以走防與微走步改變距離為主；若已按出撥擋卻發現能量波提早消失，可立刻帶入綠衝前衝搶距離或反壓制。</li>
+<li><strong>訓練模式日常反應練習菜單</strong>：</li>
+<li>實戰面對泰瑞會慌張，多半是因為來不及分辨視覺前兆；建議在訓練模式為假人（2P）錄製以下三組隨機播放練習：
 <ul>
-<li>當你陷入<strong>燒盡（Burnout）</strong>狀態時，防禦所有攻擊都會額外承受 <strong><code>+4</code> 幀防禦硬直</strong>——此時拜森原本被防 <code>-3</code> 的<strong>站輕拳（<code>5LP</code>）</strong>會變成 <strong><code>+1</code></strong>、被防 <code>-2</code> 的<strong>蹲輕拳（<code>2LP</code>）</strong>變成 <strong><code>+2</code></strong>、被防 <code>-1</code> 的<strong>站輕腳（<code>5LK</code>）與蹲中拳（<code>2MP</code>）</strong>變成 <strong><code>+3</code></strong>，連<strong>重雙膝壓（<code>236HK</code>）</strong>被防都會變成 <strong><code>0</code> 幀</strong>！同時雙膝壓在自身燒盡時會造成大量削血，需特別謹慎；無氣或殘血時切忌貿然賭風險極高的 CA。因此在燒盡期間面對拜森壓制時，千萬不可照平時的幀數記憶亂搶 4 幀輕拳，務必保留超必殺槽防身。</li>
-</ul>
-</li>
-<li><strong>S4 近期平衡調整對策重點（建議以訓練模式實測確認）</strong>：
-<ul>
-<li><strong>站重拳（<code>5HP</code>）命中優勢與連段距離延長</strong>（S4 調整，建議以訓練模式實測確認）：S4 更新後拜森 <code>5HP</code> 命中優勢提升（<code>+5</code>）且有效距離變長，中距離普通命中即可直接接出 <code>5LP → 2LP → 必殺技</code>。對戰時在比過去更遠的距離被 <code>5HP</code> 摸到也要預設對手能轉成連段與掛雷，更需要主動以點按 Parry 或後跳反制他的慢速重拳起手。</li>
-<li><strong>念力地雷引爆削條增加與 OD 鞭拳連段場中追打強化</strong>（S4 調整，建議以訓練模式實測確認）：S4 起當拜森用另一發鞭拳連段（<code>214P</code>）或逆轉魔引爆地雷時，爆炸對動力量表的消耗傷害提高；使用 <strong>OD 鞭拳連段（<code>214PP</code>）</strong>引爆時浮空更高且傷害增加，在場中不靠角落就能追打重拳重新埋雷或接 OD 雙膝壓。這代表身上有地雷且動力低於 2.5 格時硬擋引爆極容易直接被打進燒盡，請更果斷使用動力反攻或完美撥擋拆彈！</li>
-<li><strong>OD 邪影飛昇（<code>[2]8KK</code>）空中追蹤加速</strong>（S4 調整，建議以訓練模式實測確認）：拜森花費 2 格動力起跳時的水平追蹤速度加快，靠小幅走路閃開落點的空間變小，看到對手花氣飛昇時，請優先以動力撥擋穩防正背面或提前用快速跳攻擊攔截。</li>
-<li><strong>延續性系統調校對策</strong>：經歷季中調整後，<strong>正面一般版逆轉魔的水平速度較早期版本減慢</strong>、邪影飛昇與逆轉魔受擊判定框放大，且蹲重腳（<code>2HK</code>）更易確反，地面對空與落地懲罰成功機率比早期版本高出許多；另一方面，<strong>SA2 發生已加快至 24 幀</strong>且 SA1 按後輸入可減緩前衝慣性，中遠距離面對他蓄力時仍須留意 SA2 穿波與近距離 SA1 確反 DI。</li>
+<li><strong>中距離突進與波動辨識</strong>：隨機播放「中能量波」、「中／重燃燒指節」、「重崩裂噴射」，練習看見雙手高舉立刻按 DI 或對空、以及在疑慮距離用後撤步（44）拉開反擊。</li>
+<li><strong>火焰踢派生複合拆解</strong>：錄製「<code>蹲中腳 ~ 火焰踢</code>」後隨機接「崩裂噴射」、「輕快速燃燒（214LP）」或「取消綠衝」，練習以 4 幀站輕拳插斷、切站防確反 <code>-5</code> 與見閃光凹無敵技。</li>
+<li><strong>版邊起身與壓圓波對策</strong>：錄製「重昇龍摔收尾 → 壓圓波（236HP）」與「前投 → 前墊步／後退誘投」，練熟對固定 29 幀圓波抓完美撥擋接後投換邊的手感。</li>
 </ul>
 </li>
 </ol>
@@ -226,18 +219,18 @@
 <h2>相關影片實戰手冊</h2>
 <p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
 <ul>
-<li><a class="xref" href="../m/151.html">151 職業傳奇 Dogura 親授將軍對策與逆襲破解指南</a> — 實機拆解無確反弱雙膝壓連攜的「連續防禦 vs 非連防空隙」，以及看準 <code>5MK／2MP</code> 取消拍 DI 與快招插斷重點。</li>
-<li><a class="xref" href="../m/166.html">166 職業選手親授將軍全面制霸與反制大典</a> — Broski 詳解邪影飛昇上升期無判定、強頭壓揮空後大破綻、9 幀內中攻擊鎖死雙膝壓，以及看見 <code>5HP／2HP</code> 取消地雷必中 D 反。</li>
-<li><a class="xref" href="../m/188.html">188 傳奇格鬥五神 Mago 親授將軍終極對策大典</a> — 破除地雷心態誤區、前跳化解連續雙膝壓循環、普通投後受身與 <code>5MP</code>（<code>±0</code>）後 4 幀輕拳搶動原理。</li>
-<li><a class="xref" href="../m/190.html">190 頂尖職業選手 Ryusei 親授將軍勝率翻倍對策</a> — 控場角色防住雙膝壓最大化推版、中距離忍住少伸 <code>2MK</code>、垂直跳／後撤步抓揮空與角落連打兩輪二擇。</li>
-<li><a class="xref" href="../m/209.html">209 一分鐘掌握將軍核心對策</a> — 透過「前走無法後蓄力」識破穿波時機、<code>5HK／5MK</code> 無法取消吃 DI 死穴與鞭拳取消縫隙插無敵技。</li>
-<li><a class="xref" href="../m/1174.html">1174 快打6：拜森無確反雙膝連段整理</a> — 依各角色與經典／現代操作實測 10 種弱雙膝壓推開連攜，避開手短角確反揮空陷阱。</li>
-<li><a class="xref" href="../m/1520.html">1520 破解拜森難題（快打6如何打贏拜森）</a> — 依距離分段處理 OD 念力粉碎擊 13 幀起無敵發動延遲、空對空強制倒地與重地雷語音辨識。</li>
-<li><a class="xref" href="../m/1703.html">1703 シュート與立川親授！對戰拜森必須注意的5個應對方法</a> — 42 幀垂直跳對策、走步防禦、蹲防滑鏟重懲、<code>5HP</code> 後跳／Just Parry 與 <code>4HK</code> D-Reversal 實戰示範。</li>
-<li><a class="xref" href="../m/2083.html">2083 職業選手教你如何應對拜森（美生/將軍）的實戰技巧</a> — 場中吃重炸彈／前投後原地受身的立即投、延遲拆投與起身後走化解綠衝誘騙。</li>
-<li><a class="xref" href="../m/376.html">376 Denesis 老釘：3月改版，將軍玩家打將軍都必須知道的事與各項加強解析</a> — 地雷引爆 <code>+9</code> 幀後撤步與 <code>4HK</code> 博弈、正面逆轉魔減速與 SA2 24 幀調整細節。</li>
-<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a> — S4 站重拳連段延伸、地雷引爆削條增傷、OD 鞭拳浮空與 OD 邪影飛昇追蹤加速總覽。</li>
-</ul><nav class="pager"><a href="c88.html">← C88 泰瑞對策</a><a href="../index.html">返回總覽目錄</a><a href="c90.html">C90 亞思閔（Yasmine）對策 →</a></nav>
+<li><a class="xref" href="../m/200.html">200 泰瑞玩家視角全確反與套路破解速查</a>：泰瑞專精玩家自揭 5HP 推開在投距外、場中前投與能量灌籃後「後受身」破定式，以及版邊走路柔道極窄容錯死穴。</li>
+<li><a class="xref" href="../m/216.html">216 一分鐘掌握泰瑞核心對策</a>：高效率拆解開局微後退誘騙中燃燒指節揮空、疑慮距離改用後撤步防強崩裂噴射，以及站姿通常技迎擊原則。</li>
+<li><a class="xref" href="../m/1628.html">1628 如何在快打旋風6中擊敗特瑞（對策指南）</a>：系統化講解火焰踢取消應對、中波騙撥擋接綠衝反制，以及版邊壓圓波抓完美撥擋後投換邊。</li>
+<li><a class="xref" href="../m/204.html">204 泰瑞全招式確反與自用隆對策指南</a>：實戰示範蹲重腳（2HK）最遠尖端改用蹲重拳確反、5MP~5HP 陷阱空隙，以及弱能量波貼地特性。</li>
+<li><a class="xref" href="../m/2036.html">2036 最新版泰瑞徹底對策：害怕泰瑞的玩家必看！目押連段與各種必殺技、立回對策全解析</a>：說明火焰踢無氣連攜拆法、目標連段被防後的長距離牽制反搶，與燒盡循環脫困時機。</li>
+<li><a class="xref" href="../m/1819.html">1819 【快打6】泰瑞對策與應對打法</a>：示範燃燒指節畫面震動判別、波後緊接突進的後撤步躲法，與中遠距離立回優先順序。</li>
+<li><a class="xref" href="../m/115.html">115 全角色關鍵死穴與速效對策寶典</a>：速查泰瑞三大實戰死穴（預置後撤與垂直跳、火焰踢派生崩裂噴射小拳截擊、震屏有利判別）。</li>
+<li><a class="xref" href="../m/162.html">162 全角色必備確定反擊技徹底解說大典後篇</a>：實機演示中燃燒指節深防與輕版快速燃燒第 2 段站防後的輕攻擊連段確反。</li>
+<li><a class="xref" href="../m/2076.html">2076 快打旋風 6 S4 8 月更新全角色平衡調整詳解</a>：整理 S4 泰瑞站中拳揮空風險、OD 快速燃燒改為安全 -3 與追擊強化等關鍵版本變化。</li>
+<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a>：視覺化補充 S4 站中拳受創框延伸、圓波限縮後退與能量灌籃甜蜜點放寬影響。</li>
+<li><a class="xref" href="../m/053.html">053 EWC 大賽 Leshar 泰瑞對戰 Blaz 隆頂尖對局復盤</a>：頂尖賽事示範如何預置打擊技截擊燃燒指節，並靠即時後撤步脫離泰瑞壓制射程。</li>
+</ul><nav class="pager"><a href="c88.html">← C88 沙加特（Sagat）對策</a><a href="../index.html">返回總覽目錄</a><a href="c90.html">C90 亞思閔（Yasmine）對策 →</a></nav>
     </section>
   </main>
 </div>

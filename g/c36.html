@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>傑米（Jamie）｜快打旋風 6 實戰指南</title>
+<title>JP 攻略｜快打旋風 6 實戰指南</title>
 <link rel="stylesheet" href="../style.css">
 <script>try{var t=localStorage.getItem('sf6-guides-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
@@ -19,205 +19,286 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C36 Jamie（jamie） 攻略</div><header class="ph"><span class="pnum">C36</span><h1>傑米（Jamie）</h1></header><p>這篇是給想玩「傑米（Jamie）」——喜歡靠獨特的「喝酒升級系統（醉意）」越打越強、喝滿四杯後化身全遊戲壓迫力最強的醉拳大師的玩家看的。傑米在 0 杯酒（Lv0）時基礎傷害僅有 90% 且許多招式尚未解鎖，所以他的核心思路很單純：<strong>前期不急著拼命打死人，而是把「把人打倒 → 安全喝一口酒」擺在第一順位</strong>；只要喝到 2 杯、甚至 4 杯，整個角色就會徹底脫胎換骨！</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / 角色攻略（C20–C51）</div><header class="ph"><span class="pnum">C36</span><h1>JP 攻略</h1></header><p>JP 是《快打旋風 6》裡少見的「正統遠距離牽制＋陷阱設置型」角色，靠著暗影飛行道具、地刺與空間門控制全場。這份指南幫剛想碰 JP 的新手建立清楚的牽制與佈陣思路，也替進階玩家整理好空間門壓制、二級超必殺硬開、反牽制與各角色應對的實戰細節。</p>
 <blockquote>
 <p><strong>⚡ 一分鐘懶人包</strong><br />
-1. <strong>喝酒永遠擺第一</strong>：0 杯的傑米僅有 90% 傷害，<strong>1 杯（95%）解鎖目標連段「銳鐘打」與空中「無影腳」</strong>、<strong>2 杯（100%）解鎖穿波神技「爆迴」與中段連段「圓月腳」</strong>、<strong>3 杯（105%）解鎖指令投「點辰」與「酩酊襲」</strong>、<strong>4 杯（110%）全面覺醒（雙掌流醉拳、疾步仙掌與亂醉旋解鎖）</strong>。前期寧可少打一點傷害，也要用能穩定「擊倒後喝一杯」的結尾收招！<br />
-2. <strong>立回核心拳腳</strong>：<strong><code>5HP</code>（5 幀三段掌擊，破 DI 兼自動確認）</strong>、<strong><code>2MP</code>（6 幀，拳頭無受擊框，專攔綠衝）</strong>、<strong><code>5MK</code>（9 幀，起手後縮閃對手 <code>2MK</code>）</strong>、<strong>仙姑肘 <code>4HP</code>（18 幀，後縮閃招兼誘招神技）</strong>，搭配 <strong>無影腳（前跳 <code>214K</code>）</strong> 踢腳底搶先手。<br />
-3. <strong>醉疾步（<code>214P</code>，俗稱推掌）看距離與版本出</strong>：重版（<code>-3</code> 幀）與 OD 版（<code>-1</code> 幀，命中滾地可喝兩杯）被防皆安全，但輕／中版近距被防為 <strong><code>-6</code> 幀</strong>，立回請務必算準尖端距離或確認命中再按。<br />
-4. <strong>安全跳與「點辰（指令投）」二擇</strong>：輕爆迴（<code>236LK</code>）、輕張弓腳（<code>623LK</code>）與角落輕流醉腳擊倒後都能接穩定安全跳；Lv3 解鎖的指令投「點辰（<code>63214K</code>）」發生 8 幀、命中 <strong><code>+8</code> 幀</strong>，可直接目押接 <strong>蹲重拳（<code>2HP</code>，8 幀）</strong> 打高傷連段，搭配 <strong>SA2 絕唱魔身（<code>214214P</code>）</strong> 還能瞬間拉滿 4 杯或直接回復 3 格動力量表！</p>
+1. <strong>核心距離就是「全螢幕」跟「把對手關在角落」</strong>：平常別急著跟人肉搏，站在對手最難受的距離外一步步推進，打倒對手後架空間門<strong>出發（Departure，214P）</strong>就對了。<br />
+2. <strong>飛行道具與地刺看按鍵分距離／段數</strong>：<strong>拐袋魔（236K，暗影飛行道具）</strong>輕＝上段、中＝中段、重＝下段；<strong>戰神（22P，地刺）</strong>輕＝近、中＝半場、重＝全螢幕，混著出才能逼對手猜。<br />
+3. <strong>沒有昇龍，靠「蹲重拳（2HP）」與「史詩（6HK，前重腳）／站重拳（5HP）」對空</strong>：蹲重拳在後期版本失去對空無敵，有意識防跳時改用「史詩（前重腳 6HK，11 幀發生）」對空接動力箭步（綠衝）能打出更高回報。<br />
+4. <strong>角落最強翻盤技是「極限技版失憶（22KK）」＋「二級超必殺（拉夫舒克，214214P）」</strong>：極限技版失憶（1 幀發生）擋下攻擊或投技後能接前重腳與強壓追擊；二級超必殺務必「密着發動」，靠中上下中四段幽靈專治對手的防禦與燒盡狀態。</p>
 </blockquote>
 <hr />
-<h2>一、角色核心：醉意等級（0 → 4 杯）與官方機制重點</h2>
-<p>傑米最特別的地方就是「每回合醉意（Drink Levels）會重置為 0」，所以開局第一件事就是找機會把酒喝上去：</p>
+<h2>一、JP 怎麼玩？定位、優缺點與上手心法</h2>
+<h3>1. 角色定位：不是只會龜在底線的法師</h3>
 <ul>
-<li><strong>各級醉意傷害倍率與解鎖招式（官方數據）</strong>：
+<li><strong>最強的兩個位置</strong>：全螢幕遠距牽制，以及把對手關進角落。一般對戰的目標，就是把自己帶回這兩個最舒服的距離；但對局目標仍須依對手機動性調整——面對嘉米、金伯莉、拉希德等高機動突進角色時，重點不在硬龜底線，而是穩住中距離牽制與對空；面對桑吉爾夫、瑪莉莎等慢速角色，則應盡量維持在對手攻擊範圍外拉扯。</li>
+<li><strong>中距離不用硬縮在底線，也別一直「用走的」湊距離</strong>：JP 的普通技有「分離判定」（手杖或法術判定伸出去、本體受擊框不會跟著往前送），中距離也能乾淨壓過對手的戳擊。中遠距離常用<strong>「站重拳（5HP）→ 輕拐袋魔（236LK）」</strong>試探——被防時推開距離極大相當安全，命中則可順勢擊倒並安全架設空間門推進。但因為 JP 走路速度慢，中距離切忌一直硬用走的去湊 <code>5HP</code> 距離，只要剛好在射程內再按即可；打不開局面時也別害怕<strong>偶爾裸生綠衝</strong>突進（JP 生綠衝點站輕拳的慣性滑行距離意外優秀，接點摔或壓制能有效彌補中距離做事太少的問題）。</li>
+<li><strong>實戰優先順序與觀察順序</strong>：<strong>牽制 → 站位 → 傳送 → 設置</strong>，花式連段只是加分項。對戰時建議先以「進攻為主」，優先觀察對手的防守習慣（愛不愛解摔、愛不愛按 Parry、會不會後起身）再針對破防；進攻中亦可穿插 <strong>Reset（故意中斷連段再擇）</strong> 與假動作騙高回報（同時也要小心高分段對手的 Reset 陷阱）。防守則保持保守，偶爾用「失憶（22K/22KK，當身技）」偷回回合。</li>
+<li><strong>新手上大師前的心態（先穩射擊、不急著硬衝）</strong>：在打上大師（特別是鑽石以下）前，切忌一開始就硬學高階玩家用綠衝或複雜設置近身搶攻，否則反而容易吃虧。只要先貫徹「對手靠近就逃開或打飛 → 逼到角落後無限遠距射擊」，勝率就會非常高；等射擊戰真的打不通，再慢慢把進階設置加進來即可（也要有心理準備，JP 的遠距牽制玩法在實戰中容易讓對手煩躁）。</li>
+</ul>
+<h3>2. 上手常見踩雷與選角提醒</h3>
 <ul>
-<li><strong>Lv0（0 杯，90% 傷害）</strong>：起步期，僅有基礎拳腳、流醉拳／流醉腳（<code>236P</code>）、醉疾步（<code>214P</code>）與張弓腳（<code>623K</code>）。專心抓破綻打倒後靠 <strong>流醉腳派生喝酒</strong> 或 <strong>安全擊倒後魔身（<code>22P</code>）</strong> 升級。面對蓋爾、隆、JP 等強力飛道角時，就算得花動力量表（例如 <code>2MK → 取消綠衝 → 2HP → OD 醉疾步</code>），也值得優先衝上 Lv1～Lv2 來突破彈幕。</li>
-<li><strong>Lv1（1 杯，95% 傷害）</strong>：解鎖輕攻擊目標連段 <strong>銳鐘打（<code>5LP &gt; 5LK &gt; 5MP</code>）</strong> 與前跳急降下踢 <strong>無影腳（<code>j.214K</code>）</strong>，近身搶招確認與空中進攻能力大幅提升。</li>
-<li><strong>Lv2（2 杯，100% 傷害）</strong>：回歸標準 100% 火力，解鎖穿波與高傷收尾神技 <strong>爆迴（<code>236K</code>）</strong> 以及中段飲酒連段 <strong>圓月腳（<code>6MK &gt; MK &gt; P</code>）</strong>，此時傑米已具備完整立回戰力。</li>
-<li><strong>Lv3（3 杯，105% 傷害）</strong>：解鎖發生 8 幀的強力指令投 <strong>點辰（<code>63214K</code>）</strong> 與重攻擊目標連段 <strong>酩酊襲（<code>4HP &gt; HP &gt; HK</code>）</strong>，防禦傑米的對手將面臨極大破防壓力。</li>
-<li><strong>Lv4（4 杯，110% 傷害）</strong>：完全體覺醒！流醉拳第 1 段強化為雙掌連擊（被防由 <code>-6</code> 變為 <code>-3</code> 幀安全），解鎖醉疾步追加 <strong>疾步仙掌（<code>214P~6P</code>）</strong> 與前重腳派生 <strong>亂醉旋（<code>6HK &gt; 4HK &gt; P</code>）</strong>，且此時所有飲酒動作都會改為大幅回復動力量表！</li>
+<li><strong>別過度依賴無腦放波</strong>：JP 走路慢、近身普通技不像傳統道服角色那麼全能，需要比較長的暖身時間培養距離感。中距離亂放暗影飛行道具（總長 50 幀），很容易被對手動力箭步（綠衝）直接穿過（包含極限技版）反打一套；控場時也要多準備不同套路，在對手猶豫停下時架空間門，別一直重複同一種彈幕或輕拳。</li>
+<li><strong>現代 vs 經典怎麼選</strong>：新手可以先從練習必殺技出招開始；但現代 JP 缺乏一鍵無敵對空，且雖在改版後補回蹲中拳與輕／重風神，仍少了部分關鍵牽制與派生變化，加上核心二級超必殺（SA2）若不懂運用容易白放，整體上限低於經典模式。只要基本連段能穩定按出來，強烈建議直接玩<strong>經典 JP</strong>。</li>
+</ul>
+<hr />
+<h2>二、空間門與傳送門（出發 Departure）：JP 的真正核心</h2>
+<p>只要把空間門<strong>出發（Departure，214P）</strong>架好，JP 就能從中立位置安全逼近，甚至掌控整場節奏——對手不想被壓，就只能被迫交出空間。</p>
+<h3>1. 什麼時候該架空間門？</h3>
+<ul>
+<li><strong>擊倒對手後必架</strong>：任何擊倒（特別是角落用站重拳或風神打飛後）都能接空間門壓起身（動作總長 50 幀，第 150 幀自動爆出地刺）。對手一動就會被門打中；就算死防，動力量表也會一直被磨掉。</li>
+<li><strong>壓制循環與距離控場細節</strong>：空間門壓制後可以動力箭步前衝抓投 → 投完繼續架門，直到對手真的貼到你臉上為止。若用<strong>重風神（236HP）</strong>把對手吹飛後距離極遠，想架<strong>中空間門（214MP）</strong>控場可先往前走一小步再放，而門架好後<strong>多數時候「原地不動」反而最強</strong>——只要不主動往前走進對方的生綠衝射程，對手的跳入也往往夠不到，能讓對手進退兩難卡在空間門與 JP 之間。進階一點，命中後接連段再抓投，稍微往前走一點再出站重拳（5HP），也能接回這個壓制循環。</li>
+<li><strong>門放在場上能幹嘛（延遲引爆與三種推進節奏）</strong>：門在場時壓制壓力超大，遠距離開出空間門後通常可先<strong>稍微等對手一下</strong>不要急著出招，觀察對方是否想延遲跳或穿門反擊；由於對手看到門常會「延遲前跳」來躲自動爆破，此時最速手動引爆容易揮空，改用<strong>「延遲手動引爆」</strong>或<strong>「延遲前跳配合引爆」</strong>能抓到想躲爆破的對手（除盧克、韓蛛俐等極快綠衝角色外，多數角色此時來不及生綠衝穿透）。跟著空間門推進主要有三種節奏：① 慢慢前走配合爆炸打摔擇或中下段（免花 3 格氣取消綠衝就能製造同等壓力）；② 架門後直接開綠衝趁對手不敢動強壓；③ 等門引爆瞬間綠衝接中下段，讓對手幾乎無從反抗。若對手一直後退避戰，JP 就穩定往前走佔領空間，照樣能一步步把人逼進角落。想主動觸發則可輸入<strong>出發-暗影（214P~214HP，總長 40 幀）</strong>手動引爆接幀數陷阱或站重腳（5HK，被防 +2）；想引出對手的昇龍拳或延遲解摔，就用<strong>出發-窗口（214P~214LP/MP，瞬移）</strong>騙招。不過只要靠遠距離砲台就能穩穩壓贏時不必急著亂飛，只有當對手很會用撥擋（Parry）接設置雷射或完全不敢動時，才<strong>瞬移過去直接抓摔（Punish Counter 可扣約 2,000 血並削 1 格動力量表）</strong>，或把設置放在對手頭頂再瞬移打極難防的「逆向」。至於動力量表則建議優先拿來放 <strong>OD 設置（214PP）</strong>拖住想近身的對手，被逼近就後跳拉距離再設置。</li>
+<li><strong>版邊前摔後的壓制變化</strong>：JP 走路速度慢、微調不易且無資源退康（Shimmy）傷害普通，但連段後可接 OD 空間門設置繼續起身壓制，後續期待值極高。版邊前摔<strong>雪崩（LPK）</strong>後接「前步 → 摔」即可形成簡易連投循環（柔道），或前衝後立刻後撤步退康（可用 <strong><code>5MK → 5LK → 6HK</code></strong> 打出版本調整後的版邊頂尖火力）；因為前摔後對手無法跳走，也能直接出<strong>動力衝擊（刺劍，HPK）</strong>壓制，或用遠距指令投<strong>擁抱（214K）</strong>與動力衝擊構成二擇。此外還可用「中拐袋魔（236MK，中段）與重拐袋魔（236HK，下段）」打極難看清的中下二擇（版邊前摔後疊加弱／中拐袋魔持續壓起身被防 <code>+1</code> 時接雙輕拳固守，一旦確認命中，調整後可直接接 <strong><code>6HK</code></strong> 大幅增傷約 600～800 點），或改打<strong>重風神（236HP）</strong>配合前跳重攻擊形成 <strong>+42 幀安全跳</strong>。</li>
+<li><strong>設置爆炸瞬間的視覺干擾與前跳 <code>j.LK</code> 正逆擇</strong>：用風神（Stribog，236P）吹飛對手後架設空間門，在設置快自動爆炸（約 2.5 秒／150 幀）時往前走，並配合爆炸瞬間開「動力箭步＋斷頭台（6MK 中段）」，畫面被設置干擾極難防禦（極限技版設置同樣適用）。此外，在設置空間門後直接前跳出 <strong><code>跳輕腳（j.LK）</code></strong> 也是極難分辨正逆向的進攻（連高階選手都常看錯），打中可接 <code>2LP</code> 連段或直接投。</li>
+<li><strong>近身被壓怎麼重開機</strong>：被貼身時用「蹲輕拳（2LP，4 幀）或站輕拳（5LP，6 幀）」截擊把人打退，拉開距離後立刻補架空間門，重新拿回主導權。</li>
+</ul>
+<h3>2. 安全性與破綻提醒</h3>
+<ul>
+<li><strong>啟動需要時間</strong>：<strong>極限技版出發（OD Departure，214PP）</strong>動作總長僅 <strong>40 幀</strong>（比一般版 50 幀快 10 幀），且第 <strong>110 幀與 140 幀</strong>分兩次爆炸；如果出招失誤導致距離拉開，空間門會變得不安全（近距離時反而比較不會被懲罰）。</li>
+<li><strong>命中輕拐袋魔或戰神（地刺）後接門</strong>：對手跳躍或遠距被擊倒時尤其適合接空間門做壓制；投技之後或戰神（22P）命中後接空間門／戰神，也能做幀數陷阱或誘出昇龍（站重攻擊被防時接空間門，對手亂動就會受傷，但要注意遠距離把人打僵直時若打在防禦狀態可能會吃對手重確反）。</li>
+<li><strong>完美撥擋後的取捨</strong>：完美撥擋後若能接懲罰反擊，用掃倒（蹲重腳 2HK，懲罰反擊為強制倒地）接空間門足以持續壓制。</li>
+<li><strong>注意對手預判昇龍</strong>：如果對手預判你要設置而直接凹無敵技，停手防禦抓到破綻後，JP 可以用站重拳懲罰反擊（+25 幀）打出極高傷害。</li>
+<li><strong>極限技版空間門的威力</strong>：放完極限技版空間門後優勢很大，能接中／重拐袋魔（高低段）繼續壓；門展開時任何一擊都可能帶出高傷連段或投技，沒有空間門時 JP 的連段選擇與傷害會明顯掉一截。</li>
+</ul>
+<h3>3. 投技後能不能架門？（前後摔差異與對手風險）</h3>
+<p>場中投完是否能架空間門，必須區分「前摔」與「後摔」，並視對手手上的資源決定：</p>
+<ul>
+<li><strong>前摔後的選擇</strong>：氣量足夠時請架 <strong>OD 空間門（214PP）</strong>，<strong>切勿在場中前摔後隨意丟普通空間門</strong>（50 幀總長容易直接吃對手生綠衝確反）；氣不夠開 OD 時可改放中戰神（<code>22MP</code>）壓持續或先穩守等對手綠衝反擊（但須留意高手可能對戰神使用完美撥擋）。</li>
+<li><strong>後摔後的選擇</strong>：雖然後摔接重空間門（<code>214HP</code>）最常見，但遇到綠衝極快的對手容易來不及防禦；<strong>改接「中空間門（214MP）」反而更穩</strong>，即使對手強行突進或前壓破局，中空間門仍會留在對手身後（重門會直接失效消失），讓 JP 保留後續轉打摔擇、中下段、瞬移甚至抓對方前跳逃脫帶入 SA1／SA3 的反打空間。</li>
+<li><strong>場中投完架門的角色風險</strong>：
+<ul>
+<li><strong>有風險（會被懲罰）</strong>：隆、盧克有快速的一級超必殺（SA1）可以直接遠距懲罰；韓蛛俐、維加（貝卡）、迪傑能用高速動力箭步切進來打你。</li>
+<li><strong>相對安全</strong>：桑吉爾夫、瑪濃，以及沒有一級超必殺量表的蓋爾。</li>
 </ul>
 </li>
-<li><strong>喝酒回復動力量表與前後摔差異</strong>：
+</ul>
+<h3>4. 空間門位置與雙傳送門用法</h3>
 <ul>
-<li>傑米的所有飲酒派生（包含幻醉舞、圓月腳、流醉腳第 3 段）在 Lv3 以下都會同時<strong>回復 2,500～5,000（0.25～0.5 格）動力量表</strong>，若已達 Lv4 則每次飲酒派生可<strong>回復高達 10,000（整整 1 格）動力量表</strong>（原地 <code>22P</code> 魔身於 Lv4 則回復 5,000 動力）。</li>
-<li>注意只有<strong>前摔「背剪手（<code>LPK</code>）」</strong>按住按鍵才能取消喝酒，<strong>後摔「轉輪衝（<code>4LPK</code>）」</strong>無法取消喝酒——不過後摔拉開的距離遠得多，在場中後摔完直接輸入 <code>22P</code> 魔身喝酒反而更安全；前摔取消喝酒（約 <code>+7</code> 幀有利）在場中會損失推進空間，但在<strong>角落</strong>同樣 <code>+7</code> 幀且貼臉，價值極高（尤其 Lv2 在角落前摔必喝以解鎖點辰；若剛好從 Lv3 升到 Lv4 則會因升級演出變化獲得高達 <strong><code>+27</code> 幀</strong>有利，可繼續接綠衝壓起身）。</li>
+<li><strong>依按鍵決定位置與戰術分工</strong>：<code>214LP</code>（輕拳）會在 JP 當前位置形成護盾，適合資源快回滿、想打保險時架在身前護航；<code>214MP</code>（中拳）放在半螢幕，偏向防禦保底，就算對手綠衝或前跳突進仍會留在身後牽制；<code>214HP</code>（重拳）依距離可放到對手身後爭取最大前進空間，但在走到門下方前較為脆弱。放著不動都會在第 150 幀自己爆出尖刺。</li>
+<li><strong>傳送或手動引爆</strong>：場上有空間門時，輸入<strong>出發-窗口（214LP/MP）</strong>會穿過傳送門（第 6～25 幀完全無敵、第 31 幀起可空中行動），輸入<strong>出發-暗影（214HP）</strong>則讓空間門立刻爆出尖刺（總長 40 幀）。</li>
+<li><strong>極限技版雙空間門（214PP）</strong>：一次開兩個門——<code>LP+MP</code> 開在靠近 JP 的位置、<code>MP+HP</code> 開在遠處、<code>LP+HP</code> 開在畫面中段。場上有兩個門時，再次輸入 <code>214LP</code> 傳最近、<code>214MP</code> 傳最遠、<code>214HP</code> 讓兩個門一起爆開。</li>
+<li><strong>手把快速區分三種 OD 版本技巧</strong>：JP 的兩拳 OD 技（如雙空間門、OD 戰神）會依「輕＋中、輕＋重、中＋重」決定不同距離與位置。使用 PS／Xbox 手把時，可把「<strong>輕拳＋中拳</strong>」綁在 <strong>L2</strong> 快捷鍵，實戰只要按 <strong>L2</strong> 就是輕版 OD、<strong>R2（重拳）＋ ×（輕拳）</strong> 是中版 OD、<strong>R2（重拳）＋ ○（中拳）</strong> 則是重版 OD，能大幅減少按錯距離的失誤。</li>
+<li><strong>打倒後控場</strong>：擊倒對手後在空中架空間門，搭配拐袋魔（暗影）與戰神（地刺）就能把對手關在裡面動彈不得。</li>
+</ul>
+<hr />
+<h2>三、拐袋魔、戰神與擁抱：遠距離控場三板斧</h2>
+<h3>1. 拐袋魔（Torbalan，236K，暗影飛行道具）與佯攻假動作</h3>
+<ul>
+<li><strong>按鍵決定段數</strong>：<strong>輕拐袋魔（236LK）</strong>＝上段擊倒（22 幀發生、被防 -6）、<strong>中拐袋魔（236MK）</strong>＝中段（必站防，26 幀發生、命中 +6、近距被防 -8）、<strong>重拐袋魔（236HK）</strong>＝下段（必蹲防，26 幀發生、命中 +6、近距被防 -8）。</li>
+<li><strong>判定特性、砲台循環與假動作破 Parry</strong>：拐袋魔的判定主要在結尾的暗影揮斬，把人打飛後可先放 <code>214HP</code>（空中設置裂隙），接著交替丟中段（<code>236MK</code>）、下段（<code>236HK</code>）與地刺（<code>22P</code>），每丟約兩發氣功就剛好可再補一顆設置；遇到一直按 Parry 擋波的對手，按住腳鍵不放（<code>236[K]</code>）可做出<strong>拐袋魔佯攻（假動作）</strong>誘騙對手按動力撥擋消耗對手 D 量表，或是直接混入投技屬性氣功（擁抱）破防，光靠丟中下段暗影與假動作就能遠距做擇。</li>
+<li><strong>開局壓制</strong>：開局動力量表滿時，可視對手習慣放<strong>極限技版拐袋魔（236KK，被防高達 +25 幀）</strong>先磨對手動力並搶佔畫面。</li>
+<li><strong>法術被打斷的風險</strong>：JP 施法時只要本體被打中，場上的拐袋魔或未成形的地刺判定就會直接消失；遇到突進快的角色，出手節奏要抓穩。</li>
+</ul>
+<h3>2. 戰神（Triglav，22P，地刺）</h3>
+<ul>
+<li><strong>按鍵決定距離</strong>：<code>22LP</code>（輕拳）＝近距離、<code>22MP</code>（中拳）＝半螢幕、<code>22HP</code>（重拳）＝全螢幕（發生皆為 22 幀、總長 55 幀、被防 <strong>-2 幀</strong>）。<strong>極限技版戰神（22PP，20 幀發生、被防 +3 幀）</strong>用兩拳同按：<code>LP+MP</code>＝近、<code>MP+HP</code>＝全螢幕、<code>LP+HP</code>＝半螢幕。</li>
+<li><strong>擊飛拉距與連三級超必殺</strong>：極限技版戰神命中會將對手高高挑起，適合接續追打或拉開距離；全螢幕戰神（22HP）只要打中對手，就能直接取消 <strong>SA3 禁忌（236236K）</strong> 穩定收尾。</li>
+<li><strong>被針對怎麼辦</strong>：戰神收招總長 55 幀，對手預判前跳就可能吃大確反；如果對手習慣用完美撥擋接招，就穿插拐袋魔佯攻或切換中／重戰神打亂節奏。</li>
+<li><strong>被關角落的逃生門</strong>：被逼到角落時，趁空檔架出空間門（214P），再配合<strong>出發-窗口（214LP/MP）</strong>就能瞬移逃離角落反關對手。</li>
+</ul>
+<h3>3. 擁抱（Embrace，214K，遠距離指令投）</h3>
+<ul>
+<li><strong>專治死防與長按撥擋</strong>：發生 26 幀（近距離）、總長 72 幀。由於發動動作與拐袋魔（236K）相似（但有專屬語音與紅黑特效），當對手因害怕中下段拐袋魔而一直按住動力撥擋時，直接用<strong>擁抱（214K，傷害 1800）</strong>或<strong>極限技版擁抱（214KK，傷害 2600，懲罰反擊高達 2990）</strong>就能無視防禦與撥擋抓出毀滅性傷害！</li>
+</ul>
+<hr />
+<h2>四、拳腳牽制、對空與基礎連段</h2>
+<h3>1. 立回與對空必背按鍵</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">招式名稱（指令）</th>
+<th style="text-align: center;">發生／幀數</th>
+<th style="text-align: left;">實戰用途</th>
+<th style="text-align: left;">注意事項 / 踩雷點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>蹲中腳（2MK）</strong></td>
+<td style="text-align: center;"><strong>9 幀</strong>（被防 -3）</td>
+<td style="text-align: left;">開場施壓後最主力的高效下段牽制，射程極遠、分離判定強</td>
+<td style="text-align: left;">不可取消一般必殺技與動力箭步，僅能取消「出發-暗影（引爆空間門）」</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲重拳（2HP）</strong></td>
+<td style="text-align: center;"><strong>9 幀</strong>（被防 -6）</td>
+<td style="text-align: left;"><strong>基礎對空技</strong>與連段強制站立中繼（後期版本對空無敵被削弱，發生雖快但不能拖太晚才按，需稍微提早出招以免被打輸）</td>
+<td style="text-align: left;">對手跳太深或角度刁鑽時容易相殺，需搭配「史詩（6HK）」或提早防禦／空對空；熟練後可取消接中／強拐袋魔、擁抱（214K）或重風神擴大對空後壓制</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>史詩（6HK，前重腳）</strong></td>
+<td style="text-align: center;"><strong>11 幀</strong>（被防 -5）</td>
+<td style="text-align: left;"><strong>高回報進階對空</strong>，有意識防跳時首選，打中空中對手強制浮空</td>
+<td style="text-align: left;">對空命中可接「生綠衝 → 站重拳 → 重風神」或直接接戰神／拐袋魔打出 3000+ 大傷害</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站重拳（5HP）</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong>（被防 -3）</td>
+<td style="text-align: left;">最遠的可取消重戳擊、差合懲罰（PC +25 幀）與遠距對空</td>
+<td style="text-align: left;">對空命中會強制浮空；但對手跳得很近想打繞背時不要按</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>跳中拳（j.MP）</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong></td>
+<td style="text-align: left;">空中水平距離極遠，適合空對空攔截</td>
+<td style="text-align: left;">搭配空中投「龍捲風（j.LPK）」可封鎖對手跳逃；注意追擊跳出角落的對手時，需等對手跳到頭頂後方再起跳出空投，才能反向摔回角落</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>跳重拳／跳重腳</strong></td>
+<td style="text-align: center;"><strong>9 / 11 幀</strong></td>
+<td style="text-align: left;">性能極強，跳入壓制優先選用</td>
+<td style="text-align: left;">跳攻擊踢點太高時，落地改用「雷箭（4MP&gt;MP）」比直接按重攻擊更穩定不揮空</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站中拳（5MP）</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong>（被防 -6）</td>
+<td style="text-align: left;">射程長的牽制，但無法取消一般必殺技</td>
+<td style="text-align: left;">收招較慢（被防 -6），容易吃動力衝擊；尖端被防後可複合「後退蹲中拳」截停對手綠衝</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站中腳（5MK）</strong></td>
+<td style="text-align: center;"><strong>8 幀</strong>（被防 -3）</td>
+<td style="text-align: left;">可取消必殺技與綠衝的中距離牽制，防對手靠近或搶抓投</td>
+<td style="text-align: left;">命中 +3 無法直接目押中攻擊，主要用來推開對手或取消綠衝展開進攻</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>站重腳（5HK）</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong>（<strong>被防 +2</strong>）</td>
+<td style="text-align: left;">近中距離強勢壓制，<strong>防禦後 +2 幀、命中 +7 幀</strong></td>
+<td style="text-align: left;">被防後可按蹲輕拳（4 幀）做無縫幀數陷阱；命中 +7 可直接目押蹲中拳（7 幀）或派生飛龍濟蘭特</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲中拳（2MP）</strong></td>
+<td style="text-align: center;"><strong>7 幀</strong>（<strong>命中 +6 / 被防 -2</strong>）</td>
+<td style="text-align: left;">近中距離核心牽制、綠衝起手與確反主力</td>
+<td style="text-align: left;">命中 <strong>+6</strong> 可直接目押站輕拳（6 幀）或站輕腳（5 幀）；截擊（+8）可接站中腳（8 幀）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>蹲輕拳 / 站輕拳</strong></td>
+<td style="text-align: center;"><strong>4 / 6 幀</strong></td>
+<td style="text-align: left;">蹲輕拳（2LP，4 幀）用於搶招連按接站輕拳（5LP，6 幀）</td>
+<td style="text-align: left;">站輕拳可取消「輕風神（236LP）」收尾；非貼身打 2 下接輕風神被防雖為 <code>-10 幀</code>，但因推開距離極遠而意外安全（貼身仍勿無腦出）；若對手習慣在輕風神時反按 DI，可改用「<code>弱P</code> → 擁抱（<code>214K</code>）」直接破防兼抓 DI</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>雷箭（4MP&gt;MP）</strong></td>
+<td style="text-align: center;"><strong>8 幀</strong>（一段被防 -1）</td>
+<td style="text-align: left;"><code>後中拳 &gt; 中拳</code> 快速目標連段，可穩定取消風神</td>
+<td style="text-align: left;">第一段（4MP）被防 -1 安全；第二段被防為 <strong>-6 幀</strong>，確認命中再按第二段取消必殺技</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>斷頭台（6MK）</strong></td>
+<td style="text-align: center;"><strong>22 幀</strong>（被防 -3）</td>
+<td style="text-align: left;">中段破防技，被防 -3 安全</td>
+<td style="text-align: left;">單發命中 +3 無後續；搭配<strong>動力箭步（綠衝）</strong>時命中 <strong>+7</strong>（可接蹲中拳連段）、被防 <strong>+1</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 連段起手、收尾與資源運用</h3>
+<ul>
+<li><strong>輕攻擊基礎連段</strong>：近距離通用必練 <code>蹲輕拳（2LP）×3 → 輕風神（236LP）</code>（或 <code>蹲輕腳（2LK）→ 蹲輕拳（2LP）→ 站輕拳（5LP）→ 輕風神（236LP）</code>），光這套就能應付八成場面，打中後直接把對手轟飛到畫面另一端進入「端對端」砲台距離，有 3 級超必殺<strong>禁忌（236236K）</strong>時還可直接取消收尾。依距離有時只能打 2 下輕攻擊，最後改用「站輕拳（5LP）」判定最長最容易接上。</li>
+<li><strong>標準取消動力箭步路線（經典必練）</strong>：最常用 <code>蹲中拳（2MP）→ 取消動力箭步 → 蹲重拳（2HP）→ 重風神（236HP）→ 中拐袋魔（236MK）→ 戰神（22P）</code>；在<strong>版邊</strong>命中 DR 接中拳等起手時，調整後統一改走 <strong><code>6HK → 6HK → 中風神（236MP）</code></strong> 更簡單穩定（約 3184 傷）。由 <code>飛龍濟蘭特一段（5HK~HP）</code> 或 <code>生綠衝蹲中拳／生綠衝斷頭台（6MK）</code> 起手也能進入同一套路（極近距離生綠衝 <code>6MK</code> 命中可 <code>2MP → SA2 → 2MP</code> 繼續連段）。新手想減少失誤時，生綠衝也可統一用「<code>2MK（下段）</code>、<code>6MK（中段）</code> 或直接投」做擇，無論下段或中段命中，後續統一接 <strong><code>2MP → 中風神（236MP）</code></strong>（有氣可再接 SA3），記住「起手不同但收尾相同」最穩！注意動力量表不足快燒盡時，改以「中風神（236MP）」收尾即可。</li>
+<li><strong>防範「空跳誘騙 2HP」與「取消必殺技破綻」</strong>：
+<ul>
+<li><strong>2HP 橫向判定極短</strong>：高階對手在中距離（或壓 JP 起身打完兩下小技後）常故意「空跳（不出招）」誘騙 JP 按 <code>2HP</code> 揮空痛懲，或因 JP 沒有無敵昇龍而直接跳頭頂打逆向。看到對手起跳距離偏遠時，請改用 <strong><code>6HK</code>（史詩）</strong>、<strong><code>5HP</code></strong> 或直接防禦／<code>j.MP</code> 空對空，距離極近對空時則可微延遲取消 <code>2HP</code> 接重風神；跳中腳（<code>j.MK</code>）踢點偏高時落地改接 <code>雷箭（4MP&gt;MP）</code> 或 <code>2HP</code> 較穩。</li>
+<li><strong>別無腦固定取消 <code>5HP / 2MK → 拐袋魔</code></strong>：高階對手會盯著 <code>5HP → 236K</code> 的取消縫隙直接按 Drive Impact 頂穿，甚至在只吃下普通命中的 <code>2MK</code>（<code>+3F</code>）時前跳繞背或按 DI 截斷後續 <code>5HP</code>。立回中應適時停手或混入 <code>236[K]</code> 假動作，別讓取消節奏被讀死。</li>
 </ul>
 </li>
-<li><strong>Lv3 升 Lv4 的「畫面凍結紅利」</strong>：在角落以輕流醉腳（<code>236LP~6K~6K</code>）踢擊飲酒或部分飲酒招式從 Lv3 升至 Lv4 時，會因升級演出產生額外有利幀，空揮一次 <code>5LK</code>（剩餘約 <code>+6</code> 幀）或 <code>2LP</code>（剩餘約 <code>+9</code> 幀）消幀後，就能完美銜接點辰（指令投）或壓持續 <code>5MP</code>！若是在<strong>版中</strong>用輕拳版流醉腳飲酒升至 Lv4，收尾後立刻開生綠衝接 <code>6HK</code> 搶攻，會與對手搶按的 <code>2LP</code> 相殺並構成高有利幀連段（可再接 <code>2HP</code> 或 <code>5HK</code>；注意必須使用輕拳版流醉腳，中拳版會被 <code>2LP</code> 打斷）。</li>
-<li><strong>不喝酒與退康／完美撥擋取捨</strong>：傑米極少在非版邊做退康（Shimmy），且無資源退康傷害偏低，但優點是連段容易帶入飲酒並回復 Drive 量表；實戰有時用 <code>MP</code> 接大腳等路線去喝酒，反而比純拚傷害更划算。另外按出 <strong>完美撥擋（Perfect Parry）</strong> 後因連段傷害會大打折，也應優先選擇能喝酒升等的派生，而不是硬花資源打連段。</li>
-<li><strong>快速疊兩杯 vs 版邊壓制取捨</strong>：花 2 格動力用 <strong>OD 醉疾步（<code>214PP</code>，OD 推掌）</strong> 命中對手會造成長時間滾地倒地，讓傑米有足夠時間連喝兩口酒；或是完美撥擋（Perfect Parry）本田的頭槌／百貫落後，直接將 <code>5HK</code> 懲罰反擊取消進「魔身（<code>22P</code>）」，不花氣就能免費喝兩杯。不過若已接近或位於版邊，新版實戰更推薦 OD 醉疾步收尾後接三次前墊步（<code>66</code>）貼臉取得 <strong><code>+16</code> 幀</strong>大優勢直接壓起身（連喝兩口反而容易痛失版邊壓制機會；角落擊倒或 DI 得手後，也可視戰況選擇「喝一杯再接跳躍通常技壓制」，或放棄這波起攻直接「喝兩杯後回地面立回」）。此外，<code>2MP</code> 直接取消接 OD 醉疾步能避開綠衝取消的高傷修正，只需「一酒」配合重攻擊懲罰反擊與 CA 就能打出 6000 以上高傷！</li>
-<li><strong>SA2「絕唱魔身（<code>214214P</code>）」的雙重戰術價值</strong>：開啟 SA2 不只會<strong>暫時把醉意拉滿到 Lv4</strong>（持續 900 幀，期間傷害固定為 105%，結束後退回原本杯數），若發動時<strong>已經處於 Lv4，則會立即回復 30,000（3 格）動力量表（約相當於一半的燒盡恢復量）</strong>！就算你已經喝滿 4 杯，在只剩 1 格動力時開 SA2 也能瞬間回滿 4 格氣，多打兩次取消綠衝與一次 OD 技來強行斬殺。也因為這項特性，若第二回合開局已握有 2 格 SA，可調整策略不必急著在立回冒險喝酒，改為專心打進一次擊倒或用 <code>6HK</code> 確認命中開啟 SA2，直接跳過疊杯過程在角落發動完全體壓制；但要注意在 Lv2 時若想用 SA2 賭斬殺卻沒殺死，會失去原本資源與節奏讓對手翻盤，需謹慎判斷。自身動力量表偏低時，也可選擇以 <strong>SA3</strong> 收尾爭取時間回復動力量表。</li>
-<li><strong>訓練模式小技巧</strong>：在訓練模式練習連段時，記得進「角色固有設定」直接調高醉意等級，省去每次測試還要喝酒的時間。</li>
+<li><strong>截擊（Counter）／懲罰反擊（Punish Counter）與空間門命中路線</strong>：
+<ul>
+<li>蹲中拳（2MP）近距離截擊（+8 幀）或站重拳（5HP）PC 接 <code>5MK</code> 後，調整後 <strong><code>5MK</code> 命中可直接開 SA2 再接 <code>5MK</code></strong>（有 2 格 SA 槽時優先轉進 SA2 拿高回報）；4 幀確反蹲輕拳（2LP）懲罰反擊（+8 幀）也可接站中腳轉入必殺技或 SA2。空對空以 <code>j.MK</code> 擊落對手後，調整後可穩定接滿兩次 <code>6HK</code>。</li>
+<li><strong>防禦對手「動力反攻（Drive Reversal）」</strong>：除非要直接斬殺，否則現在<strong>原則上直接用「摔」就好</strong>——摔可偷走對手 1 格動力槽、造成 2040 傷害並大幅累積自己 SA 槽，性價比優於過去的 <code>5MK</code> 連段（僅須注意偶爾距離不夠）。</li>
+<li><strong>站重拳（5HP）懲罰反擊（+25 幀）</strong>：可直接接 <code>生綠衝 → 站重拳 → 重風神</code> 全套大傷害，或目押 <code>站重腳（5HK）~ 飛龍濟蘭特（HP）→ SA2 拉夫舒克</code>。</li>
+<li><strong>空間門（出發）命中時</strong>：基礎接 <code>史詩（6HK，前重腳）→ 極限技版戰神（22PP）→ 重戰神（22HP）</code>；看到空間門命中立刻花 1 格開生綠衝接 <code>站重拳（5HP）或史詩（6HK）→ 重風神（236HP）</code> 性價比極高（極限技版空間門命中免開綠衝就能直接接重風神）。</li>
 </ul>
-<h3>現行版本核心性能與 S4 平衡調整重點</h3>
+</li>
+<li><strong>動力衝擊（刺劍，HPK）命中與反擊路線</strong>：
 <ul>
-<li><strong><code>5MP</code>（命中 <code>+6</code>）與 <code>2HP</code>（發生 8 幀）完美連動</strong>：<code>5MP</code> 一般命中就有 <strong><code>+6</code> 幀</strong>，不需要靠截擊或壓持續就能直接目押接 <code>2MP</code>（發生 6 幀），若壓持續或截擊（<code>+8</code> 幀）更可直接接 <strong><code>2HP</code>（發生 8 幀）</strong>；同時這也讓命中固定 <strong><code>+8</code> 幀</strong>的普通版指令投「點辰（<code>63214K</code>）」命中後能直接目押接 <code>2HP</code> 打完整高傷連段，省下大量動力量表！</li>
-<li><strong><code>2LP</code>、<code>2MK</code> 與目標連段強化</strong>：蹲輕拳（<code>2LP</code>）現行版本命中為 <strong><code>+5</code> 幀</strong>（綠衝 <code>DR 2LP</code> 命中高達 <strong><code>+9</code> 幀</strong>，Counter Hit 的 <code>2LP</code> 亦有 <code>+7</code> 幀），可直接目押連接蹲中拳（<code>2MP</code>）或蹲中腳（<code>2MK</code>）；<code>2MK</code> 距離較早期版本加長，且 <code>5MP</code> 擊中空中對手後更容易接出 <code>5HP</code> 第三拳再接 <code>2HK</code> 喝酒；目標連段連續輸入也能穩贏 4 幀搶招並取消必殺技，<strong>OD 流醉拳（<code>236PP</code>）</strong>起動更快，更適合用來穿波與擴充連段。</li>
-<li><strong><code>5HP</code> 對空／浮空判定穩定</strong>：5 幀三段掌擊向上判定充裕，對空中對手做浮空追打（如 <code>DR 5HP</code>）不易漏招。</li>
-<li><strong><code>5MK</code> 發生 9 幀與 <code>2MP</code> 揮空硬直</strong>：<code>5MK</code> 發生為快速的 <strong>9 幀</strong>（揮空額外 +1 幀硬直），適合中距離差合轉換；<code>2MP</code> 發生 <strong>6 幀</strong>、被防 <strong><code>-1</code> 幀</strong>，但揮空時會額外增加 2 幀硬直（總硬直 15 幀），消幀設置時需改用 <code>5LK</code> 或 <code>2LP</code>。</li>
-<li><strong>張弓腳（<code>623K</code>）與醉疾步（<code>214P</code>）強化</strong>：張弓腳持續幀長、輕／重版高空拾取判定穩定；中／重醉疾步擊中空中吹飛時間充裕，SA3 月牙叉砲後 <code>DR 2HP</code> 追打可穩定改接「中醉疾步（<code>214MP</code>）→ 幻醉舞（<code>2HK~HK~P</code>）」兼顧高傷與升杯。</li>
-<li><strong>S4（Year 4）最新平衡重點</strong>：
-<ul>
-<li><strong><code>5HK</code>（站重腳）遠距離判定延伸</strong>（S4 調整，建議以訓練模式實測確認）：第 2 個有效幀新增延伸判定，減少極限距離第一幀未打中就漏招的情況，立回抓揮空打 Punish Counter 更穩定。</li>
-<li><strong>「酩酊襲（<code>4HP &gt; HP &gt; HK</code>）」大幅強化</strong>：第 2 段現已可取消必殺技（見下方官方表），且第 3 段在角落命中可觸發<strong>撞牆（Wall Splat）</strong>延伸連段；擊倒後也由負轉為有利，在角落可直接維持壓制而不必交出先手（S4 調整，建議以訓練模式實測確認）。</li>
-<li><strong>OD 流醉拳（<code>236PP</code>）第 2 段被防安全化</strong>：第 2 段被防現為 <strong><code>-3</code> 幀安全</strong>（對照官方表 <code>-3</code>），壓制中不必每次都賭命打完第 3 段。</li>
-<li><strong>重／OD 醉疾步與天晴腳調整</strong>（S4 調整，建議以訓練模式實測確認）：重版與 OD 醉疾步在命中取得有利時新增畫面震動提示，且有利情境下推離距離減少，更容易銜接後續近身壓制；天晴腳（<code>2KK</code>）部分連段限制也放寬，連段路線更容易接續。</li>
+<li><strong>一般崩潰命中</strong>：可接 <code>前墊步 → 站重拳（5HP）→ 重風神（236HP）→ 中拐袋魔（236MK）→ 重戰神（22HP）</code>（剛用 DI 反打成功時，急著直接按 <code>5HP</code> 會接不到重風神，建議先<strong>前墊步或往前走一步</strong>再按 <code>5HP</code>；這套皆為必殺技接必殺技，取消猶豫時間長、新手也很容易練成）。</li>
+<li><strong>版邊懲罰反擊最高傷</strong>：改用 <strong><code>垂直跳重腳（j.HK）→ 6HK → 中風神（236MP）</code></strong>（比舊路線更痛），或是 <code>垂直跳重腳（j.HK）→ 史詩（6HK）→ 中風神（236MP）→ 站重拳（5HP）→ 極限技版拐袋魔（236KK）→ 戰神（22P）→ 輕風神（236LP）</code>。若改打起身壓制可於戰神後接 <code>極限技版空間門（214PP）</code>（或於極限技版拐袋魔後接 <code>戰神 → 一般空間門</code>）。</li>
+<li><strong>版邊防禦撞牆（Wall Splat）</strong>：調整後須從 <strong><code>蹲中拳（2MP）→ 史詩（6HK）</code></strong> 才能接上（亦可依距離嘗試 <code>2HP → 6HK → 中風神 → 5HP → 重戰神</code>，或結尾改接 <code>OD 空間門 214PP</code> 取得 <strong><code>+4 幀</code></strong> 有利壓起身）。</li>
+<li><strong>自己在版邊反擊 DI／Just Parry 換邊脫困</strong>：在版邊用 DI 反打成功時，有氣可走 <code>OD 空間門（214PP）→ 蹲輕拳（2LP）→ 中風神（236MP）→ 前墊步×2 → 跳中腳（j.MK）→ 站重拳（5HP）</code> 兼顧傷害與換邊；更推薦省氣又實戰強的 <code>輕空間門（214LP）→ 站輕拳（5LP）→ 前重腳（6HK）→ 中傳送（214P~214MP）→ 跳中腳（j.MK）×2 → 站重拳（5HP）</code>，結束後剛好落在密着距離可直接抓摔！若為 Just Parry 反擊成功換邊，近距離可用 <code>5HP → 中／強空間門 → 5MP</code>，距離稍遠時則用 <strong><code>5HP → OD 空間門 → 5HP → 弱／強空間門 → 5MK 引爆後前墊步換邊接 6HK</code></strong>（幾乎不受距離限制）。</li>
 </ul>
 </li>
 </ul>
 <hr />
-<h2>二、拳腳與特殊技：立回怎麼打？</h2>
-<h3>1. 主力拳腳特性與實戰分工</h3>
+<h2>五、現代模式 JP 操作重點</h2>
+<p>如果你是用現代模式（Modern Controls）玩 JP，操作邏輯會跟經典略有不同：</p>
 <ul>
-<li><strong><code>5HP</code>（站重拳，5 幀起手三段打擊，被防 <code>-3</code>）</strong>：傑米立回與近身最核心的武器！發生僅 <strong>5 幀</strong>（比許多角色的中攻擊還快），三段判定能<strong>直接打穿只有 2 次霸體的動力衝擊（DI）並打斷對手的綠衝</strong>。最特別的是 <code>5HP</code> <strong>只有第 1 個持續幀（前兩段）可取消必殺技，第三段不能取消</strong>：這讓它在壓制時變成極強的「自動命中確認」工具——在只會摸到最後一段的極限距離按 <code>5HP</code> 並複合輸入爆迴或張弓腳，對手不動只打到第 3 段時取消不會出招、安全停在 <code>-3</code> 幀，若對手往前伸腳就會撞進前兩段自動取消連段！此外也正因被防 <code>-3</code>（4 杯酒流醉拳第一段同樣為 <code>-3</code>），面對習慣按 4 幀輕拳搶招的對手時，中間剛好存在 1 幀空檔可抓 <strong>Perfect Parry</strong>（成功後獲 <strong><code>+8</code> 幀</strong>，可接 <code>5MP</code> 或 <code>2HP &gt; DI</code> 把剩約 2 格動力槽的對手打進燒盡），等對手怕了不敢按再改出 <code>2MK</code> 下段或退步抓破綻（切忌連按兩次 <code>5HP</code> 複合取消，否則第二個 <code>5HP</code> 第一段打中防禦會把破綻大的必殺技逼出來）。</li>
-<li><strong><code>2MP</code>（蹲中拳，6 幀發生，命中 <code>+5</code>／被防 <code>-1</code>）</strong>：拳頭周圍幾乎沒有受擊框（遠離身體前方），極少與對手相打，<strong>Counter Hit 時高達 <code>+7</code> 幀可直接目押接 <code>2MK</code> 轉大連段</strong>，非常適合攔截綠衝、搶招與近中距離差合，回報遠高於 <code>5LP</code>（<code>5LP</code> 距離短易揮空，且容易從上方打空被 A.K.I. 等低姿態 <code>2MK</code> 鑽過反打）。注意揮空時會額外增加 2 幀收招硬直，攔截綠衝若太早按容易揮空被打。</li>
-<li><strong><code>5MK</code>（站中腳，9 幀發生，命中 <code>+2</code>／被防 <code>-3</code>）</strong>：起手時受擊框會向後縮，能直接閃過並打贏對手的 <code>2MK</code>！距離遠且可取消必殺技，接醉疾步即使對手反應按 DI 也常來得及應對。但不可過度單調揮空，以免被對手抓揮空反擊。</li>
-<li><strong><code>2MK</code>（蹲中腳，7 幀發生，命中 <code>-1</code>／被防 <code>-6</code>）</strong>：標準可取消下段，抓對手站姿／後退並緩衝取消動力箭步，或在 <code>5MP</code> 遠距截擊時作為連接技。注意 <code>2MK</code> 被防禦時若直接接中流醉拳會有空隙吃搶招，遠距接輕流醉拳又易揮空，求安全無空隙可改接 OD 流醉拳（被防 <code>-3</code>）；而 <code>2MK</code> 取消綠衝被防時，接 <strong><code>2LP</code></strong> 可形成無縫連防，改接 <strong><code>2MP</code></strong> 則會留下約 2 幀空隙抓對手搶招。</li>
-<li><strong>仙姑肘 <code>4HP</code>（後重拳，18 幀發生，命中 <code>+1</code>／被防 <code>-3</code>）</strong>：起手時受擊框大幅後縮（Lv3 以上退得更遠、向前覆蓋更長），不僅能靠後縮閃過對手的 <code>2MK</code>、三連輕拳壓制或近身投技（退康 Shimmy），甚至處於燒盡（Burnout）時抓準時機按 <code>4HP</code> 還能直接閃過本田的百貫落並反打確反！在連攜中穿插 <code>4HP</code> 可直接緩衝取消 SA3/SA1 確認命中。需注意：Lv0～2 的 <code>DR 4HP</code>（被防 <code>+1</code>）會急煞並停在投技範圍內誘騙對手搶招；Lv3 以上因動作改變會退較遠，適合改打距離陷阱。</li>
-<li><strong><code>5LP</code>／<code>2LP</code>／<code>5LK</code>（輕攻擊）</strong>：<code>5LP</code>（5 幀，被防 <code>0</code> 幀）距離比 <code>5LK</code> 略長，適合打斷對手綠衝並可在 Lv1 以上預輸入目標連段「銳鐘打」；<code>5LK</code>（5 幀，被防 <code>-1</code>）適合在對手 <code>2MK</code> 邊緣前走搶打斷或調整連攜節奏，且<strong>傑米開生綠衝點 <code>5LK</code>（衝刺弱踢）的滑行距離極遠（與迪傑並列全角色前段班），且不受酒量杯數影響</strong>，0 杯時也能用來遠距離突襲接投；<code>2LP</code>（4 幀，被防 <code>-1</code>）則是近身最速搶招基礎。</li>
-<li><strong><code>5HK</code>（站重腳，15 幀發生，命中 <code>+3</code>／被防 <code>-5</code>）</strong>：極長距離牽制技，懲罰反擊（Punish Counter）會造成崩潰（Crumple），場中若距離太遠接不到 <code>2HP</code> 可改 <code>DR 5HP → 幻醉舞（2HK~HK~P）</code> 一路推角喝酒。S4 延伸第 2 個有效幀判定後中遠距更易命中，但要注意對策熟練的對手會刻意在立回頻繁「垂直跳」抓 <code>5HK</code> 與生綠衝，需適時停手改以張弓腳對空懲罰。</li>
-<li><strong>旋影腳 <code>6HK</code>（前重腳，16 幀發生，命中 <code>+3</code>／被防 <code>-3</code>）</strong>：遠距離立回突進踢，有效距離與輕醉疾步重疊且剛好能在波外打斷發波；被防 <code>-3</code> 幀安全，只要控制好距離，對手想用 <code>2MK</code> 反搶就會被我方的 <code>5MK</code> 完美差合懲罰。</li>
-<li><strong>跳躍攻擊分工</strong>：<code>j.HP</code>（10 幀，跳過飛道打最高傷害）、<code>j.MK</code>（7 幀，主力打繞背逆向，不確定正逆時最穩）、<code>j.LP</code>（5 幀，具繞背判定與模糊防禦用途，搭配安全跳可誘騙防禦後接點辰）、<code>j.MP</code>（7 幀，空對空與空中追擊並可取消無影腳，或從安全跳落地直接搶點辰／<code>2HP</code> 幀數陷阱）、<code>j.HK</code>（8 幀，主要用於空中浮空追打；在角落用 <code>5MP → 5MP → 2MP</code> 壓制時，若對手想前跳逃離角落，<code>2MP</code> 的硬直也來得及用 <code>j.HK</code> 或後跳 <code>j.LP</code> 把人留在角落）。</li>
+<li><strong>風神（Stribog）與招式差異</strong>：後期版本現代模式已補回蹲中拳（2MP）與輕／重風神，但經典可利用不同強度風神與完整特殊技靈活轉換，現代連段則更常依賴<strong>極限技版風神（OD Stribog）</strong>作為穩定橋樑。</li>
+<li><strong>輔助連段（Assist Combos）細節</strong>：輔助輕攻擊連段起手快速，近身可直接連按確認；輔助中／重攻擊取消動力箭步時<strong>千萬別無腦狂按</strong>，否則極易誤觸放出 2 級超必殺<strong>拉夫舒克（SA2）</strong>，打在防禦距離外直接浪費兩格超必殺槽。</li>
+<li><strong>拐袋魔（236K）與擁抱（214K）</strong>：
+<ul>
+<li>拐袋魔輕版發射快、中版為中段、重版為下段；極限技版有兩段判定，方便接更多連段。</li>
+<li>遠距指令投<strong>擁抱（214K）</strong>不可防禦，專治遠距離一直開動力撥擋的對手；但注意現代模式使用一鍵必殺出招會有 20% 傷害補正（如擁抱懲罰反擊經典為 2070，現代一鍵為 1656），能手搓指令時盡量手搓。</li>
 </ul>
-<h3>2. 立回進攻與距離細節</h3>
-<ul>
-<li><strong>前走搶打斷與換招</strong>：在對手 <code>2MK</code> 邊緣來回走位，預判對手對前走起反應時用 <code>5LK</code> 打斷並取消流醉拳保持安全；當對手開始防備 <code>5LK</code> 改為防禦時，直接前走摔破防。</li>
-<li><strong>緩衝（Buffer）與生綠衝操作／慣性運用</strong>：利用 <code>5LK</code> 或 <code>2MP</code> 空揮緩衝醉疾步或取消綠衝（取消綠衝只需按 <code>66</code>，不必按 Parry；浮空連段中途接生綠衝時，可先按住 Parry 不放、只專注 <code>66</code> 時機即可穩定接出）。當 <code>5MP</code>（被防 <code>+2</code>）或 <code>2MP</code>（被防 <code>-1</code>）後對手習慣後退躲避 <code>2MK</code> 時，直接改用生綠衝突進追擊。由於傑米本身生綠衝較慢且熟練對手會「目視綠衝直接垂直跳」躲避 <code>DR 5HP</code>，實戰應善用綠衝慣性混用滑行極遠的 <strong><code>DR 5LK</code></strong>、省氣安全的 <strong><code>DR 2LP</code></strong>（方便隨時收招對空），切勿一味無腦按 <code>DR 5HP</code>（且 <code>DR 5HP</code> 被防 <code>+1</code> 位於投技距離外，需靠與 <code>DR 2LP</code>／<code>DR 5LK</code> 混用來維持壓制）。</li>
-<li><strong>「站立 vs 蹲下」受擊框細節</strong>：打完輕攻擊連攜（如 <code>2LK → 2LP → 5LK</code>）後，保持「站立」受擊框較窄，常能讓對手的 <code>2MK</code> 揮空在腳尖前並用 <code>2HP</code> 或 <code>5HK</code> 差合懲罰；若此時蹲下反而容易因受擊框變寬而被踢中。</li>
-<li><strong>對空的「隱藏回報」遠大於表面傷害</strong>：用張弓腳或天晴腳成功對空時，表面上可能只打約 1,000 傷害（加上順便喝酒或壓起身共約 3,000+），但真正賺到的是「省下原本會被跳入連段打掉的 3,000～4,000 血量與後續被推向角落的危機」；一來一回期望值高達 5,000～6,000，只要把對手打下來 2～3 次，對方就不敢再亂跳。</li>
+</li>
+<li><strong>出發（空間門）與失憶（當身）</strong>：開出空間門後可搭配瞬移（出發-窗口）或手動引爆（出發-暗影）進攻；防守端建議優先使用<strong>極限技版失憶（22KK，1 幀發生）</strong>，連投技都能當身反制。</li>
 </ul>
 <hr />
-<h2>三、必殺技與超必殺技實戰套路</h2>
+<h2>六、超必殺技、燒盡與防守保命牌</h2>
+<h3>1. 三種超必殺技的實戰定位</h3>
 <ul>
-<li><strong>流醉拳 / 流醉腳（<code>236P</code>，Rekka）</strong>：
+<li><strong>SA1 混沌黑神（Chornobog，236236P）</strong>：<strong>8 幀發生，第 1～10 幀對打擊與投無敵</strong>，傷害 2000（被防 -33）。適合在被壓起身、對手跳入或連段無空間門收尾時直接迎擊補傷。</li>
+<li><strong>SA2 拉夫舒克（Lovushka，214214P，開罐器）</strong>：發生 29 幀、本體硬直僅 13 幀，召喚四發暗影依序以<strong>「中段 → 上段 → 下段 → 中段」</strong>攻擊對手，對手若死防會被磨掉巨量動力量表。最適合在<strong>對手燒盡（無法撥擋）</strong>或快燒盡時強迫破防，或搭配硬開連段打大傷害。</li>
+<li><strong>SA3 / CA 禁忌（Interdiction，236236K）</strong>：<strong>18 幀發生，第 1～23 幀完全無敵</strong>，傷害 4000（CA 4500，被防 -50），僅能從必殺技取消接出。由於可全螢幕追蹤，只要全螢幕戰神（地刺）或風神／拐袋魔打中對手，就能直接取消帶走（凍結時間長、指令好按，新手上大師前可先以穩定的 <strong>SA3</strong> 為主，<strong>SA2</strong> 則留到對手 <strong>Burnout</strong> 時直接裸放）。但進階對局中 JP 極度依賴第 3 回合的 SA2，若第 2 回合交掉 SA3 仍無法確保勝局，應優先保留超必殺槽給下回合的 SA2。</li>
+</ul>
+<h3>2. 把對手打進燒盡（Burnout）的勝利方程式</h3>
+<p>利用空間門、極限技版拐袋魔與中下段壓制，可快速磨乾對手的動力量表。一旦對手進入燒盡（所有被防額外承受 +4 幀硬直且必殺技削血），只能硬吃 JP 的遠距彈幕與 SA2 拉夫舒克高低段連防，或在版邊被動力衝擊震上牆暈眩（Dizzy）帶走。</p>
+<h3>3. 防守工具：失憶（Amnesia，22K / 22KK）完整解析</h3>
 <ul>
-<li>Lv0～1 基礎連段與疊酒主力，但<strong>不建議在角落用流醉腳第 3 段飲酒收尾</strong>，因正常情況下傑米會處於微不利並讓出進攻回合（場中則可安心喝酒重置立回；唯獨 Lv3 升 Lv4 時在角落用輕流醉腳飲酒會獲得升級凍結有利幀）。</li>
-<li><strong>被防時的心理戰不要每次第一段就停，也別無腦打完第 3 段</strong>：Lv0～3 普通版第 1 段被防雖是 <code>-6</code> 幀，但第 2 段拳擊（<code>~6P</code>）能打斷對手慢速搶招；反之<strong>流醉腳第 2 段（<code>~6K</code>）</strong>無論強度與酒層被防皆約 <strong><code>-15</code> 幀</strong>大確反，第 3 段踢擊更達 <strong><code>-49</code> 幀</strong>。由於熟練對手會刻意「防住前兩段，專等第 3 段踢擊再給最大懲罰」，實戰應混用「第 1 段停招」、偶爾打完第 3 段，或改用第 1、2 段被防皆為 <strong><code>-3</code> 幀安全</strong>的 <strong>OD 流醉拳（<code>236PP</code>）</strong>，讓對手極難抓準反擊時機。</li>
-<li><strong>Lv3 以下 vs Lv4 差異</strong>：Lv3 以下用 <code>5MK → 中流醉拳</code> 可安全推開距離誘騙對手 <code>2MK</code> 揮空再用 <code>5HK</code> 懲罰；<strong>Lv4 時普通流醉拳第 1 段變為雙掌連擊且被防提升至 <code>-3</code> 幀（安全無確反，命中 <code>+1</code> 幀）</strong>，適合偶爾奇襲並做懲罰反擊確認，但遠距離 <code>2MK</code> 或目標連段後取消流醉拳存在空隙容易吃 DI，切忌無腦濫用。</li>
+<li><strong>一般版失憶（22K）vs 極限技版失憶（22KK）</strong>：
+<ul>
+<li><strong>一般版（22K）</strong>：<strong>3 幀發生</strong>（持續 3-20 幀），僅能當身一般打擊，成功時回復 1 格動力量表並產生 1 顆炸彈（傷害 800）。</li>
+<li><strong>極限技版（22KK）</strong>：耗 2 格動力，<strong>第 1 幀立即生效</strong>（持續 1-20 幀），<strong>可同時當身打擊、普通投、指令投與超必殺技</strong>，成功後製造 2 顆約 3 秒後自動引爆的延遲追蹤炸彈（就算 JP 之後被打到炸彈依然會爆，瞬間強制轉回 JP 的回合；單發 600、合計 1200 傷害，第 3 擊起套用 50% 起手連段補正），且<strong>命中後「兩次 <code>6HK</code>」連段在調整後重新回歸</strong>！遇到本田頭槌等突進技時，連打 <code>↓</code> 預備並看準按出 OD 當身（或先按一般 Parry 保住 D 量表）都非常有效。</li>
 </ul>
 </li>
-<li><strong>醉疾步（<code>214P</code>，俗稱推掌）與疾步仙掌（<code>214P~6P</code>）</strong>：
+<li><strong>什麼時候強、什麼時候弱（搭配延遲拆摔）</strong>：在<strong>角落</strong>時是頂級翻盤防守牌；但在場中當身成功後 JP 會向後大跳拉開距離，對恢復快的輕攻擊沒有保證追擊傷害（對手點完輕拳仍來得及防住炸彈），只有當身到投技或大硬直招式時，才會給 JP 充足時間換邊或架門反打。此外，高階對手壓起身常改用「先點一下小技被防再摔（当て投げ）」反制當身，或故意停在微負幀釣你暴起，因此被貼身壓制或處於微不利幀（如 <code>-3</code>）時，應搭配<strong>「延遲拆摔（遲らせグラップ）」</strong>與穩健防禦，切忌每波起身都靠失憶賭博。</li>
+<li><strong>版邊當身抓到投技後的追擊配方與換邊備案</strong>：
 <ul>
-<li>遠距離用輕／中版（17 / 20 幀）最尖端壓持續讓對手防禦時，因持續長達 9 幀，實際被防僅約 <code>-1</code>～<code>-3</code> 幀極難確反，反而是釣出對手搶招後用完美撥擋反打的好時機；<strong>重版（25 幀，被防 <code>-3</code>）與 OD 版（20 幀，被防 <code>-1</code>）在任何距離被防皆安全</strong>（若對手防住重醉疾步後想按 <code>2MK</code> 反搶，可用 <code>6MK</code> 落星腳直接越過反打）。OD 醉疾步命中滾地可連喝兩杯，懲罰反擊（PC）打中遠距離揮空大招還會觸發<strong>版邊撞牆（Wall Splat）</strong>接高傷連段（注意衝過去接 <code>2HP</code> 建議先前墊步 Dash 再按，避免打歪無法取消）。</li>
-<li><strong>開不開 SA3 的收尾取捨</strong>：Lv4 時一般追求高傷害以醉疾步追加 <strong>疾步仙掌（<code>214P~6P</code>）</strong> 為主，但若要取消接 <strong>SA3 月牙叉砲</strong> 斬殺，疾步仙掌的傷害補正較重，改用<strong>重爆迴（<code>236HK</code>）最後一段取消 SA3</strong> 能保留更高傷害。</li>
-</ul>
-</li>
-<li><strong>爆迴（<code>236K</code>，2 杯酒解鎖）</strong>：
-<ul>
-<li>輕／中／重／OD 四版皆具<strong>對飛行道具無敵</strong>（輕 3-24F、中 4-26F、重 5-33F、OD 3-28F），輕版發生最快（18 幀）最容易穿波確反。面對蓋爾在中距離發波時，可開生綠衝接爆迴穿過（操作技巧為綠衝後輸入「後轉半圈再往前」，避免誤出張弓腳）。若有 2 格 SA 量表，即使反應慢導致 OD 爆迴被防，也能立刻取消 <strong>SA2 絕唱魔身</strong> 取得正幀強攻！</li>
-</ul>
-</li>
-<li><strong>張弓腳（<code>623K</code>，昇龍）與天晴腳（<code>2K</code> / 實戰 <code>2KK</code>）</strong>：
-<ul>
-<li>張弓腳輕（5 幀）／中（8 幀）／重（10 幀）三版皆具 1～12/14/16 幀對空無敵，OD 版（6 幀）具 1～9 幀完全無敵。</li>
-<li><strong>混用中／重版張弓腳壓起身</strong>：平時習慣用輕張弓腳（<code>623LK</code>）或天晴腳（<code>2KK</code>）拿安全跳，但偶爾混用中張弓腳接 <code>生綠衝 → 落星腳 6MK</code>（中段壓持續可達 <code>+3</code> 幀，命中接 <code>2MP</code>）或重張弓腳接 <code>空揮 5LP → 前墊步</code>（<code>+4</code> 幀壓制）能打亂對手節奏。此外，若讓張弓腳在偏後段高度擊中對手，雙前墊步後還會多出額外有利幀可直接偷襲點辰！</li>
-<li><strong>天晴腳（<code>2KK</code>）與幻醉舞（<code>2HK~HK~P</code>）的進階運用</strong>：天晴腳（<code>2KK</code>）在角落對空擊中後，Lv4 可接輕流醉拳換邊直接構成安全跳，全等級皆可選擇前墊步鑽過對手下方換邊回角落，接延遲中無影腳或綠衝打高低段擇；而 <code>2HK~HK~P</code>（幻醉舞）則是遠距懲罰反擊順便喝酒的好幫手（注意防禦對手被改為 <code>-6</code> 幀的動力反攻時，9 幀發生的 <code>2HK</code> 與 <code>2KK</code> 來不及確反，應改用 <code>2MP</code> 起手）。</li>
-</ul>
-</li>
-<li><strong>無影腳（<code>j.214K</code>，1 杯酒解鎖）</strong>：
-<ul>
-<li>全版本發生皆為 <strong>11 幀</strong>（落地硬直 13 幀），輕版幾乎直落（最常用來誘騙對手出昇龍再打大確反）、中版偏前、重版最遠、OD 版軌道快且命中可落地追打。務必盡量壓低打點踢在對手腳踝處才容易拿正幀有利。</li>
-</ul>
-</li>
-<li><strong>SA1 / SA2 / SA3 實戰細節</strong>：
-<ul>
-<li><strong>SA1 武麗禽（<code>236236K</code>，8 幀發生，1-12F 對打擊與投無敵）</strong>：演出中<strong>按住下方向</strong>可改為飲酒結尾（升 1 級醉意）並獲得約 <strong><code>+4</code> 幀</strong>以上正幀！若從 OD 醉疾步或 OD 無影腳等空中連段接 SA1 飲酒，有利幀會更高且貼臉，直接構成打擊／投技／點辰三擇；Lv3 升 Lv4 時機更可利用空揮 <code>2MP</code> 精準卡入點辰區間。此外，打「Momochi 連段（<code>5HP</code> 後收尾）」時，一般用 <code>2HK</code> 省氣喝酒，但在場中偏角落位置可改接 <strong>SA1 喝酒</strong> 把對手推進角落並保留更高有利幀續壓（於 Drive Cancel 後則可延遲接輕張弓腳再取消 SA1）。</li>
-<li><strong>SA2 絕唱魔身（<code>214214P</code>）</strong>：瞬間 4 杯＋回氣神技；可用 <code>6HK</code> 確認命中取消（若對手在 <code>6HK</code> 取消瞬間剛好按 Drive Reversal，SA2 暗轉凍結也能讓你安全反擊），在 <code>5HK</code> 懲罰反擊等起手進入第一次 SA2 後，透過微往前走接連段與綠衝額外回氣，甚至能在單套連段內打出「雙 SA2」；若已在 Lv4 搭配 OD 醉疾步打完削血再發動 SA2，還能直接回補 3 格動力槽延續攻勢。</li>
-<li><strong>SA3 月牙叉砲（<code>236236P</code>，10 幀發生，1-12F 完全無敵）</strong>：當<strong>持有 CA（殘血 4,500 傷害強制倒地、無法繼續追打）</strong>且確定斬殺時，務必在進 CA 前先把動力量表花光換連段傷害；若為一般版 SA3（2,600 傷害）則命中後可再接生綠衝繼續空中追打，進招前可依需求保留追打資源。另外，防禦盧克／肯／韓蛛俐的 OD 昇龍後，趁對手還在空中直接用 <code>2HP</code> 懲罰反擊 → 重張弓腳（<code>623HK</code>）→ SA3，傷害補正會比傳統先開綠衝連段高出許多（盧克最容易，防住後空揮 <code>2LP</code> 即可完美對準 <code>2HP</code> 高度；對韓蛛俐必須「站立防禦」她的 OD 昇龍，蹲防會導致換邊；對隆因重張弓腳會揮空，改直接取消 SA1 較穩）。</li>
+<li><strong>簡易回報</strong>：反擊成功後直接 <strong><code>後投 → 5HP → 重戰神（22HP）</code></strong>，操作簡單又能換邊脫困。</li>
+<li><strong>高傷回報（約 3740 傷）</strong>：<code>2MP → 重空間門 → 中拐袋魔 → 重戰神 → 中拐袋魔 → 重戰神</code>（依反擊到的招式，起始判定會變為 <code>2MP</code> 或 <code>2LK</code>）。</li>
+<li><strong>進階極限壓制</strong>：推薦練習「最速史詩（6HK，前重腳）→ 微延遲重風神（236HP）」取得最佳傷害與壓制；若求 100% 穩定，可改用全最速配方 <code>史詩（6HK）→ 輕戰神（22LP）→ 前墊步（22 幀）→ 中拐袋魔（236MK 中段）或重拐袋魔（236HK 下段）</code>，壓持續中段極難看清且被防為 <strong>-2 幀安全</strong>，命中更達 <strong>+12 幀</strong>可續接連段！</li>
+<li><strong>前跳＋後投（斜前跳按住後投）</strong>：當對手開始觀望或垂直跳防備你的 OD 失憶時，起身直接輸入斜前跳並按住後投來嘗試換邊；就算被昇龍拳對空打下來，位置也會回到版中，整體風險比吃滿套還低。</li>
 </ul>
 </li>
 </ul>
 <hr />
-<h2>四、角落壓迫與進階技巧</h2>
-<h3>1. 連防壓制（Blockstrings）與誘招陷阱</h3>
+<h2>七、進階實戰：二級超必殺（拉夫舒克）硬開與反牽制</h2>
+<h3>1. 二級超必殺（SA2 拉夫舒克）硬開連段與壓制細節</h3>
 <ul>
-<li><strong>推薦輕攻擊連攜</strong>：
-<ul>
-<li><strong><code>2LP → 5LK → 2LP</code></strong>：安全且好做命中確認，命中後可直接轉目標連段「銳鐘打」接輕爆迴或輕張弓腳，不花動力就有好轉換；被防後也可接仙姑肘 <code>4HP</code> 打贏搶 <code>2MK</code> 的對手，或接 <code>5MP</code> 截擊連進 <code>2KK</code> 天晴腳。</li>
-<li><strong><code>2LK → 2LP → 5LK</code></strong>：輕鬆確認接流醉拳，被防後的推開距離剛好讓對手的 <code>2MK</code> 揮空，站立即可用 <code>2HP</code> 高傷差合。</li>
+<li><strong>依「換邊與否」及「搬運／削量表」選擇路線</strong>：發動瞬間看對手動力量表，量表充裕就選傷害搬運路線（如不換邊 <code>前跳中腳 → 前步 → 蹲重拳 → 輕空間門 → 前步 → 站重拳 → 中拐袋魔 → 前步 → 史詩（6HK）→ 重風神 → 站重拳</code>；場中想大幅推進也可接 <code>5MK → SA2 → 前墊步 → 2HP → 中空間門（214MP）→ 前墊步 → 5HK → 5HP → 前跳 j.MK → 6HK</code>）。對手量表偏少則走削量表／動力衝擊路線：重攻擊起手接 <code>前跳中腳 → 前步 → 蹲重拳 → 站重拳 → 動力衝擊 → 戰神</code>；下段起手不換邊可接 <code>2MK → 5HK → 2HP → 5HP → 動力衝擊 → 戰神</code>（版邊 DI 撞牆後可用 <code>6HK</code> 撈起接 <code>前墊步 → 6HK → 中風神</code>），通用換邊削氣則走 <code>2MK → 前跳 → 2HP → 5HP → 動力衝擊</code>。</li>
+<li><strong>防禦時務必「密着」發動，切忌遠距裸放</strong>：推薦以 <code>飛龍濟蘭特一段（5HK~HP）→ SA2</code> 或近身 <code>蹲中拳（2MP）→ SA2</code> 密着發動（中距離也可先用 <code>生綠衝 4MP</code>，被防 <code>+3</code> 且推開量極小來切入）；若在非連防或尖端距離裸開，對手擋住第 1 發暗影後可直接「後跳」避開後續全部暗影，或長按撥擋輕鬆擋下。</li>
+<li><strong>連續防禦、角色體型與破防壓制</strong>：密着啟動後從蹲輕拳（2LP）開始壓住對手跳躍幀並維持連防（切勿加入蹲重腳以免中斷連防）。注意體型差異：對 <strong>JP、桑吉爾夫、沙加特</strong>等高大角色時 <code>2LP → 5MK</code> 可接上方暗影，但對<strong>盧克</strong>等一般身位角色容易打空，須改從 <code>5HP</code> 或 <code>2HP</code> 起手維持連防；對迪傑、桑吉爾夫、瑪莉莎等大型角色也不適合沿用舊式重腳目標連段硬開，建議改用 <code>OD 拐袋魔（236KK）</code> 或貼身 <code>2MP</code> 起手（連段中跳攻擊用 <code>j.HP</code> 較穩）。場中密着面對愛撥擋的對手可打 <code>蹲輕拳 → 蹲中腳</code> 未崩防就轉前摔；版邊密着連打 <code>蹲輕拳 → 蹲中腳</code>（留意這套無空隙上下段硬壓主要在角落對多數角色成立，且對手可按 D 反脫出），一旦破防命中，立刻放重空間門再接 <code>飛龍濟蘭特一段（5HK~HP）→ 輕戰神（22LP）→ 重風神（236HP）</code> 打出毀滅傷害（版邊連段若多次 <code>5HP</code> 接垂直戰神易打空，可改用輕攻擊替代或換向前偏移的中／重戰神修正落點）。</li>
+<li><strong>應對對手開動力反攻（Drive Reversal）</strong>：預判對方要在連防空隙開動力反攻時，故意停手改用「前走防禦／前走摔」——對方開動力反攻（被防 <strong>-6 幀</strong>）就能擋住並用<strong>站輕腳（5LK，5 幀）、站輕拳（5LP，6 幀）或直接懲罰反擊摔</strong>確反，沒開就直接摔中。</li>
 </ul>
-</li>
-<li><strong>打斷搶招與相打（Trade）陷阱</strong>：
+<h3>2. 反牽制（差合／Whiff Punish）練習與時機</h3>
 <ul>
-<li>測試對手是否尊重有利幀：<code>5MP</code>（被防 <strong><code>+2</code> 幀</strong>）後接 <code>2LP</code>（4 幀，2 幀空隙的幀數陷阱，穩贏對手 4 幀搶招）或再接 <code>2MP</code>（6 幀）——就算 <code>2MP</code> 與對手的 4 幀 <code>2LP</code> 同時命中發生相打（Trade），相打後的有利幀仍足夠讓傑米穩定連進 <code>2MK</code>！</li>
-<li><strong><code>5MP → 2MP → 仙姑肘 4HP</code>（Lv3 以上對蹲防）</strong>：<code>2MP</code> 打贏慢速搶招，<code>4HP</code> 後縮拉開距離（特定推距下的持續幀重疊可將原本 <code>-3</code> 幀調整為 <strong>0 幀平手</strong>），接著可微後退用 <code>5HK</code> 懲罰對手試圖用 <code>2MK</code>/<code>5HP</code> 的反搶（看到前跳則改用張弓腳對空）。實戰中也可用 <strong><code>2MP → DR 2MP → 微延遲 2MP</code></strong> 抓習慣延遲搶招的對手。</li>
-</ul>
-</li>
-<li><strong>抓對手防完 <code>DR 2LP</code> 後向後走退</strong>：若發現對手防住 <code>DR 2LP</code> 後習慣直接向後走開逃離壓制，下次改接稍微延遲的 <code>2MK</code> 直接掃倒。</li>
-</ul>
-<h3>2. 點辰（指令投，<code>63214K</code>）使用時機與資源取捨</h3>
-<ul>
-<li><strong>為什麼 <code>+5</code>～<code>+7</code> 幀是黃金區間？</strong>：全遊戲最快一般技是 4 幀 <code>2LP</code>，而傑米「點辰」發生為 <strong>8 幀</strong>。只要取得 <strong><code>+5</code>～<code>+7</code> 幀有利</strong>，對手的空隙只有 1～3 幀，任何搶按都會在發生前直接被點辰抓起來！</li>
-<li><strong>常見黃金進場方式</strong>：
-<ul>
-<li>命中 <code>DR 5HP</code>、<code>DR 4HP</code>、<code>DR 6MK</code>（皆為 <strong><code>+5</code> 幀</strong>），或被防 <code>DR 5MP</code>（<strong><code>+6</code> 幀</strong>）、命中 <code>DR 2LK</code>（<strong><code>+7</code> 幀</strong>）。</li>
-<li>角落輕張弓腳（<code>623LK</code>）擊中後空揮 <code>2HP</code>（<strong><code>+6</code> 幀</strong>）；角落 <code>OD 無影腳</code> 空中擊中落地略微延遲接天晴腳 <code>2KK</code>（約 <strong><code>+5</code>～<code>+6</code> 幀</strong>）；Lv3 升 Lv4 凍結幀時空揮 <code>5LK</code>（約 <strong><code>+6</code>～<code>+7</code> 幀</strong>）。</li>
-<li>安全跳變體：當對手被 <code>j.HP</code> 教育到只敢防禦時，改用安全跳壓極低點 <code>j.LP</code> 或直接用 <code>j.MP</code> 安全跳落地（剛好取得足夠有利幀數），就能直接搶點辰（若對手開始亂按或用模糊輕拳搶招，則改 <code>j.MP</code> 落地接 <code>2HP</code> 形成幀數陷阱或延遲 <code>2MP</code> 抓拆投）。</li>
-</ul>
-</li>
-<li><strong>補正切（Damage Scaling Reset）偷襲與反制意識</strong>：Lv3 以上在流醉拳（<code>236P</code>）第 1 或第 2 段命中時偶爾故意停手，趁對手維持蹲防直接接「點辰」重置傷害補正；但需注意熟練對手在被連段時會刻意「全程按住上（<code>8</code>）」防指令投，若對手起跳應立即改回打完連段或改用延遲打擊抓跳，切忌無腦重複使用。另在 SA2 綠衝 <code>2HP</code> 接輕攻擊後突然中斷改重疊 DI 撞牆，或在角落輕張弓腳／輕爆廻收尾後空揮 <code>5LK</code> 消幀再按 DI 假裝安全跳偷襲，亦是針對防守過於死板對手的奇招（遇到反應快的對手容易被反 DI，僅作偶爾變奏）。</li>
-<li><strong>斬殺 vs 省資源</strong>：普通點辰命中（<strong><code>+8</code> 幀</strong>）可直接目押接 <strong>蹲重拳（<code>2HP</code>，8 幀）</strong> 打完整高傷連段（官方設定從第 3 擊才開始計算連段補正，火力極高）；不打算花氣時，簡單接 <code>5LK &gt; 623LK</code> 拿安全跳，或接 <code>2MP</code>／<code>5LK</code> 取消流醉腳飲酒（若想在角落改以幻醉舞 <code>2HK~HK~P</code> 收尾喝一杯並留有約 <code>+4</code> 幀壓起身，需先接 <code>2HP</code> 進綠衝連段再帶入）。OD 點辰（命中 650 傷害並造成崩潰）因後續連段補正較重，通常留作直接取消 <strong>SA3 月牙叉砲</strong> 斬殺時使用。</li>
-</ul>
-<h3>3. 安全跳、壓持續設置與防跳躍對策</h3>
-<ul>
-<li><strong>通用安全跳收尾</strong>：製造剛好約 <strong><code>+42</code> 幀</strong>有利的擊倒（如輕爆迴 <code>236LK</code>、輕張弓腳 <code>623LK</code>、角落天晴腳 <code>2KK</code> 或輕流醉腳擊倒後），前跳按住上＋跳攻擊即可正常重疊壓制，同時就算對手起身直接凹 OD 無敵技，落地後也剛好來得及防禦，且可混用「空跳下段 <code>2LK</code>」或「空跳點辰」做多擇；<code>5HK</code> 懲罰反擊後在角落亦可接 <code>2HP → 5HP → 重張弓腳（623HK）</code>。</li>
-<li><strong>SA3 月牙叉砲（非 CA）後的穩定追打設置</strong>：改用「生綠衝 → 略微延遲的 <code>2HP</code>」起手，可穩定分出三條路：
-<ul>
-<li>接 <code>5HK</code>：保證穩定前跳 <code>j.HP</code> 安全跳。</li>
-<li>接輕／中醉疾步（<code>214LP</code> / <code>214MP</code>）→ 幻醉舞（<code>2HK~HK~P</code>）：穩拿 1 級醉意並繼續壓制。</li>
-<li>接 <code>2LP → 取消動力衝擊（DI）</code>：針對無 SA 量表的燒盡（Burnout）對手是極難防範的破防重置。</li>
-</ul>
-</li>
-<li><strong>針對特定角色的安全跳（本田／瑪莉莎）</strong>：一般 <code>j.HP</code> 安全跳容易輸給本田的 OD 頭槌；改用「<strong>重爆迴（<code>236HK</code>）</strong>」收尾並最速前跳 <code>j.HP</code>，不但會從本田 OD 頭槌上方壓過閃開判定並大確反，對瑪莉莎出架式防禦時也會直接跳過頭頂落到她身後拿大有利幀！</li>
-<li><strong>雙模式連投循環、生 DR <code>2MP</code>／<code>2LP</code> 複合與防前跳「按住上」技巧</strong>：傑米在角落同時具備「前走摔」與「前墊步摔」兩種循環；但改用<strong>生 DR 接 <code>2MP</code></strong>（耗氣極低）即使被防仍處於大幅有利且在投距內，對手搶招被打康可接 <code>5MP</code>、發生相殺（Trade）仍可接 <code>2MK</code> 拿安全跳！若預期對手要起身凹 OD 昇龍，改用 <strong><code>DR 2LP</code> 假動作＋拉住防禦延遲按「前投」</strong>（務必用前投避免把人丟出角落）並複合 <code>5LK → 2LP</code> 抓揮空輕拳；在場中開生 DR 跑過去時則觀察受身方向——原地受身照常投／<code>2MP</code>，後受身改按 <code>6HK</code> 或 <code>6MK</code> 追擊。對付習慣前跳逃離角落的對手，可在走前按投同時<strong>「按住上（Hold Up）」</strong>，若投空會在第一幀自動後跳，接著綠衝 <code>2LP</code> 鑽過下方換邊把人關回角落！若在角落前摔選擇取消喝一杯，喝完雖握有 <code>+7</code> 幀有利但距離會落於投距之外，對手起身最常專注完美撥擋重疊的 <code>5MK</code>，實戰應交替混入直接生綠衝貼身或微前走破除對手節奏。</li>
-<li><strong>圓月腳（<code>6MK</code>，Lv2 解鎖）進階立回</strong>：喝 2 杯酒解鎖 <code>6MK</code> 目標連段後，<code>6MK</code> 本身的前進距離會大幅暴增且帶有短暫<strong>空中判定（Airborne）</strong>，不僅能在立回跳過對手的下段牽制（如 Ken <code>2MK</code>）或 Ed 的遠距離 <code>5MK</code>（命中可達 <code>+6/+7</code> 接 <code>2MK</code>），還能直接跳過並反打「春麗霸山蹴」、「Cammy Hooligan 滑行（+2）」與「豪鬼百鬼襲滑行（+2）」三種低打點突進技並免費喝酒！</li>
-<li><strong>角落 CA 後與中段不喝酒／動力反攻壓起身</strong>：角落以 CA 擊倒且對手無氣又處於 Burnout 狀態時，可直接出 DI（對手無法跳出也無法解）。另外在角落用中段目標連段（<code>6MK</code> TC）擊倒對手後若選擇<strong>不喝酒</strong>（<strong><code>+31</code> 幀</strong>；喝酒是 <code>-1</code>），可改為<strong>空揮 <code>5LK</code> 後略微延遲再接 <code>5MP</code></strong> 來打出大幅有利的持續重疊（因現行版本 <code>2MP</code> 揮空硬直增加 2 幀變成 23 幀，舊版空揮 <code>2MP</code> 僅剩 <code>+8</code> 幀而失去持續重疊；飲酒 4 杯時相關壓制亦有 <code>+2</code> 幀打摔擇；另中版張弓腳 <code>623MK</code> 擊倒後若對手後受身，空揮 <code>5LP</code> 剛好停在 <code>6MK</code> 最遠端奇襲）。而在<strong>角落使用動力反攻（Drive Reversal）擊中對手</strong>可獲高達 <strong><code>+23</code> 幀</strong>，可直接壓 <code>6MK</code>（命中 +3～+5／被防 -1）或<strong>空揮 <code>2LP</code> 消幀接 <code>5MP</code></strong>（壓持續使 <code>5MP</code> 被防從原本 <code>+2</code> 提升至 <strong><code>+3</code> 幀</strong>，且剛好可用單發掃腿抓對手 <code>2MK</code> 空振）。若對方在版邊想跳走，新版昇龍高點命中直接取消 SA1 可兼顧傷害、喝酒且空中命中後獲 <strong><code>+7</code> 幀</strong>優勢重回壓制；版邊用幻醉舞（<code>2HK~HK~P</code>）收尾續酒後（約 <strong><code>+4</code> 幀</strong>），若對手起身搶下段擔心 <code>5MP</code> 距離或後續接技不穩，可直接改用 <code>2MP</code> 確認接 OD 醉疾步。</li>
-</ul>
-<h3>4. 動力衝擊（DI：獨尊擊 <code>HPK</code>）與反制動力反攻（Drive Reversal）複合技巧</h3>
-<ul>
-<li><strong>反制 Drive Reversal 的「<code>2LK</code> 複合（Option Select）」</strong>：《快打旋風 6》中 <code>2LK</code> 幾乎無法取消必殺技或 SA，利用這項規則可打出「<strong><code>2LK</code> → 預先輸入 <code>SA1</code> → <code>5LK</code> → <code>5LK</code> → 張弓腳（DP）</strong>」複合序列：當對手正常防禦或被 <code>2LK</code> 命中時，系統會忽略 <code>SA1</code> 正常接出 <code>5LK</code> 繼續壓制確認；一旦對手在 <code>2LK</code> 出手時發動 <strong>Drive Reversal</strong> 導致 <code>2LK</code> 揮空，預先輸入的 <code>SA1</code> 會立刻發動並直接確反！若想省下 SA 量表，也可改為「<strong><code>2LK</code> → 輸入 <code>Parry</code> → <code>2LP</code>（進目標連段）</strong>」，只要對手出 Drive Reversal 讓 <code>2LK</code> 揮空，就會自動觸發<strong>完美撥擋（Perfect Parry）</strong>！另外在 <code>2LK &gt; 5LK &gt; 5LK</code> 壓制拉開距離後，也可在連段後方預先輸入 <strong><code>OD 醉疾步（OD 推掌）</code></strong> 抓對手搶按 <code>2MP</code> 揮空（Whiff Punish），整體風險比單押 <code>4HP</code> 更安全。</li>
-<li><strong>破甲與反起身 DI</strong>：<code>5HP</code> 三段直接打破只有 2 次霸體的 DI；使用 <code>DR 5HP</code> 壓起身時因收招快，就算對手起身按 DI 也來得及反按 DI。</li>
-<li><strong>角落燒盡（Burnout）必中暈眩</strong>：對手處於燒盡且無 SA 量表時，在角落擊倒後直接壓起身 DI 必然暈眩，讓傑米免費喝一口酒再接跳入大連段。若對手還在防禦中，用 <code>DR 2HP → DI</code> 這類連防過緊的路線會變成真連防而無法觸發撞牆暈眩，改用 <strong><code>5HP</code>（前兩段）或一般重攻擊取消 DI</strong> 才會留下微小空隙觸發上牆暈眩！</li>
-<li><strong>角落省氣確反與被壓反打換邊</strong>：在角落主動打中 DI 時，改用 <code>5LK → 5HP → 天晴腳 2KK</code> 可省下 2 格動力量表並拿到良好起身有利幀。若自己在角落反打 DI 命中對手，可用<strong>「垂直跳 <code>j.HK</code> → 前墊步鑽過對手下方」</strong>直接換邊逃出角落（Lv2 換邊後還能接輕爆迴直接帶入安全跳，瞬間反客為主；此換邊法也適用於 OD 點辰，差別僅在於改用「前跳 <code>j.HK</code>」）。</li>
-</ul>
-<h3>5. 訓練模式核心練習菜單</h3>
-<ul>
-<li><strong>防禦反擊連攜測試</strong>：開啟訓練模式「防禦反擊（Block Reversal）」分別設定 <code>2LP×2</code>、<code>2MK</code>、前投與前跳，實測輕攻擊連攜接 <code>4HP → 5HP（複合取消）</code> 或 <code>5MK → 中流醉拳 → 5HK</code> 是否在正確節點自動觸發或打斷對手；練習 <code>5MP → 2MP → 4HP</code> 連攜時則設定隨機觸發「<code>2MK</code>、<code>5HP</code>、前跳」，養成看到前跳改對空、看到地上搶招才按 <code>5HK</code> 差合的反應。</li>
-<li><strong>4 軌同起手隨機反應訓練</strong>：錄製 4 條「相同微前走起手」的隨機動作（例如：原地面對 <code>2MK</code> 揮空、前跳入、生綠衝突進、以及無動作待命），專門練習以 <strong><code>2MP</code></strong> 攔截綠衝並以 <strong><code>623K</code></strong> 對空，建立實戰級肌肉記憶。</li>
+<li><strong>怎麼練</strong>：把訓練假人設成韓蛛俐，跟著假人前後移動，維持「對方站中腳剛好揮空、自己站中腳（5MK，8 幀）或站重拳（5HP，12 幀）能打到」的距離。</li>
+<li><strong>實戰抓時機</strong>：當你的站中腳或蹲中腳尖端打在對手防禦上、把對方稍微推開時，對手常會按招搶反擊，這就是後退一步抓差合的黃金機會（站重拳打出懲罰反擊高達 <strong>+25 幀</strong>，可直接開生綠衝打全套！）。</li>
+<li><strong>什麼時候別硬狙差合</strong>：JP 後退走速較慢，遇到前走極快的角色，或是自己已經退到版邊時，別硬退等差合，應改用主動牽制（蹲中腳、蹲中拳）頂住空間。</li>
 </ul>
 <hr />
-<h2>五、現代模式傑米（Modern Jamie）表現</h2>
+<h2>八、各角色對戰小抄</h2>
 <ul>
-<li><strong>優勢與操作門檻</strong>：現代傑米擁有一鍵對空（<code>前＋SP</code> 張弓腳）、Lv2 解鎖「<code>下＋SP</code>」一鍵爆迴穿波、Lv3 解鎖「<code>後＋SP</code>」一鍵點辰指令投，以及 Lv1 解鎖「前跳 <code>＋SP</code>」無影腳（按住 Assist 出 OD 版）；單鍵對空昇龍操作非常輕鬆，想針對環境大量 JP 找副角色練的人不妨試試看現代傑米。不過因為少了關鍵的 <strong><code>2MP</code>（蹲中拳）</strong> 與 <strong><code>5MK</code>（站中腳）</strong>，安全跳又常需手動輸入輕張弓腳（<code>623L</code>），且須依醉意等級（0～4 杯）切換連段與「喝酒 vs 壓起身」的判斷，仍需一定練習量（整體上限仍以經典模式較高）。</li>
-<li><strong>「狂飲流」與「壓起身延續流」節奏切換</strong>：
-<ul>
-<li>純粹不管戰況都先喝到 Lv4 的「狂飲流」雖適合初學者入門，但打到高段位容易因放棄壓起身而卡關；建議採<strong>分段配比</strong>：醉意 Lv2 以前連段收尾優先喝酒；升上 Lv2 以後改用張弓腳或爆迴接綠衝／安全跳壓起身，只在「<strong>前摔按住喝</strong>」、「<strong>後摔拉開喝</strong>」或「<strong>蹲重腳派生幻醉舞（<code>2HK~HK~P</code>）命中時</strong>」才順便喝酒。</li>
-</ul>
-</li>
-<li><strong>現代模式實用招式與連段速查</strong>：
-<ul>
-<li><strong>輔助輕攻擊連打（<code>Assist＋弱</code>）</strong>：自動接續流醉腳喝酒且被防自動停招十分安全，但距離太遠第 2 段易揮空，建議貼身使用；最速 4 幀起手搶招則用 <code>下弱（2LP）→ 前＋SP</code>。</li>
-<li><strong>輔助中攻擊（<code>Assist＋中</code>）</strong>：本體為 <code>2MK</code>，適合中距離立回牽制，連按至 <code>後＋SP</code> 確認命中即可喝酒（第 1 段流醉拳被防 <code>-6</code> 幀、第 2 段被防 <code>-11</code> 幀，若被防建議改連打至被防 <code>-3</code> 幀安全的 OD 版）。</li>
-<li><strong>萬用大傷與突進</strong>：<code>下強（2HP）→ 強醉疾步</code>（可再接 SA3）適用於反 DI、DI 撞牆、跳強或點辰命中後；醉疾步（<code>214＋攻擊</code>）初學者建議多用任何距離被防皆安全（<code>-3</code> / <code>-1</code> 幀）的重版或 OD 版。</li>
-</ul>
-</li>
+<li><strong>對 嘉米（Cammy）</strong>：用<strong>站重拳（5HP）</strong>或<strong>史詩（6HK）</strong>把空中的嘉米打浮空，並嚴防她的極限技版螺旋箭與流氓組合技穿波，就能有效阻止她近身。</li>
+<li><strong>對 傑米（Jamie）</strong>：少在無保護下亂丟拐袋魔，不讓他在遠處免費喝茶（魔身）；面對傑米的突進可用原地垂直跳閃避反制，抓準傑米貼身破綻打差合確反並帶入 SA3 重創。</li>
+<li><strong>對 盧克（Luke）</strong>：盧克發波後常接前步或綠衝，可用<strong>完美撥擋接生綠衝（弾ジャスパラッシュ）</strong>反打 <code>2MK</code>（抓後退）或尖端 <code>3HP</code>；中距離看到強蓄力衝拳（Flash Knuckle），在盧克沒有 SA3 時果斷用 Drive Impact 截擊（有 SA3 時勿輕易按 DI），見到生綠衝想接 Suppressor 可預置垂直跳反制。小心他的 OD 噴沙與 SA1 遠距懲罰施法；被壓起身時因盧克愛用垂直跳騙招，先顧好 <code>2HP</code> 對空、別無腦按失憶。</li>
+<li><strong>對 本田（E. Honda）</strong>：理論上近距離蹲重拳能打贏百貫落，對頭槌也可用完美撥擋或連打 <code>↓</code> 準備 OD 失憶應對，但切勿在半場無腦放暗影以免被頭槌直接穿過。</li>
+<li><strong>對 肯（Ken）</strong>：肯的中距離爆發力極強，被壓進角落時可適時利用<strong>極限技版失憶（22KK）</strong>或 <strong>SA1 混沌黑神</strong>打斷他的迅雷腳與連投壓制。</li>
+<li><strong>對 金伯莉（Kimberly）</strong>：遠距離緊盯她的彩煙炸彈與瞬移突襲，看得到就用站重拳或對空技打落，中距離多用<strong>後中拳（4MP，8 幀）</strong>截擊她的各種爆發逼近；被貼身時善用後摔換邊與 4 幀蹲輕拳搶回回合。</li>
+<li><strong>對 阿鬼（A.K.I.）</strong>：維持遠距戰神（地刺）壓制她的凶雙襲與鑽地，並可用<strong>拐袋魔假動作（236[K]）</strong>誘導並及時防禦反擊她的毒爪突進；貼身被壓時可用失憶反制她的蛇頭鞭衍生與綁縛指令投。</li>
+<li><strong>對 拜森（將軍 M. Bison）／桑吉爾夫（Zangief）</strong>：打拜森時幾乎不太需要開空間門（裂縫在該對局用處不大），反而要多用 <code>5HP</code> 等拳腳控制微妙距離與抓對空；打桑吉爾夫等角色時，在適當距離開空間門則相對安全且好用。</li>
+<li><strong>對 豪鬼（Akuma）／蓋爾（Guile）</strong>：面對豪鬼空中斬空波動拳可用 <code>5HK</code> 截擊或拉開距離放 <strong>OD 拐袋魔（236KK）</strong>；對戰蓋爾時也多靠 <code>OD 拐袋魔（236KK）</code> 強行拉開距離或壓過音速波。</li>
+<li><strong>對 達爾西姆（Dhalsim）／艾德（Ed）</strong>：對達爾西姆時 SA2 效果較有限，建議優先存滿三格氣用 <strong>SA3</strong> 穿波打斷其牽制；對艾德因其起身常用飛行道具壓制，不建議輕易使用 <code>OD 失憶（22KK）</code> 賭反擊。</li>
+<li><strong>對 布蘭卡（Blanka）／瑪濃（Manon）／拉希德（Rashid）</strong>：用<strong>蹲中拳（2MP）</strong>截擊布蘭卡的水平滾動；對瑪濃小心她能穿過飛行道具的旋轉突進，勿在固定節奏連發波；對拉希德空戰時多用<strong>跳中腳（j.MK）</strong>空對空攔截。</li>
 </ul>
 <hr />
-<h2>常見對局要點（JP／凱爾／瑪莉莎／本田／貝卡）</h2>
+<h2>九、歷代版本改動演進重點</h2>
 <ul>
-<li><strong>對 JP（C77）</strong>：
-<ul>
-<li><strong>下重腳（<code>2HK</code>）幾乎無確反、當萬用差合</strong>：JP 對 Jamie 的 <code>2HK</code> 幾乎很難給出高回報確反——近距離 JP 理論上雖能用 <code>5MK</code> 接綠衝確反，但有效距離極短很容易抓錯失誤（一旦沒確反到就是送 Jamie 喝酒）；多數情況 JP 頂多改用 <code>2MK</code> 確反，回報遠不如 Jamie 踢中直接喝酒升醉意來得賺。因此地面抓 JP 揮技空振（差合）時，不用想太多直接按 <code>2HK</code> 就對了。</li>
-<li><strong>生綠衝穿波與「綠衝偷喝」心理戰</strong>：<code>OD 醉疾步</code> 可穿過 JP 的分身幽靈；JP 地刺接空間門／飛行道具並非無縫連防，防住地刺後立刻開 <strong>DR 接 <code>6HK</code></strong> 或 <code>5HP</code> 可直接衝過空隙打斷！尤其生綠衝 <code>6HK</code> 距離極長（接近端到端都能摸到），JP 只要敢發飛行道具就會直接穿波打出 Punish Counter，接著再接 <code>2MK</code> 連段並順便喝酒。正因這層壓力，JP 看到 Jamie 開綠衝往往不敢亂放波或地刺，Jamie 可反過來利用心理壓力「<strong>開綠衝過去什麼都不按直接偷喝一口</strong>」，進退都能累積酒量；而綠衝 <code>5HP</code>（包含暗轉與 Parry 幀在內反應窗口極短，幾乎不可能用 4 幀小技點掉）不僅能當壓制盾牌，和 JP 飛行道具撞在一起也能直接潰掉並接 <code>2HP</code> 打滿。</li>
-<li><strong>喝 1 層酒解鎖「無影腳」打亂對空 ＋ Lv.4 OD 流醉拳差合</strong>：JP 原本的 <code>2HP</code> 對空非常強勢，但 Jamie 只要喝 1 口酒解鎖無影腳（<code>j.214K</code>），就能改變空中落地時機與軌道，專門釣出 JP 的 <code>2HP</code> 空振再反打 Punish Counter；除了直接踢或改用 OD 版硬撞、落在 JP 身前誘騙對方按 <code>2HP</code> 之外，還能假裝要喝酒實則突然前跳突襲，讓 JP 在防綠衝、防喝酒與防變速跳入間顧此失彼。升到 <strong>Lv.4</strong> 後，對上 JP 各類遠距離牽制技幾乎都能直接用 <strong>OD 流醉拳（<code>236PP</code>，發生僅 13 幀）</strong> 做差合，打中對手招式根部且 Punish Counter 還有 <strong><code>+8</code> 幀</strong>可直接接 <code>2MK</code> 帶入大連段。</li>
-<li><strong>空間門與 OD 當身（Amnesia）對策</strong>：看到空間門（Departure）後改聽傳送音效準備張弓腳（DP）對空，避免被傳送空跳投騙 Parry。壓 JP 起身疊招後若對方開出 OD 當身，Jamie 可用「<code>5MP</code> 接輕拳再出昇龍（張弓腳）」利用無敵時間剛好穿過去，逼迫 JP 必須猜要不要跳走，不跳的話 Jamie 就能順手直接摔。</li>
-</ul>
-</li>
-<li><strong>對 凱爾（Guile）</strong>：開局若凱爾保守放輕音波手刀（Sonic Boom），可先抓安全空檔喝上 Lv1 並優先升至 Lv2（有了無影腳與爆迴才好突破彈幕）。面對凱爾連發氣功時，<strong>別每次都按 Parry 消波</strong>（消掉後他立刻能再發下一發），可改用垂直跳或短距離輕版無影腳越過氣功，利用「場上同時只能存在一發 Sonic Boom」的規則暫時封鎖他發波並趁機前移搶空間，同時提防對手突然開綠衝近身；當凱爾出氣功盾（Sonic Blade）時，其下半身受擊框會向外擴大，可在安全距離直接用 <code>2HK</code> 或 <code>2MK</code> 踢腳尖確反！</li>
-<li><strong>對 瑪莉莎（Marisa）／本田（E. Honda）／貝卡（M. Bison）</strong>：對瑪莉莎（無 OD 無敵技、架式怕投、SA1 無防投無敵）在角落 Burnout 無氣時，可用無法跳出的連段接 DI（如 <code>5HK &gt; DI</code> 或 <code>2HP &gt; DI</code>）將殺；中距離面對她蓄力短劍（Gladius，1 次霸體）或普通防禦架式（長盾），傑米最強的解法是直接使用 <strong>5 幀 <code>5HP</code></strong>（多段打擊直接擊碎霸體並打出懲罰反擊 <strong><code>+5</code> 幀</strong>接目標連段；普通版架式也怕下段，OD 版架式雖能防下段但一樣可用<strong>摔</strong>直接破，或用安全跳混搭空跳摔）；面對最佳距離被防 <code>+4</code> 的<strong>步兵陣（超人拳）</strong>，除直接對空外，也可用 5 幀 <code>5LP</code>（點掉接掃腿強制倒地搶回近身）或 <code>5HP</code> 攔截，並用 <code>2MP</code> 確反其常態前撲動作；實戰中也可活用 <strong>OD 無影腳</strong>躲避摔技並趁機喝兩口酒。對本田完美撥擋頭槌／百貫落接 <code>5HK</code> 免費喝兩杯後，<strong>切忌立刻開 DR 衝過去</strong>（會撞上頭槌），應改為再次準備 Parry 或原地垂直跳誘騙反打；普通頭槌被防彈開後，改按 <code>2MK</code> 可打贏本田反搶輕拳。對貝卡在身中炸彈（精神地雷）爆炸後面臨的綠衝貼身壓制（走投或 <code>4HK</code> 二擇），最穩健的脫身選擇是直接輸入<strong>後跳輕拳（<code>j.LP</code>）或後跳重腳（<code>j.HK</code>）</strong>，能同時安全躲開投技並擋下 <code>4HK</code>。</li>
+<li><strong>防守與牽制削弱（迫使 JP 更講求立回精準度）</strong>：蹲重拳（2HP）移除對空無敵判定，大幅提高被跳入時的防守風險；蹲中拳（2MP）、蹲中腳（2MK）、蹲重腳（2HK）揮空後的受擊框變大（更容易被對手抓差合）；極限技版失憶（22KK）成功後連段增加 50% 起手補正且場中後摔不再確定；普通版 <strong>SA3 禁忌</strong>命中後的起身有利幀由 44 幀縮減為 <strong>23 幀</strong>（<strong>CA 關鍵超必殺技</strong>則維持 <strong>44 幀</strong>）。</li>
+<li><strong>進攻銜接強化與新路線</strong>：站中腳（5MK）出招前受擊框縮小；<strong>史詩（<code>6HK</code>）</strong>追擊判定改動後，純壓制力甚至比第一季更強；<strong>極限技版風神（OD Stribog，236PP）</strong>發生由 22 幀加快至 <strong>19 幀</strong>，且第一段可取消 SA2/SA3；<strong>極限技版出發-暗影（OD 空間門引爆）</strong>與連段中接<strong>擁抱（214K）</strong>的路線獲得拓展，讓 JP 在有動力量表與空間門時的爆發力與壓制力依然穩居前段強角。</li>
+<li><strong>S4 賽季與 8 月更新微調（S4 調整，建議以訓練模式實測確認）</strong>：近距離逼防（Proximity Block）機制微調，站立重拳等招式運作時對手可更快走出防禦範圍；部分必殺技可透過拉前、拉後決定強度，防禦動作與部分受擊倒地時間微調，命中後可透過重拳或蹲中腳（2MK）追擊，但在特定攻擊被命中後無法再用投技反擊對手（整體反擊傷害仍在全角色前列，惟實戰細節建議於訓練模式實測確認）。</li>
 </ul>
 <hr />
 <h2>關鍵招式幀數數據</h2>
@@ -227,7 +308,6 @@
 <thead>
 <tr>
 <th style="text-align: left;">招式名稱（指令）</th>
-<th style="text-align: center;">解鎖</th>
 <th style="text-align: center;">發生</th>
 <th style="text-align: center;">持續</th>
 <th style="text-align: center;">硬直</th>
@@ -235,436 +315,410 @@
 <th style="text-align: center;">被防</th>
 <th style="text-align: center;">取消</th>
 <th style="text-align: center;">傷害</th>
-<th style="text-align: left;">實戰關鍵與官方備註</th>
+<th style="text-align: left;">實戰應用與應對重點</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>站輕拳（<code>5LP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>5</strong></td>
-<td style="text-align: center;">5-6</td>
-<td style="text-align: center;">7</td>
-<td style="text-align: center;"><strong>+5</strong></td>
-<td style="text-align: center;"><strong>0</strong></td>
-<td style="text-align: center;">C</td>
+<td style="text-align: center;"><strong>6 幀</strong></td>
+<td style="text-align: center;">6-8</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;"><strong>+4</strong></td>
+<td style="text-align: center;"><strong>-2</strong></td>
+<td style="text-align: center;">C（連按）</td>
 <td style="text-align: center;">300</td>
-<td style="text-align: left;">近身被防平幀；Lv1 以上可派生銳鐘打</td>
+<td style="text-align: left;">近身解圍與連按取消起手；綠衝後命中 +8、被防 +2</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>站輕腳（<code>5LK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>5</strong></td>
-<td style="text-align: center;">5-6</td>
+<td style="text-align: center;"><strong>5 幀</strong></td>
+<td style="text-align: center;">5-7</td>
 <td style="text-align: center;">11</td>
 <td style="text-align: center;"><strong>+3</strong></td>
-<td style="text-align: center;"><strong>-1</strong></td>
+<td style="text-align: center;"><strong>-2</strong></td>
 <td style="text-align: center;">C</td>
 <td style="text-align: center;">300</td>
-<td style="text-align: left;">可連按取消與必殺取消；生綠衝滑行極遠</td>
+<td style="text-align: left;">5 幀確反，可取消必殺技</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>站中拳（<code>5MP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>8</strong></td>
-<td style="text-align: center;">8-11</td>
-<td style="text-align: center;">14</td>
-<td style="text-align: center;"><strong>+6</strong></td>
-<td style="text-align: center;"><strong>+2</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">600</td>
-<td style="text-align: left;"><strong>唯一原生正幀（+2）主力技</strong>；<code>DR 5MP</code> 被防 <strong>+6</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong></td>
+<td style="text-align: center;">12-14</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;"><strong>+1</strong></td>
+<td style="text-align: center;"><strong>-6</strong></td>
+<td style="text-align: center;">僅暗影</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">中遠距離長牽制，<strong>被防 -6</strong></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>站中腳（<code>5MK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>9</strong></td>
-<td style="text-align: center;">9-11</td>
-<td style="text-align: center;">17</td>
-<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;"><strong>8 幀</strong></td>
+<td style="text-align: center;">8-10</td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;"><strong>+3</strong></td>
 <td style="text-align: center;"><strong>-3</strong></td>
 <td style="text-align: center;">C</td>
 <td style="text-align: center;">600</td>
-<td style="text-align: left;">起手受擊框後縮閃 <code>2MK</code>；揮空 +1F</td>
+<td style="text-align: left;">中距離主力戳擊；綠衝後命中 <strong>+7</strong>、被防 <strong>+1</strong></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>站重拳（<code>5HP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>5</strong></td>
-<td style="text-align: center;">5-14</td>
-<td style="text-align: center;">20</td>
-<td style="text-align: center;"><strong>+1</strong></td>
+<td style="text-align: center;"><strong>12 幀</strong></td>
+<td style="text-align: center;">12-13</td>
+<td style="text-align: center;">22</td>
+<td style="text-align: center;"><strong>+3</strong></td>
 <td style="text-align: center;"><strong>-3</strong></td>
 <td style="text-align: center;">C</td>
-<td style="text-align: center;">900</td>
-<td style="text-align: left;">5F 三段掌擊（前兩段可 C，破 DI）；<code>DR 5HP</code> 被防 <strong>+1</strong></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">對空強制浮空；<strong>PC 時獲得 +25 幀大有利</strong></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>站重腳（<code>5HK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>15</strong></td>
-<td style="text-align: center;">15-17</td>
-<td style="text-align: center;">21</td>
-<td style="text-align: center;"><strong>+3</strong></td>
-<td style="text-align: center;"><strong>-5</strong></td>
-<td style="text-align: center;">C</td>
+<td style="text-align: center;"><strong>12 幀</strong></td>
+<td style="text-align: center;">12-15</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;"><strong>+7</strong></td>
+<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;">僅暗影／派生</td>
 <td style="text-align: center;">800</td>
-<td style="text-align: left;"><strong>PC 造成崩潰（Crumple）</strong>；空中命中強制浮空</td>
+<td style="text-align: left;"><strong>唯一常態被防正幀（+2）普通技</strong>；命中 +7 可目押 <code>2MP</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲輕拳（<code>2LP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: center;"><strong>4 幀</strong></td>
 <td style="text-align: center;">4-5</td>
-<td style="text-align: center;">9</td>
-<td style="text-align: center;"><strong>+5</strong></td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;"><strong>+4</strong></td>
 <td style="text-align: center;"><strong>-1</strong></td>
-<td style="text-align: center;">C</td>
-<td style="text-align: center;">250</td>
-<td style="text-align: left;">最速 <strong>4 幀</strong>搶招技；<code>DR 2LP</code> 被防 <strong>+3</strong></td>
+<td style="text-align: center;">C（連按）</td>
+<td style="text-align: center;">300</td>
+<td style="text-align: left;"><strong>最速 4 幀起手</strong>；綠衝被防 +3</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲輕腳（<code>2LK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>5</strong></td>
-<td style="text-align: center;">5-6</td>
-<td style="text-align: center;">11</td>
-<td style="text-align: center;"><strong>+3</strong></td>
-<td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>6 幀</strong></td>
+<td style="text-align: center;">6-7</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;"><strong>-2</strong></td>
+<td style="text-align: center;">連按／暗影</td>
 <td style="text-align: center;">200</td>
-<td style="text-align: left;">5F 下段，僅連按取消接 <code>2LP</code>/<code>5LK</code>；<code>DR 2LK</code> 被防 <strong>+1</strong></td>
+<td style="text-align: left;">6 幀下段，可連按取消接 <code>5LP</code> 或 <code>2LP</code></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲中拳（<code>2MP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>6</strong></td>
-<td style="text-align: center;">6-8</td>
-<td style="text-align: center;">13</td>
-<td style="text-align: center;"><strong>+5</strong></td>
-<td style="text-align: center;"><strong>-1</strong></td>
+<td style="text-align: center;"><strong>7 幀</strong></td>
+<td style="text-align: center;">7-10</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;"><strong>+6</strong></td>
+<td style="text-align: center;"><strong>-2</strong></td>
 <td style="text-align: center;">C</td>
 <td style="text-align: center;">600</td>
-<td style="text-align: left;">揮空 +2F；<code>DR 2MP</code> 被防 <strong>+3</strong>、命中 <strong>+9</strong></td>
+<td style="text-align: left;">命中 <strong>+6</strong> 可目押 <code>5LP</code>/<code>5LK</code>；<strong>被防 -2 安全</strong></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲中腳（<code>2MK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>7</strong></td>
-<td style="text-align: center;">7-9</td>
-<td style="text-align: center;">18</td>
-<td style="text-align: center;"><strong>-1</strong></td>
-<td style="text-align: center;"><strong>-6</strong></td>
-<td style="text-align: center;">C</td>
-<td style="text-align: center;">500</td>
-<td style="text-align: left;">7F 可取消下段；單發被防 <code>-6</code></td>
+<td style="text-align: center;"><strong>9 幀</strong></td>
+<td style="text-align: center;">9-11</td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;"><strong>+3</strong></td>
+<td style="text-align: center;"><strong>-3</strong></td>
+<td style="text-align: center;">僅暗影</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;">遠距離下段牽制（不可取消綠衝）</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲重拳（<code>2HP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>8</strong></td>
-<td style="text-align: center;">8-12</td>
-<td style="text-align: center;">23</td>
-<td style="text-align: center;"><strong>0</strong></td>
-<td style="text-align: center;"><strong>-8</strong></td>
+<td style="text-align: center;"><strong>9 幀</strong></td>
+<td style="text-align: center;">9-14</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;"><strong>+1</strong></td>
+<td style="text-align: center;"><strong>-6</strong></td>
 <td style="text-align: center;">C</td>
-<td style="text-align: center;">900</td>
-<td style="text-align: left;">命中強制站立；單發被防 <code>-8</code></td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">主力對空技與連段中繼（<strong>強制站立</strong>）；地面被防 <strong>-6</strong></td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>蹲重腳（<code>2HK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>9</strong></td>
-<td style="text-align: center;">9-15</td>
-<td style="text-align: center;">28</td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-11</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;">兩段掃倒；被防 <strong>-11</strong>；可派生幻醉舞喝酒</td>
+<td style="text-align: center;"><strong>10 幀</strong></td>
+<td style="text-align: center;">10-12</td>
+<td style="text-align: center;">21</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-6</strong></td>
+<td style="text-align: center;">不可</td>
+<td style="text-align: center;">900</td>
+<td style="text-align: left;">遠距離下段掃倒；PC 轉為強制倒地</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>天晴腳（<code>2KK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>9</strong></td>
-<td style="text-align: center;">9-11</td>
-<td style="text-align: center;">22</td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-8</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">600</td>
-<td style="text-align: left;"><strong>僅命中時可取消跳躍</strong>；被防 <code>-8</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>幻醉舞（<code>2HK~HK~P</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>12</strong></td>
-<td style="text-align: center;">12-14</td>
-<td style="text-align: center;">43</td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-28</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">500</td>
-<td style="text-align: left;">第 2 段踢擊被防 <strong>-28</strong>；第 3 段飲酒總長 60F</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>落星腳（<code>6MK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>22</strong></td>
-<td style="text-align: center;">22-24</td>
-<td style="text-align: center;">20</td>
-<td style="text-align: center;"><strong>+1</strong></td>
-<td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">600</td>
-<td style="text-align: left;">22F 中段；<code>DR 6MK</code> 被防 <strong>+1</strong>、命中 <strong>+5</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>仙姑肘（<code>4HP</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>18</strong></td>
-<td style="text-align: center;">18-21</td>
-<td style="text-align: center;">20</td>
-<td style="text-align: center;"><strong>+1</strong></td>
-<td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: center;">SA</td>
-<td style="text-align: center;">800</td>
-<td style="text-align: left;">受擊框後縮誘招；<code>DR 4HP</code> 被防 <strong>+1</strong>、命中 <strong>+5</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>旋影腳（<code>6HK</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>16</strong></td>
-<td style="text-align: center;">16-18</td>
-<td style="text-align: center;">20</td>
+<td style="text-align: left;"><strong>斷頭台（<code>6MK</code>）</strong></td>
+<td style="text-align: center;"><strong>22 幀</strong></td>
+<td style="text-align: center;">22-23</td>
+<td style="text-align: center;">19</td>
 <td style="text-align: center;"><strong>+3</strong></td>
 <td style="text-align: center;"><strong>-3</strong></td>
-<td style="text-align: center;">SA</td>
+<td style="text-align: center;">不可</td>
+<td style="text-align: center;">700</td>
+<td style="text-align: left;"><strong>中段攻擊</strong>；綠衝後<strong>命中 +7、被防 +1</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>惡作劇（<code>3HP</code>）</strong></td>
+<td style="text-align: center;"><strong>16 幀</strong></td>
+<td style="text-align: center;">16-18</td>
+<td style="text-align: center;">31</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-14</strong></td>
+<td style="text-align: center;">不可</td>
 <td style="text-align: center;">900</td>
-<td style="text-align: left;">突進踢；<code>DR 6HK</code> 被防 <strong>+1</strong></td>
+<td style="text-align: left;">遠距下段掃堂；<strong>被防 -14 極大破綻</strong></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>銳鐘打（<code>5LP&gt;5LK&gt;5MP</code>）</strong></td>
-<td style="text-align: center;">Lv1+</td>
-<td style="text-align: center;">5/6/8</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">+2/-3/-1</td>
-<td style="text-align: center;"><strong>-3/-8/-10</strong></td>
-<td style="text-align: center;">1,3段 C</td>
-<td style="text-align: center;">300/200/500</td>
-<td style="text-align: left;">第 2、3 段沒確認命中勿亂按（-8/-10）</td>
+<td style="text-align: left;"><strong>史詩（<code>6HK</code>）</strong></td>
+<td style="text-align: center;"><strong>11 幀</strong></td>
+<td style="text-align: center;">11-16</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-5</strong></td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">900</td>
+<td style="text-align: left;">進階對空與浮空追打技（空中命中強制浮空）</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>圓月腳（<code>6MK&gt;MK&gt;P</code>）</strong></td>
-<td style="text-align: center;">Lv2+</td>
-<td style="text-align: center;">22 / 15</td>
+<td style="text-align: left;"><strong>雷箭 一段 / 二段（<code>4MP&gt;MP</code>）</strong></td>
+<td style="text-align: center;"><strong>8 / 10</strong></td>
 <td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">+1 / D</td>
-<td style="text-align: center;"><strong>-3 / -14</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">600 / 600</td>
-<td style="text-align: left;">第 2 段被防 <strong>-14</strong>；第 3 段飲酒總長 61F</td>
+<td style="text-align: center;">16 / 20</td>
+<td style="text-align: center;">+5 / +3</td>
+<td style="text-align: center;"><strong>-1 / -6</strong></td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">500 / 500</td>
+<td style="text-align: left;">裸收第 2 段被防 <strong>-6 幀</strong></td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>酩酊襲（<code>4HP&gt;HP&gt;HK</code>）</strong></td>
-<td style="text-align: center;">Lv3+</td>
-<td style="text-align: center;">18/21/21</td>
+<td style="text-align: left;"><strong>飛龍濟蘭特（<code>5HK~HP~HP/HK</code>）</strong></td>
+<td style="text-align: center;"><strong>20 / 21</strong></td>
 <td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">+1/+1/D</td>
-<td style="text-align: center;"><strong>-3/-11/-20</strong></td>
-<td style="text-align: center;">1 SA, 2 C</td>
-<td style="text-align: center;">800/600/800</td>
-<td style="text-align: left;">第 3 段角落命中<strong>撞牆</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>亂醉旋（<code>6HK&gt;4HK&gt;P</code>）</strong></td>
-<td style="text-align: center;">Lv4</td>
-<td style="text-align: center;">16/-/14(4)</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">+3/-/D</td>
-<td style="text-align: center;"><strong>-3/-/-13(-9)</strong></td>
-<td style="text-align: center;">3段 C</td>
-<td style="text-align: center;">900/0/850</td>
-<td style="text-align: left;">延遲派生掌發生 4F（-9、1200 傷）</td>
+<td style="text-align: center;">20 / 22</td>
+<td style="text-align: center;"><strong>+3</strong></td>
+<td style="text-align: center;"><strong>-3 / -4</strong></td>
+<td style="text-align: center;">2段 C / 不可</td>
+<td style="text-align: center;">500 / 1000</td>
+<td style="text-align: left;">第 3 段為中段（<code>HP</code>）／下段（<code>HK</code>）二擇，被防 <strong>-4</strong></td>
 </tr>
 </tbody>
 </table></div>
-<h3>2. 必殺技與超必殺技（SA）</h3>
+<h3>2. 必殺技、超必殺技（SA）與共通系統</h3>
 <div class="tbl"><table>
 <thead>
 <tr>
 <th style="text-align: left;">招式名稱（指令）</th>
-<th style="text-align: center;">解鎖</th>
 <th style="text-align: center;">發生</th>
+<th style="text-align: center;">總長／硬直</th>
 <th style="text-align: center;">命中</th>
 <th style="text-align: center;">被防</th>
 <th style="text-align: center;">取消</th>
 <th style="text-align: center;">傷害</th>
-<th style="text-align: left;">官方備註與實戰重點</th>
+<th style="text-align: left;">官方備註與實戰對策</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><strong>魔身（<code>22P</code>，飲酒）</strong></td>
+<td style="text-align: left;"><strong>戰神（<code>22LP/MP/HP</code>，地刺）</strong></td>
+<td style="text-align: center;"><strong>22 幀</strong></td>
+<td style="text-align: center;">總長 55F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-2</strong></td>
+<td style="text-align: center;">SA3</td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">輕／中／重對應近／中／遠；揮空總長 55F</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OD 戰神（<code>22PP</code>）</strong></td>
+<td style="text-align: center;"><strong>20 幀</strong></td>
+<td style="text-align: center;">總長 53F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>+3</strong></td>
+<td style="text-align: center;">SA2</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: left;">雙拳決定距離（LM 近、MH 中、LH 遠），<strong>被防 +3</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>輕／中風神（<code>236LP/MP</code>）</strong></td>
+<td style="text-align: center;"><strong>16 / 20</strong></td>
+<td style="text-align: center;">總長 49 / 53F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-10 / -8</strong></td>
+<td style="text-align: center;">SA3</td>
+<td style="text-align: center;">1000 / 1200</td>
+<td style="text-align: left;">近距被防可確反（輕風神推遠除外）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>重風神（<code>236HP</code>）</strong></td>
+<td style="text-align: center;"><strong>28 幀</strong></td>
+<td style="text-align: center;">總長 61F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>+4</strong></td>
+<td style="text-align: center;">SA3</td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">命中可追打；<strong>被防 +4 有利</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OD 風神（<code>236PP</code>）</strong></td>
+<td style="text-align: center;"><strong>19 幀</strong></td>
+<td style="text-align: center;">總長 52F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>+2</strong></td>
+<td style="text-align: center;">SA2</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: left;">命中撞牆可追打；<strong>被防 +2</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>出發（<code>214P</code> / <code>OD 214PP</code>）</strong></td>
+<td style="text-align: center;"><strong>150 / 110F</strong></td>
+<td style="text-align: center;">總長 50 / 40F</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">800 / 1000</td>
+<td style="text-align: left;">空間門自動引爆；OD 版 110F、140F 兩次引爆</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>出發-窗口（<code>214P~214LP/MP</code>）</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">總長 44F</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: left;">總長 <strong>50 幀</strong>（Lv0~4 傷率：90%/95%/100%/105%/110%）</td>
+<td style="text-align: left;">瞬移：<strong>第 6～25F 完全無敵</strong>、第 31F 起可空攻</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>流醉拳・1 段（<code>236P</code>）</strong></td>
+<td style="text-align: left;"><strong>出發-暗影（<code>214P~214HP</code>）</strong></td>
 <td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>13/16/19/13</strong></td>
-<td style="text-align: center;">-1 (Lv4 +1)</td>
-<td style="text-align: center;"><strong>-6</strong> (Lv4/OD <strong>-3</strong>)</td>
-<td style="text-align: center;">SA3/SA2</td>
-<td style="text-align: center;">350–600</td>
-<td style="text-align: left;">Lv4 雙掌安全 <code>-3</code>；OD Lv4 被防 <code>-1</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>流醉拳・2 段（<code>~6P</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>13/16/19/15</strong></td>
-<td style="text-align: center;">-3~-1</td>
-<td style="text-align: center;"><strong>-13/-11/-9/-3</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">350–500</td>
-<td style="text-align: left;">普通第 2 段皆可確反；<strong>OD 第 2 段被防 -3 安全</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>流醉拳・3 段（<code>~6P</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>13/16/19/16</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-17～-13</strong></td>
-<td style="text-align: center;">SA3/SA2</td>
-<td style="text-align: center;">550–750</td>
-<td style="text-align: left;">命中擊倒不升醉意；流醉腳 3 段升醉意但被防 <strong>-49</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>醉疾步（<code>214P</code> / <code>OD</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>17/20/25/20</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-6/-6/-3/-1</strong></td>
-<td style="text-align: center;">SA3/SA2</td>
-<td style="text-align: center;">900–1200</td>
-<td style="text-align: left;">持續 9F；<strong>OD 版 PC 造成版邊撞牆</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>疾步仙掌（<code>214P~6P</code>）</strong></td>
-<td style="text-align: center;">Lv4</td>
-<td style="text-align: center;"><strong>19</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-23</strong></td>
-<td style="text-align: center;">SA3/SA2</td>
-<td style="text-align: center;">900/1000</td>
-<td style="text-align: left;">可連喝兩杯或高傷收尾；被防 <strong>-23</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>張弓腳（<code>623K</code> / <code>OD</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>5/8/10/6</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-45/-43</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">1000–1500</td>
-<td style="text-align: left;">1–12/14/16F 對空無敵；<strong>OD 1–9F 完全無敵</strong></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>無影腳（<code>j.214K</code>）</strong></td>
-<td style="text-align: center;">Lv1+</td>
-<td style="text-align: center;"><strong>11</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;">視高度</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">1000/800</td>
-<td style="text-align: left;">落地硬直 13F；壓低踢腳踝被防可拿正幀</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>爆迴（<code>236K</code> / <code>OD</code>）</strong></td>
-<td style="text-align: center;">Lv2+</td>
-<td style="text-align: center;"><strong>18/22/25/18</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-12/-16/-17/-43</strong></td>
-<td style="text-align: center;">SA3/SA2</td>
-<td style="text-align: center;">1400–2000</td>
-<td style="text-align: left;">3–24/26/33/28F <strong>對飛道無敵</strong>；OD 取消 SA2 可拿正幀</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>點辰（<code>63214K</code> / <code>OD</code>）</strong></td>
-<td style="text-align: center;">Lv3+</td>
-<td style="text-align: center;"><strong>8</strong></td>
-<td style="text-align: center;"><strong>+8</strong> / <strong>D（崩潰）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">0 / 650</td>
-<td style="text-align: left;">普通命中 <strong>+8</strong> 可目押接 <code>2HP</code></td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>SA1 武麗禽（<code>236236K</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>8</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-60 / -93</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">2200 / 1850</td>
-<td style="text-align: left;"><strong>1–12F 對打擊與投無敵</strong>；按住 <code>↓</code> 升 1 級醉意＋貼身正幀</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>SA2 絕唱魔身（<code>214214P</code>）</strong></td>
-<td style="text-align: center;">—</td>
-<td style="text-align: center;">總長 <strong>6F</strong></td>
+<td style="text-align: center;">總長 40F</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">—</td>
 <td style="text-align: center;">0</td>
-<td style="text-align: left;">暫時拉滿 Lv4；<strong>已 Lv4 時改回復 3 格動力量表</strong></td>
+<td style="text-align: left;">手動立即引爆空間門</td>
 </tr>
 <tr>
-<td style="text-align: left;"><strong>SA3／CA 月牙叉砲（<code>236236P</code>）</strong></td>
+<td style="text-align: left;"><strong>失憶（<code>22K</code> / <code>OD 22KK</code>）</strong></td>
+<td style="text-align: center;"><strong>3 / 1 幀</strong></td>
+<td style="text-align: center;">硬直 35F</td>
 <td style="text-align: center;">—</td>
-<td style="text-align: center;"><strong>10</strong></td>
-<td style="text-align: center;"><strong>D</strong></td>
-<td style="text-align: center;"><strong>-27</strong></td>
 <td style="text-align: center;">—</td>
-<td style="text-align: center;">2600 / 4500</td>
-<td style="text-align: left;"><strong>1–12F 完全無敵</strong>；SA3 命中可接動力箭步追打</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">800 / 1200</td>
+<td style="text-align: left;"><strong>OD 版第 1F 當身打擊與投技</strong>（放 2 顆炸彈）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>輕拐袋魔（<code>236LK</code>）</strong></td>
+<td style="text-align: center;"><strong>22 幀</strong></td>
+<td style="text-align: center;">總長 50F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-6</strong></td>
+<td style="text-align: center;">SA3</td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">上段暗影飛道；長按 <code>236[K]</code> 為假動作</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>中／重拐袋魔（<code>236MK/HK</code>）</strong></td>
+<td style="text-align: center;"><strong>26 幀</strong></td>
+<td style="text-align: center;">總長 50F</td>
+<td style="text-align: center;"><strong>+6</strong></td>
+<td style="text-align: center;"><strong>-8</strong></td>
+<td style="text-align: center;">SA3</td>
+<td style="text-align: center;">1000</td>
+<td style="text-align: left;">中＝中段、重＝下段；遠距離／壓持續變安全</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>OD 拐袋魔（<code>236KK</code>）</strong></td>
+<td style="text-align: center;"><strong>22 幀</strong></td>
+<td style="text-align: center;">總長 50F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>+25</strong></td>
+<td style="text-align: center;">SA2</td>
+<td style="text-align: center;">800</td>
+<td style="text-align: left;">雙段暗影，<strong>近距被防 +25 大有利</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>擁抱（<code>214K</code> / <code>OD 214KK</code>）</strong></td>
+<td style="text-align: center;"><strong>26 幀</strong></td>
+<td style="text-align: center;">總長 72F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;">不可防</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">1800 / 2600</td>
+<td style="text-align: left;">遠距指令投（專抓撥擋）；PC 傷 2070 / 2990</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA1 混沌黑神（<code>236236P</code>）</strong></td>
+<td style="text-align: center;"><strong>8 幀</strong></td>
+<td style="text-align: center;">總長 84F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-33</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">2000</td>
+<td style="text-align: left;"><strong>1～10F 對打擊與投無敵</strong>；保底 30%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA2 拉夫舒克（<code>214214P</code>）</strong></td>
+<td style="text-align: center;"><strong>29 幀</strong></td>
+<td style="text-align: center;">硬直 13F</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">2000</td>
+<td style="text-align: left;">中 → 上 → 下 → 中四段暗影；保底 40%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SA3／CA 禁忌（<code>236236K</code>）</strong></td>
+<td style="text-align: center;"><strong>18 幀</strong></td>
+<td style="text-align: center;">硬直 62F</td>
+<td style="text-align: center;">擊倒</td>
+<td style="text-align: center;"><strong>-50</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">4000 / 4500</td>
+<td style="text-align: left;"><strong>1～23F 完全無敵</strong>；SA3 命中 +23F、CA +44F</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>前墊步 / 後墊步</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">總長 22 / 23F</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;">後墊步第 1～15F 對投無敵</td>
 </tr>
 </tbody>
 </table></div>
 <hr />
 <h2>實戰情境與流派差異提醒</h2>
 <ol>
-<li><strong>招式正式譯名與指令對照提醒（已全面依據官方參考卡校正）</strong>：<br />社群或舊版影片常將 <code>214P</code>（突進掌）誤稱為「張弓腳」或「水尻尾」，將 <code>623K</code>（昇龍）誤稱為「天晴腳／矢穿腳」。請務必記住官方正式對應：<strong><code>214P</code> 為「醉疾步（俗稱推掌）」</strong>、<strong><code>623K</code> 為「張弓腳（俗稱昇龍）」</strong>、<strong><code>2K</code>（實戰 <code>2KK</code>）為「天晴腳」</strong>、<strong><code>2K~K</code>（實戰 <code>2HK~HK~P</code>）為「幻醉舞」</strong>。</li>
-<li><strong>「優先疊滿 4 杯」vs「Lv2 即全力壓起身」流派取捨</strong>：<br />面對遠距離控場型角色（如蓋爾、達爾西姆、JP），優先升上 Lv2（解鎖爆迴穿波）甚至利用 OD 醉疾步快速喝上 Lv3～4 是主流打法；但面對近身爆發力極強的道服系或投技角（如豪鬼、肯、桑吉爾夫），越來越多高段位傑米選擇在 <strong>Lv2（100% 傷害＋爆迴安全跳）</strong> 就放棄場中強行飲酒，全力維持角落安全跳與連投循環，只在角落前摔或打贏 DI 時順勢升上 Lv3～4。</li>
-<li><strong>場中與角落的壓起身消幀差異</strong>：<br />輕張弓腳（<code>623LK</code>）與輕爆迴（<code>236LK</code>）在場中與角落皆可進行前跳安全跳；但像「前摔按住喝酒（<code>+7</code> 幀）」或「空揮 <code>2HP</code> 接點辰（<code>+6</code> 幀）」這類貼身設置，在場中會因為推開距離而摸不到對手，<strong>僅限角落使用</strong>，場中成功前摔若想保持進攻建議不喝酒直接開綠衝追擊。</li>
-<li><strong>血量「逆算」斬殺線與連段學習心法</strong>：<br />實戰中養成盯著對手血量「從結果逆算」的習慣：先記住自己主力最大連段（含 SA3 接追打約可打 4,600～5,000 傷）在不同酒層數下的斬殺線；一旦發現對手進入斬殺線，立回就不需要再冒險強攻，只要專心等好確認的起手技（如 <code>5MK</code>）命中即可穩穩收頭。想衝高段位時，與其在訓練模式自己摸索花俏的最大連段，不如直接參考頂尖傑米玩家的實戰主力連段並練熟即可。</li>
+<li><strong>極限技版失憶（OD Amnesia，22KK）的實戰定位取捨</strong>：雖然歷經版本補正調整（連段 50% 起手補正），但由於具備 <strong>1 幀發生且同時當身打擊與投技</strong>的獨特性質，在<strong>版邊被壓起身</strong>時仍是全遊戲威懾力最強的逆轉手牌；相對地，在<strong>場中</strong>因當身成功後雙方距離拉開、且對手若用輕攻擊壓起身仍來得及防禦炸彈，不宜在場中無腦濫用。</li>
+<li><strong>一般版失憶（22K）與極限技版（22KK）的操作區分</strong>：兩者指令皆為 <code>22K（下下＋腳）</code>：單按一顆腳鍵為<strong>一般版失憶（3 幀發生，僅當身打擊，成功回 1 格動力）</strong>；兩顆腳鍵同按為<strong>極限技版失憶（1 幀發生，當身打擊與投技，放兩顆炸彈）</strong>。面對對手起身投或打投二擇時，務必使用極限技版（22KK）。</li>
+<li><strong>中距離站中腳（5MK）與蹲中腳（2MK）的使用流派</strong>：<strong>蹲中腳（2MK，9 幀）</strong>具備極佳的分離判定（手杖無受擊框），但揮空後收招受擊框在改版後變大且不可取消綠衝；<strong>站中腳（5MK，8 幀）</strong>出招前受擊框小且可取消綠衝與必殺技。穩健派選手偏好以尖端蹲中腳配合空間門控場，進攻派則多用站中腳與蹲中拳（2MP）仕掛動力箭步抓對手前走。</li>
 </ol>
 <hr />
 <h2>相關影片實戰手冊</h2>
 <p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
 <ul>
-<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a> — 第 4 季 <code>5HK</code>、酩酊襲、OD 流醉拳與醉疾步最新平衡改動總覽。</li>
-<li><a class="xref" href="../m/613.html">613 傑米最新技術：壓制串聯、版邊布陣與更多技巧</a> — Lv3 升 Lv4 設置、<code>2KK</code> 鑽下換邊、<code>j.MP</code> 安全跳與本田／瑪莉莎／貝卡對策。</li>
-<li><a class="xref" href="../m/659.html">659 傑米 Level 2 Super 超強！教學指南</a> — SA2 絕唱魔身中立啟動、回補動力量表與角落強壓戰術。</li>
-<li><a class="xref" href="../m/974.html">974 傑米指令投的操作與應用教學</a> — 點辰 <code>+5</code>～<code>+7</code> 黃金幀數區間、安全跳誘騙與資源取捨。</li>
-<li><a class="xref" href="../m/1000.html">1000 快打旋風 6 壓制串聯技巧教學 [傑米篇]</a> — 距離陷阱、<code>5HP</code> 前兩段自動擇與訓練場防禦反擊實測。</li>
-<li><a class="xref" href="../m/1045.html">1045 SF6 傑米指南 [連段、倒地壓制、拳腳解析]</a> — 跳躍普通技分工、前後投飲酒取捨與核心必殺技定位。</li>
-<li><a class="xref" href="../m/1134.html">1134 綠衝系統全面解析：執行技巧與新手實用小撇步</a> — 取消與浮空綠衝操作技巧，以及傑米利用綠衝慣性延伸貼身距離的應用。</li>
-<li><a class="xref" href="../m/1144.html">1144 第二季傑米最新技巧與套路指南</a> — Momochi 連段 <code>2HK</code>／<code>SA1</code> 推進選擇與 OD 昇龍高傷確反路線。</li>
-<li><a class="xref" href="../m/1417.html">1417 從最爛招式變神技？？[傑米角色指南]</a> — 仙姑肘 <code>4HP</code> 受擊框後縮閃招與壓起身設置解析。</li>
-<li><a class="xref" href="../m/1432.html">1432 【快打6】環境強角「JP」的有利角色就是這隻。覺得頭痛時非常值得一試的選擇</a> — 傑米對戰 JP 地面 <code>2HK</code> 差合、生綠衝穿波與無影腳釣對空策略。</li>
-<li><a class="xref" href="../m/1773.html">1773 練習對空、確反等的最佳方法！【傑米教學】 — 快打旋風6</a> — 4 軌相同起手隨機錄影法特訓對空與 <code>2MP</code> 攔截綠衝。</li>
-<li><a class="xref" href="../m/2085.html">2085 遊戲中最強的上段攻擊？傑米角色指南與對戰解析</a> — Lv2 落星腳 <code>6MK</code> 跳過下段特性與角落壓起身運用。</li>
-</ul><nav class="pager"><a href="c35.html">← C35 英格麗特（Ingrid）</a><a href="../index.html">返回總覽目錄</a><a href="c37.html">C37 JP 實戰操作 →</a></nav>
+<li><a class="xref" href="../m/599.html">599 Year 3 支援 JP 教學！不可不知的連段合集與拉芙ーシュカ運用法</a>：完整拆解 Year 3 主力連段、版邊 DI 換邊脫困與 SA2 四大連段分支。</li>
+<li><a class="xref" href="../m/998.html">998 JP 最新連段集教學</a>：補充 <code>6HK</code> 版邊標準化增傷、<code>5MK</code> 進 SA2 場中大搬運及 Just Parry 換邊路線。</li>
+<li><a class="xref" href="../m/1826.html">1826 【SF6教學】裂縫的用法居然就長達 20 分鐘？JP 玩家的超有料裂縫寶庫千萬別錯過！淡水人與 GutsBoom 的 JP 教學第二集</a>：深入解析輕／中／重空間門分工、延遲引爆與前後摔後的架門選擇。</li>
+<li><a class="xref" href="../m/576.html">576 JP 快打旋風 6 指南［2025年1月］- 第 2 部分（對局思路、連段、定石、角色對策）</a>：統整不同速度角色的距離控制原則、空間門護盾／推進差異與全角色對策要點。</li>
+<li><a class="xref" href="../m/1522.html">1522 快打6：最新拉夫魯什卡（Lavrushka）連段！只要學會這個，進攻就不會苦惱。</a>：解析 SA2 依對手動力量表切換削氣／破防路線與高低身位連防修正。</li>
+<li><a class="xref" href="../m/1437.html">1437 【SF6 教學】JP 的 SA2 該如何使用？各種實用基本連段學會後強度直線上升！淡水人與 GutsBoom 的快打旋風 6 JP 教學第三集</a>：補充大型角色 SA2 硬開路線調整與現代防禦對策思維。</li>
+<li><a class="xref" href="../m/1453.html">1453 滿滿精華的教學局！2100傳奇玩家也要死在我JP手下</a>：高分段立回節奏、Reset 心理戰與微負幀延遲拆摔防守示範。</li>
+<li><a class="xref" href="../m/1153.html">1153 新手向：輕鬆爬上大師的JP教學！現代與經典入門、連段與立回完全解析</a>：專為衝刺大師設計的極簡兩套連段與版邊前跳後投換邊指南。</li>
+<li><a class="xref" href="../m/1068.html">1068 傳奇 JP 玩家實戰解說對戰路克攻略</a>：實戰拆解對戰盧克的彈幕 Just Parry 綠衝反打與起身對空判斷。</li>
+<li><a class="xref" href="../m/1728.html">1728 現代模式大師JP完整連招與觀念教學！從銅牌到大師都能有所收穫</a>：現代模式 JP 輔助連段誤觸避坑與高低打點確認細節。</li>
+<li><a class="xref" href="../m/2076.html">2076 快打旋風 6 S4 8 月更新全角色平衡調整詳解</a>：整理 S4 8 月更新對 JP 的操作與追擊限制調整重點。</li>
+<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a>：說明第 4 季近距離逼防改動對 JP 重攻擊牽制的實際影響。</li>
+</ul><nav class="pager"><a href="c35.html">← C35 傑米（Jamie）攻略</a><a href="../index.html">返回總覽目錄</a><a href="c37.html">C37 韓蛛俐（Juri）攻略 →</a></nav>
     </section>
   </main>
 </div>
