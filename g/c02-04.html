@@ -19,21 +19,27 @@
   </aside>
   <main>
     <section class="page">
-<div class="crumb"><a href="../index.html">單篇攻略</a> / C02 幀數與確反</div><header class="ph"><span class="pnum">C02-04</span><h1>反應時間與反擊窗口</h1></header><p>這篇幫你搞懂《快打旋風 6》裡「人類反應極限」跟「遊戲幀數」怎麼對上號。如果你常覺得「明明有按防禦卻被綠衝撞到」、「看到對手揮空卻來不及確反」，這篇會告訴你哪些招靠眼睛看來得及、哪些招必須靠預判跟「先輸入」來抓。</p>
+<div class="crumb"><a href="../index.html">單篇攻略</a> / C02 幀數與確反</div><header class="ph"><span class="pnum">C02-04</span><h1>反應時間與反擊窗口</h1></header><p>這篇幫你搞懂《快打旋風 6》裡「人類反應極限」跟「遊戲幀數」怎麼對上號。如果你常覺得「明明有按防禦卻被綠衝撞到」、「看到對手揮空卻來不及確反」，這篇會告訴你哪些招靠眼睛看來得及、哪些招必須靠預判跟「複合預輸入」來抓，並整理出從打擊確認到確反窗口的實戰規則。</p>
 <blockquote>
 <p><strong>⚡ 一分鐘懶人包</strong><br />
 - <strong>人類正常反應極限</strong>：約 <code>0.2 秒</code>（12 幀）到 <code>0.3 秒</code>（18 幀），遊戲裡抓 <strong>14～15 幀</strong> 是很實用的分水嶺（15 幀還來得及反應，14 幀就很緊）。<br />
 - <strong>系統關鍵窗口</strong>：<strong>動力衝擊（DI）</strong> 發生 <code>26 幀</code>（約 433 毫秒），專心等看得到；<strong>撥擋動力箭步（生綠衝，Parry DR）</strong> 反應約 <code>14～15 幀</code>，想用普通技截擊要在 <code>7 幀</code> 左右就按下；<strong>完美撥擋（Perfect Parry）</strong> 窗口只有 <code>2 幀</code>。<br />
-- <strong>最快起手基準</strong>：全遊戲最快普通技是 <code>4 幀</code>（蹲輕拳/站輕拳），投技 <code>5 幀</code>，最快不蹲下（中段/站中拳）通常 <code>7 幀</code>，下中腳約 <code>9 幀</code>，一級超必殺約 <code>10 幀</code>。<br />
-- <strong>反擊與相打鐵則</strong>：同幀或自己 <code>+1</code> 時，4 幀打擊會贏 5 幀投技；要反擊無敵昇龍（假設 12 幀以內）得用夠快的招；揮空差合（Whiff Punish）要靠「預先輸入」而不是純看畫面。</p>
+- <strong>最快起手基準</strong>：全遊戲最快普通技是 <code>4 幀</code>（蹲輕拳／站輕拳，故 <code>-3 幀</code> 以上安全、<code>-4 幀</code> 以下可被確反），投技 <code>5 幀</code>，最快站中攻擊通常 <code>6～7 幀</code>，下中腳約 <code>9 幀</code>，一級超必殺約 <code>10 幀</code>，地面生中段則在 <code>20～26 幀</code>。<br />
+- <strong>反擊與確認鐵則</strong>：同幀或自己 <code>+1</code> 時，4 幀打擊會贏 5 幀投技；防住任何角色的大掃腿（<code>2HK</code>，被防 <code>-8～-14 幀</code>）幾乎必吃高傷確反；單發招式短於 <code>14 幀</code> 極難靠純目視確認，新手應先練多段輕攻擊或綠衝背後的「綠藍特效」確認。</p>
 </blockquote>
 <hr />
 <h2>一、人類反應速度跟遊戲幀數怎麼對照？</h2>
 <p>在 SF6 裡（60 FPS），<strong>1 秒 = 60 幀，1 幀 ≈ 16.67 毫秒</strong>。</p>
 <ul>
 <li><strong>一般人的反應時間</strong>：大約在 <code>0.2 秒</code>（12 幀）到 <code>0.3 秒</code>（18 幀）之間；有特別練過或專心盯著特定動作時，可以壓到 <code>0.1～0.2 秒</code>。實測大約 <code>178 毫秒</code>（約 10～11 幀），職業選手專注時可到 <code>150 毫秒</code> 左右。</li>
-<li><strong>實戰分水嶺（14～15 幀）</strong>：多數攻略會把 <strong>15 幀</strong> 當成「看得到」的門檻。15 幀的招式專心看有機會反應；到了 <strong>14 幀</strong> 就非常吃緊，再快（例如 10 幀出頭）基本上不可能靠純視覺現場反應，必須靠預判。</li>
-<li><strong>別等「看到結果」才按</strong>：對戰時你還要加上「手按下去＋遊戲輸入延遲」，所以看到對手動了才按，通常會慢個幾幀。因此很多動作（例如差合、綠衝截擊）都需要「事前準備好」或「猜對了直接按」。高手能穩定拿分、唯一不靠猜拳且理論上不會輸的打法就是「<strong>後出</strong>」——不主動賭博出招，全部看對手行動後才反應（揮拳就差合確反、起跳就對空、開 DI 就反 DI、貼身摔就拆投）。以對空指令（如昇龍拳或指令對空）的輸入速度為例，一般實戰目標約落在平均 <strong><code>6～10 幀</code></strong> 完成輸入，頂尖高階玩家甚至可縮短到最短 <strong><code>3 幀</code></strong>。</li>
+<li><strong>生理總延遲與 14～17 幀分水嶺</strong>：多數攻略會把 <strong>14～15 幀</strong> 當成「看得到」的門檻。從光線進眼傳到大腦（約 <code>100 毫秒</code> / 6 幀）、大腦下指令到手指（約 <code>130 毫秒</code> / 8 幀），再加上設備輪詢與螢幕顯示延遲（約 <code>30～50 毫秒</code> / 2～3 幀），合計約 <strong><code>17 幀</code></strong>。正因為這道生理門檻，全遊戲地面生中段（Overhead）才會刻意設計在 <code>20～26 幀</code>，讓專注防守的玩家靠眼睛能站起來防住；反過來說，<code>14 幀</code> 以下的動作幾乎無法純靠臨場反應。</li>
+<li><strong>別等「看到結果」才按</strong>：對戰時看到對手動了才按，往往會慢幾幀。因此很多動作（例如差合、綠衝截擊）都需要「事前準備好」或「猜對了直接按」。高手能穩定拿分、唯一不靠猜拳且理論上不會輸的打法就是「<strong>後出</strong>」——不主動賭博出招，全部看對手行動後才反應（揮拳就差合確反、起跳就對空、開 DI 就反 DI、貼身摔就拆投）。以對空指令（如昇龍拳或指令對空）的輸入速度為例，一般實戰目標約落在平均 <strong><code>6～10 幀</code></strong> 完成輸入，頂尖高階玩家甚至可縮短到最短 <strong><code>3 幀</code></strong>。</li>
+<li><strong>縮短反應後操作延遲的小技巧</strong>：
+<ul>
+<li><strong>肩鍵／單鍵綁定</strong>：手把或搖桿玩家建議把「動力衝擊（DI）」與「動力撥擋（Parry）」綁在食指與中指常駐的快捷鍵上，遇到突襲能走最短的神經傳導路徑直接按下，不必在四顆拳腳鍵間臨時找位置。</li>
+<li><strong>簡化對空與打擊停頓預輸入</strong>：蹲防（<code>1</code>）時看到對手起跳，可用簡化昇龍指令 <code>3 → 2 → 3 + 拳</code> 出招，全程維持蹲姿不易被地上打擊破防；連段要接 SA3 時，可利用前段通常技（如 <code>2MK</code> 的 <code>2</code>）在打擊停頓（Hitstop）內直接接續 <code>36 → 236 + 拳/腳</code>，大幅省下確認後的搓招時間。</li>
+</ul>
+</li>
 </ul>
 <hr />
 <h2>二、常見系統動作的反應窗口</h2>
@@ -50,7 +56,7 @@
 <tr>
 <td style="text-align: left;"><strong>動力衝擊（DI）</strong></td>
 <td style="text-align: left;">發生 <strong><code>26 幀</code></strong>（約 <code>433 ms</code>；官方：持續 <code>26～27 幀</code>、收招 <code>35 幀</code>）</td>
-<td style="text-align: left;">專心防範時完全看得到！聽到聲音、看到紅黑墨水特效再反按 DI、跳躍或開 SA 都來得及。若對手在連攜中留出 <strong><code>6 幀</code> 以上空隙</strong>才出 DI，可直接用 <code>5 幀</code> 投技反制；反之面對有「當身技」的角色（如 Marisa、JP、Zangief），版邊 DI 連攜空隙必須壓在 <strong><code>2 幀</code> 以下</strong>。</td>
+<td style="text-align: left;">專心防範時完全看得到！除了聽聲音與看紅光，DI 發動最初 <code>1～2 幀</code>角色背後會先炸開一圈墨水／黑洞狀特效，面對本體配色偏紅的角色時，盯著背後這圈起始特效往往更快反應（可反按 DI、跳躍或開 SA）。若對手在連攜中留出 <strong><code>6 幀</code> 以上空隙</strong>才出 DI，可直接用 <code>5 幀</code> 投技反制；反之面對有「當身技」的角色（如 Marisa、JP、Zangief），版邊 DI 連攜空隙必須壓在 <strong><code>2 幀</code> 以下</strong>。</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>撥擋動力箭步（生綠衝）</strong></td>
@@ -65,7 +71,7 @@
 <tr>
 <td style="text-align: left;"><strong>動力反攻（Drive Reversal）</strong></td>
 <td style="text-align: left;">官方：防禦中發動 <strong><code>20 幀</code></strong>（第 1～22 幀完全無敵）、起身發動 <strong><code>18 幀</code></strong>（第 1～20 幀完全無敵）；綠光反應窗口約 <strong><code>14 幀</code></strong>（待驗證）</td>
-<td style="text-align: left;">看到對手格擋閃綠光時反應窗口很短，容易來不及。被防皆為 <code>-6 幀</code>，可被輕攻擊／部分中攻擊確反（官方）。</td>
+<td style="text-align: left;">看到對手格擋閃綠光時反應窗口很短，容易來不及。被防皆為 <code>-6 幀</code>，可被輕攻擊／部分中攻擊確反（官方）。若你陷入對手的「連續防禦（無縫連攜，連無敵昇龍都插不進去）」，在防禦中輸入「前＋DI」發動動力反攻（消耗 2 格鬥氣）是唯一能強制中斷壓制的系統破口。</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>後跳 vs 防禦/格擋</strong></td>
@@ -75,42 +81,123 @@
 </tbody>
 </table></div>
 <hr />
-<h2>三、全遊戲通用招式發生基準</h2>
+<h2>三、全遊戲通用招式發生基準與確反階梯</h2>
 <p>背這幾個基準數字，對戰時不用查表也能大概猜到誰快誰慢：</p>
 <ul>
-<li><strong>4 幀（最快普通技）</strong>：幾乎所有角色的蹲輕拳（2LP）、站輕拳（5LP）都是 <code>4 幀</code>。</li>
+<li><strong>4 幀（最快普通技）</strong>：幾乎所有角色的蹲輕拳（2LP）、站輕拳（5LP）都是 <code>4 幀</code>。這也是全遊戲的度量衡：被防 <code>-3 幀</code> 以上絕對安全，<code>-4 幀</code> 以下只要在射程內就踏入確反窗口。</li>
 <li><strong>5 幀</strong>：投技固定 <code>5 幀</code>；很多角色的站輕腳（5LK）也是 <code>5 幀</code>。</li>
-<li><strong>7 幀</strong>：最快的不帶下段判定中攻擊（如部分角色站中拳 5MP）大約 <code>7 幀</code>。</li>
+<li><strong>7 幀</strong>：最快的不帶下段判定站姿中攻擊（如部分角色站中拳 5MP／站中腳）大約 <code>6～7 幀</code>。</li>
 <li><strong>9 幀</strong>：主流角色的蹲中腳（2MK）大多在 <code>9 幀</code> 左右。</li>
 <li><strong>10 幀</strong>：多數站中腳（5MK）、站重拳（5HP）以及 <strong>SA1（一級超必殺）</strong> 大約在 <code>10 幀</code> 上下。</li>
-<li><strong>22～26 幀（綠衝中段）</strong>：《SF6》各角色的綠衝中段發生時間平均都在 20 多幀左右，只要透過訓練模式錄製中下段隨機攻擊並反覆練習，實戰完全來得及「用看的」辨識中段動作。</li>
-<li><strong>投技與後墊步空檔</strong>：普通投（前摔／後摔）揮空時官方為硬直 <strong><code>23 幀</code></strong>、總長 <strong><code>30 幀</code></strong>（全角色相同，夠你走過去打最大確反）；後墊步（Backdash）全角色第 <strong><code>1～15 幀</code></strong> 對投技無敵（官方），總動作依角色不同，原文「約 <code>23 幀</code>」未經官方核對。</li>
+<li><strong>20～26 幀（生中段與綠衝中段）</strong>：全角色地面生中段發生普遍落在 <code>20～26 幀</code>，綠衝中段整體體感也多在 <code>22～26 幀</code> 上下，專心練習完全來得及「用看的」站起防禦。但要注意<strong>綠衝固定附帶 <code>+4 幀</code> 強化</strong>，原本被防微不利（<code>-1～-4 幀</code>）的生中段在綠衝後會變成正幀有利、命中更能接上中重攻擊大連段，看綠光時務必特別提防中段。另外，全遊戲唯二<strong>完全沒有地面中段</strong>的角色是 <strong>達爾西姆（Dhalsim）</strong> 與 <strong>埃德（Ed）</strong>（達爾西姆連跳中拳 <code>J.MP</code> 都是上段攻擊，蹲防也能擋住），現代模式 <strong>莉莉（Modern Lily）</strong> 也沒有中段，對戰這幾位時可安心蹲防，大幅減輕雙線反應壓力。</li>
+<li><strong>投技與後墊步空檔</strong>：普通投（前摔／後摔）揮空時官方為硬直 <strong><code>23 幀</code></strong>、總長 <strong><code>30 幀</code></strong>（全角色相同，夠你走過去打最大確反）；後墊步（Backdash）全角色第 <strong><code>1～15 幀</code></strong> 對投技無敵（官方），總動作長度依角色而異。</li>
 </ul>
+<h3>常見確反（Punish Counter）窗口階梯</h3>
+<p>要讓確反確實打中，必須同時滿足三個物理條件：① <strong>幀數差</strong>（對手被防負幀絕對值 ≥ 我方招式發生幀）；② <strong>射程與判定</strong>（擊退距離太遠導致拳腳揮空一樣白搭，得選夠長的招式）；③ <strong>輸入窗口</strong>（在防禦硬直結束瞬間最速輸入，太早按會被系統吃掉、太晚按對手就防住了）。</p>
+<p>一旦打出 <strong>確定反擊（Punish Counter）</strong>，系統會給予招式傷害 <strong><code>1.2 倍</code></strong>、命中有利幀額外 <strong><code>+4 幀</code></strong> 的巨大紅利（平常接不上的連段都能連起來），並額外扣除對手鬥氣量表。另外若對手處於<strong>燒盡（Burnout）</strong>狀態，所有攻擊被防會額外多承受 <code>+4 幀</code> 不利，原本安全的招式也會落入確反窗口。</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">對手被防窗口</th>
+<th style="text-align: left;">常見誘發情境</th>
+<th style="text-align: left;">我方起手基準與戰術回報</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>-3 幀</code> 以上</strong></td>
+<td style="text-align: left;">一般輕／中攻擊、安全特殊技</td>
+<td style="text-align: left;"><strong>無法確反</strong>。最速通常技也要 <code>4 幀</code>，此時應專注防守或準備看對手下一步動作。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>-4 幀</code></strong></td>
+<td style="text-align: left;">部分角色近身輕／中攻擊、輕派生技</td>
+<td style="text-align: left;">用最速 <strong><code>4 幀</code> 輕拳（2LP / 5LP）</strong> 確反，距離不夠時注意改用較長的 4 幀技或放棄搶打。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>-5 幀</code></strong></td>
+<td style="text-align: left;">短破綻突進技、部分特殊技近距離被防</td>
+<td style="text-align: left;">可用射程比輕拳更長的 <strong><code>5 幀</code> 輕腳（5LK）</strong> 確反並接必殺技拿擊倒。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>-6～-7 幀</code></strong></td>
+<td style="text-align: left;">動力反攻（<code>-6F</code>）、部分中／重派生技</td>
+<td style="text-align: left;">改用發生 <strong><code>6～7 幀</code> 的中攻擊（2MP / 5MP 等）</strong> 確反，靠 PC 額外 <code>+4F</code> 帶入高傷中／重連段。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>-8～-14 幀</code></strong></td>
+<td style="text-align: left;"><strong>全角色大掃腿（2HK）</strong>、大破綻必殺技</td>
+<td style="text-align: left;"><strong>實戰鐵律：全角色 2HK 被防一律落在 <code>-8～-14 幀</code></strong>！除了極端腳尖擦邊外，防住就 100% 該用 <strong><code>8～10 幀</code> 重攻擊／2MK</strong> 直接處決，切忌只用 4F 輕拳敷衍。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>-30 幀</code> 以上</strong></td>
+<td style="text-align: left;">無敵昇龍（OD DP）凹空、SA 超必殺被防</td>
+<td style="text-align: left;">超級大破綻，時間多到能原地垂直跳重攻擊或走前打最大重拳起手，直接打滿整套資源爆發。</td>
+</tr>
+</tbody>
+</table></div>
 <hr />
 <h2>四、搶招、相打與確反的實戰規則</h2>
-<h3>1. 打擊 vs 投技誰贏？</h3>
+<h3>1. 打擊 vs 投技、偷幀與延遲拆摔</h3>
 <ul>
-<li><strong>同幀或自己 <code>+1</code></strong>：只要你出 <strong><code>4 幀</code> 輕拳</strong>，對手出 <strong><code>5 幀</code> 投技</strong>，一定是你贏（而且還會打康）。</li>
-<li><strong>自己 <code>+5</code> 幀時</strong>：剛好可以連上一發 <code>4 幀</code> 輕拳（因為 +5 扣掉 4 幀還剩 1 幀餘裕）。</li>
+<li><strong>同幀或自己 <code>+1</code></strong>：只要你出 <strong><code>4 幀</code> 輕拳</strong>，對手出 <strong><code>5 幀</code> 投技</strong>，一定是你贏（而且還會打出額外 <code>+2 幀</code> 的截擊 Counter Hit）。</li>
+<li><strong>自己 <code>+5</code> 幀時</strong>：剛好可以目押連上一發 <code>4 幀</code> 輕拳（因為 +5 扣掉 4 幀還剩 1 幀餘裕）。</li>
 <li><strong>極限「看動作拆投」條件（<code>+5</code> 壓起身／<code>+4</code> 防禦後）</strong>：普通投發生 <code>5 幀</code>＋拆投猶豫 <code>8 幀</code>＝ <code>13 幀</code>（低於人類反應極限 <code>15 幀</code>），一般無法目視拆投；但壓起身 <code>+5F</code>（起身第 1 幀投無敵）或防禦硬直後 <code>+4F</code>（結束後 2 幀投無敵）的最速投會延遲至第 3 持續幀命中，使拆投猶豫延長至 <strong><code>15 幀</code></strong>，進入人類反應可及範圍。</li>
+<li><strong>偷幀（Frame Trap）與延遲拆摔（Delayed Tech）</strong>：對手招式被防後若處於 <code>+1～-2 幀</code>，故意稍微停頓再按快招抓你起身／防後搶 4F 輕拳，就是「偷幀」。不確定有沒有縫隙時，記住<strong>損害控制鐵律：「死蹲防（ガンガード），寧可被摔也別亂按」</strong>——版中普通摔固定只有 <code>1200</code> 傷害且摔完距離拉開，亂按搶拳一旦撞上偷幀或肉疊卻會吃 <code>2500～5000+</code> 的大連段。想同時防打擊與投擲，可練<strong>延遲拆摔</strong>：維持蹲防，在對手第一下打擊應該落下的時機後延遲約 <code>2～5 幀</code>輸入 <code>1LP+LK</code>（蹲姿拆摔）；對手出打擊會被防禦硬直吞掉，對手走摔則剛好被拆開（但會輸給對手假走近再後退的空揮誘捕 Shimmy）。</li>
+<li><strong>延遲下中腳（防退康）與安全跳例外</strong>：懷疑對手想走近後再退步誘摔（Shimmy）時，可在自己原本能防住打擊的時機延遲按 <code>2MK</code>——對手真的出招會自動被防住，對手後退則會直接踢中下盤。進攻方使用安全跳壓起身時通常無敵技打不到，但面對少數特殊對空判定（例如莉莉的部分飛行技對空，或本田帶裝甲技需改用跳輕攻擊重疊才能來得及落地防禦）仍須留意變招。</li>
 </ul>
-<h3>2. 怎麼抓對手的揮空（差合 / Whiff Punish）？</h3>
+<h3>2. 怎麼抓對手的揮空（差合 / Whiff Punish）與預輸入（仕込み）</h3>
 <ul>
 <li>人類靠眼睛看到對手揮空再按招，目標招式的整體動作至少要有 <strong><code>15 幀</code> 以上</strong> 的空檔才看得到；而你自己的反擊手速通常要在 <strong><code>13～15 幀</code></strong> 內「預先準備按下」才抓得到收招。</li>
 <li>常見踩雷：看到對手揮重拳，結果猶豫半秒才按 2MK，打過去時對手已經收回並擋住了——這就是沒有把「預輸入」算進去。</li>
+<li><strong>空揮複合預輸入（Buffer / 仕込み）突破反應極限</strong>：既然純靠目視容易慢半拍，立回時可在「剛好擦不到對手」的距離揮出可取消的中、重攻擊，並在揮出瞬間直接輸入必殺技或綠衝取消（按 Parry）。若對手沒前進，招式只會原地揮空、什麼都不會消耗；一旦對手往前走撞上你的拳腳，系統就會自動接出必殺技或綠衝打進大連段！（注意：輕攻擊接綠衝取消即使揮空也容易誤衝出空招，複合預輸入建議使用<strong>中、重攻擊</strong>。）</li>
 </ul>
 <h3>3. 反擊無敵昇龍（凹招）</h3>
 <ul>
 <li>如果對手凹無敵技（例如 OD 昇龍）被你防住，通常要抓 <strong><code>12 幀</code> 以內</strong> 發生的招式起手才能穩穩打到「懲罰反擊（Punish Counter，確反）」（當然視各角色昇龍不利幀而定，但用 12 幀以內的重攻擊最保險）。</li>
 </ul>
+<h3>4. 打擊確認（Hit Confirm）的窗口與視覺技巧</h3>
+<ul>
+<li><strong>單發確認 vs 多段確認</strong>：若單一招式的「攻擊持續＋可取消窗口」短於 <code>14 幀</code>，人眼在統計上幾乎不可能靠純目視完成單發確認（實戰常見的 <code>2MK</code> 取消綠衝多數屬於「預先輸入／摸獎」而非看中才按）。新手至進階玩家應善用 <code>2LK → 2LP → 5LP</code> 或 <code>5MP → 5MP</code> 等<strong>多段確認</strong>，把判斷時間拉長到 <code>30 幀</code> 以上（超過半秒），看見金紅色受擊火花才接必殺技／綠衝，看見灰白防禦盾牌就立刻停手。</li>
+<li><strong>綠衝（DR）確認看「對手背後的綠藍特效」</strong>：一般通常技命中只有黃色火花，但綠衝攻擊命中時會朝對手背後噴出明顯的<strong>綠藍色特效</strong>（下段則往腳邊噴），被防禦則完全沒有。做綠衝單發確認時，視線放在<strong>對手背部後方空間</strong>比盯著角色本體更容易分辨；若在角落版邊因牆壁擋住只露出一小截特效，或該招動作過短難以單發確認，可改壓重攻擊（被防安全、命中再接高傷連段），或採用「被防接無空檔輕攻擊防搶、命中改接高傷連段」的雙路線。另外遇到確認時間極短的目標連段（Target Combo），也可改盯著<strong>對手血條變黃</strong>的瞬間當作確認信號。</li>
+<li><strong>壓持續（Meaty）偷幀擴大窗口</strong>：在對手倒地起身的第 1 幀，刻意讓招式後半段的持續判定（Active Frames）壓在對手身上，可省掉前段空轉時間、減少自身收招硬直（命中與被防幀差同步變好），讓原本只 <code>+3 幀</code>、接不上 4 幀輕拳的中段等招式變成 <code>+4～+5 幀</code> 解鎖連段。使用綠衝壓起身中段時切記不可最速按下，否則會打在起身瞬間揮空，需視擊倒情況稍微延遲放幀。</li>
+</ul>
+<hr />
+<h2>五、訓練模式實戰反應特訓菜單</h2>
+<p>想把上述反應窗口練成肌肉記憶，訓練模式的設定方式非常關鍵：</p>
+<ol>
+<li><strong>練兩點／多段確認（切勿設「隨機防禦」）</strong>：許多玩家習慣把假人防禦設為「隨機（Random）」，但因為每一段都是獨立擲骰，容易出現「第一下防住、第二下卻打中」的假象。正確設法是將防禦設為「<strong>第二下防禦（After First Hit）</strong>」，再把起身反擊（Reversal）設為「<code>4 幀輕拳</code>」與「<code>不動作</code>」隨機切換——只要打中對手的搶拳（Counter Hit）就確認接大招，對手不動並防住第二下就立刻踩煞車停手！</li>
+<li><strong>善用「指令觸發錄製」與隱藏提示</strong>：錄製對手動作時建議開啟「<strong>指令觸發錄製</strong>」（按下第一個動作或移動才開始記幀，消除開頭空白幀），並在同時播放多個插槽時開啟「<strong>僅在隨機播放時隱藏重播資訊</strong>」，避免眼神偷看提示；還可調高特定插槽的「<strong>隨機權重</strong>」（例如把最常失誤的生 DI 權重設為 <code>3～5</code> 倍）集中特訓。</li>
+<li><strong>全能混合反應菜單</strong>：
+<ul>
+<li><strong>立回混合應對</strong>：錄製「前後晃動後前跳」、「生綠衝」、「生 DI」與「前後移動出牽制技」隨機播放，強迫自己在晃動中看跳對空、看綠衝點掉、看 DI 反 DI、看揮空差合。</li>
+<li><strong>角落高壓反 DI 與延遲反擊</strong>：錄製「生 DI」、「打擊取消 DI」與「打擊中途停頓」練抗壓；若要練習捉摸不定節奏的精準撥擋或確認，也可在反擊設定裡加入延遲幀數（最多 20 幀）或設定「防禦幾下後才反擊」。</li>
+<li><strong>連段防掉招與降速練習</strong>：把「受創後反擊」設為 SA，只要連段中途失誤留出空檔，假人就會立刻放出 SA 提醒你；初期練習綠衝後命中／被防雙路線確認跟不上時，可先將訓練模式遊戲速度調為 <code>50%</code>，穩穩做對 10 次後再調回標準速度。</li>
+</ul>
+</li>
+</ol>
 <hr />
 <h2>實戰情境與流派差異提醒</h2>
 <ol>
-<li><strong>人類視覺極限「123 幀」vs「15 幀」</strong>：有單一影片字幕出現估算人類視覺反應極限為「123 幀」的說法，這與常識及其他所有攻略公認的「14～15 幀（約 0.25 秒）」落差極大，<strong>極可能是字幕辨識錯誤（例如把 12～13 幀辨識成 123 幀）</strong>，實戰請以 <code>14～15 幀</code> 為準。</li>
-<li><strong>「全遊戲最快普通技 4 幀」vs「少數 3 幀例外」</strong>：絕大多數攻略都確認 SF6 最快普通技為 <code>4 幀</code>（取消前作 3 幀設定），僅極個別舊片或口誤提到「少數 3 幀例外」，請以遊戲內訓練模式幀數條顯示為準。</li>
-<li><strong>完美撥擋窗口說法</strong>：標準共識為 <code>2 幀</code>，但部分影片口述會有「約 3 幀／4 幀」或把暗轉（凍結）的 <code>10 幀</code> 混為一談的情況。</li>
-<li><strong>動力反攻（Drive Reversal）綠光窗口（14 幀）</strong>：官方發生幀數為防禦中 <code>20 幀</code>、起身 <code>18 幀</code>，但「綠光反應約 14 幀」仍不是官方數字，屬單一影片估算，未經實證；另外如 <code>Sagat</code>、<code>Arjun</code> 等非當期角色名稱出現，多為跨作舉例或語音字幕辨識誤差，閱讀時請自行留意。</li>
-</ol><nav class="pager"><a href="c02-02.html">← C02-02 確反判斷（通用）</a><a href="../index.html">返回總覽目錄</a><a href="c02-05.html">C02-05 壓制、安全跳與讀招差合 →</a></nav>
+<li><strong>人類視覺極限請抓「14～15 幀」</strong>：網路上偶爾會流傳過度誇張的百餘幀反應數字，這與生理常識及所有實戰驗證公認的 <code>14～15 幀</code>（約 <code>0.23～0.26 秒</code>）落差極大，實戰請一律以 <code>14～15 幀</code>（加計硬體延遲約 <code>17 幀</code>）為判斷基準。</li>
+<li><strong>「全遊戲最快普通技 4 幀」無 3 幀例外</strong>：SF6 已取消前作少數角色擁有 3 幀輕拳的設定，最速地面通常技全體統一為 <code>4 幀</code>；偶爾聽到「少數 3 幀技」說法多為沿用前作口誤，請以遊戲內訓練模式幀數條顯示為準。</li>
+<li><strong>完美撥擋窗口（2 幀）勿與暗轉混淆</strong>：標準判定窗口為 <code>2 幀</code>，切勿把生綠衝暗轉凍結的 <code>10 幀</code> 或網路上約 3～4 幀的體感估算誤認為實際撥擋判定時間。</li>
+<li><strong>動力反攻（Drive Reversal）綠光反應窗口（14 幀）</strong>：官方發生幀數為防禦中 <code>20 幀</code>、起身 <code>18 幀</code>（被防固定 <code>-6 幀</code>），但「看到閃綠光約 <code>14 幀</code> 反應窗口」並非官方數字，屬實戰經驗估算，實際應對仍建議依對手出招節奏預先警戒。</li>
+</ol>
+<hr />
+<h2>相關影片實戰手冊</h2>
+<p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
+<ul>
+<li><a class="xref" href="../m/224.html">224 經典模式入門第六集確認確反與偷幀大破解</a>：打擊確認神經反應極限、確反三要素、全角色大掃腿（2HK）必吃確反鐵律與「第二下防禦」訓練場設法。</li>
+<li><a class="xref" href="../m/193.html">193 系統化入門之全角色中段攻擊目視反應與確反大典</a>：拆解 17 幀生理反應極限、生中段與綠衝中段 <code>+4F</code> 質變、無地面中段角色特例與壓持續偷幀原理。</li>
+<li><a class="xref" href="../m/716.html">716 快打 6 不知道會吃虧！綠衝打擊輕擊確認的小技巧</a>：教導盯住對手背部看綠衝「綠藍特效」做確認，以及看 DI 背部墨水起始特效更快反制。</li>
+<li><a class="xref" href="../m/635.html">635 快打旋風 6 綠衝壓制瞬間提升的 5 個技巧教學</a>：說明綠衝後無空檔安全壓制與命中高傷路線切換，以及利用 <code>50%</code> 遊戲速度練習確認。</li>
+<li><a class="xref" href="../m/340.html">340 Obahan：快打 6 即使是新手也能以最快速度變強的優先學習重點</a>：建立「死蹲防、寧可被摔也別亂搶」的傷害控制觀念，並圖解延遲拆摔（Fuzzy Grapple）練習法。</li>
+<li><a class="xref" href="../m/994.html">994 快打6邁向大師的10大必備核心技巧</a>：整理延遲拆摔、空揮複合預輸入（仕込み）、連續防禦與 Drive Reversal 破口、安全跳例外與看血條變黃確認。</li>
+<li><a class="xref" href="../m/408.html">408 Ashlielol 快打6指令輸入系統解析</a>：分享蹲姿 <code>323P</code> 簡化對空、利用打擊停頓預輸入 SA3 與肩鍵綁定 DI／Parry 縮短反應路徑。</li>
+<li><a class="xref" href="../m/1110.html">1110 快速提升MR的訓練模式實用特訓</a>：全角色通用的反應肌肉記憶菜單，包含對空＋綠衝＋DI 混合反應、角落抗壓與延遲下中腳練習。</li>
+<li><a class="xref" href="../m/787.html">787 如何使用訓練模式的錄製功能 - 快打旋風6</a>：詳解指令觸發錄製、隱藏隨機提示、權重分配、反擊延遲幀數與防掉招 SA 檢測設定。</li>
+</ul><nav class="pager"><a href="c02-02.html">← C02-02 確反判斷（通用）</a><a href="../index.html">返回總覽目錄</a><a href="c02-05.html">C02-05 壓制、安全跳與讀招差合 →</a></nav>
     </section>
   </main>
 </div>

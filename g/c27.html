@@ -33,8 +33,8 @@
 <h3>1. 閃電衝擊假動作（Feint）與負邊緣按鍵技巧</h3>
 <ul>
 <li><strong>假動作取消原理與強度差異</strong>：發出<strong>閃電衝擊（<code>214P</code>）</strong>後，在電拳真正打出之前<strong>補按「腳鍵（K）」</strong>即可轉成總長 <strong>12 幀</strong>的假動作（<code>[Thunder Dash] Feint</code>）用來騙防禦、偷近距離投技或延續壓制。</li>
-<li><strong>實戰必用重版假動作</strong>：依官方數據，重閃電衝擊在第 <strong>6 幀</strong>即可轉假動作、中版第 <strong>8 幀</strong>、輕版則要到第 <strong>12 幀</strong>才能轉。因此拳腳取消<strong>重版假動作</strong>最緊密安全（視前置拳腳通常落在 <code>±0～-3</code> 幀），而<strong>輕版假動作</strong>空隙過大（約 <code>-4</code> 幀），極易被對手以動力衝擊（DI）或快招打穿！</li>
-<li><strong>按住 <code>K</code> 最速取消</strong>：只要在輸入閃電衝擊後按住腳鍵（K），系統就會在該強度允許的最早窗口自動完成假動作取消。</li>
+<li><strong>實戰必用重版假動作與距離陷阱（Spacing Trap）</strong>：依官方數據，重閃電衝擊在第 <strong>6 幀</strong>即可轉假動作、中版第 <strong>8 幀</strong>、輕版則要到第 <strong>12 幀</strong>才能轉。因此拳腳取消<strong>重版假動作</strong>最緊密安全（視前置拳腳通常落在 <code>±0～-3</code> 幀，如 <code>2HP &gt; 重閃電假動作</code> 約 <strong>-1 幀</strong>），而<strong>輕版假動作</strong>空隙過大（約 <code>-4</code> 幀），極易被對手以動力衝擊（DI）或快招打穿。<strong>關鍵認知</strong>：一般拳腳接假動作並不會直接變成正幀，貼臉硬按未必能壓贏對手 4F 輕拳；真正的強處在於在 <code>2HP</code>／<code>5HP</code> 尖端距離取消重版假動作，誘導對手誤以為有破綻而出 4F／5F 反擊揮空，隨即用 <code>5HP</code>、<code>2HP</code> 或 <code>5HK</code> 反打差返！</li>
+<li><strong>雙鍵長按簡化法（防手忙腳亂且避開 DI 誤觸）</strong>：除了按住 <code>K</code> 觸發最速假動作外，實戰中輸入 <code>214</code> 後可直接<strong>同時按下「<code>HP + LK</code>（或 <code>HP + MK</code>）」並維持按住約 10 幀</strong>，系統會先判出重閃電衝擊並自動接上腳鍵轉成假動作，大幅降低漏按或噴出真招的風險；<strong>切勿使用 <code>HP + HK</code></strong>，否則會直接誤觸動力衝擊（DI）送對手大確反！</li>
 <li><strong>按住 <code>HP</code> 放開（負邊緣 / Negative Edge）技巧</strong>：在設定開啟負邊緣時，先按住重拳不放，接著依序輸入方向與中拳再放開重拳，就能更順手地觸發閃電衝擊或取消連段。</li>
 <li><strong>按鍵指令優先權</strong>：同時輸入 <code>214 + P + K</code> 時，遊戲系統會優先判定成<strong>拳（P）</strong>的<strong>閃電衝擊</strong>，而非 <code>214K</code> 的火力蓄存；若是貼身後拉加按投技，則以<strong>投技優先權</strong>較高。</li>
 </ul>
@@ -42,53 +42,132 @@
 <ul>
 <li><strong>為何同一套 <code>2369 + K</code> 有時出地面技、有時變空中火焰踢？</strong><br />
   依 Capcom 官方大跳躍（<code>High Jump</code>，總長 <code>46F + 落地 3F</code>，發動時<strong>消耗 1 格動力槽</strong>）規則，毒蛇是在<strong>第 7 幀起才進入空中狀態</strong>，而<strong>第 2～5 幀仍停留在地面並可直接取消地面版必殺技</strong>！看懂這條規則就能完全掌握兩種節奏：</li>
-<li><strong>貼地高速（第 2～5 幀地面取消）</strong>：在可大跳躍取消的拳腳（例如 <code>5HK</code>、<code>2HP</code>、<code>2MK</code>、<code>5MK</code>）命中後，稍微留約 1 幀間隔再迅速轉出 <code>2369</code>，讓最後的 <code>9</code> 與 <code>K</code>（或 <code>OD</code> 兩顆腳鍵）在<strong>第 2～5 幀</strong>同時送出，就能穩穩取消出<strong>地面版火焰踢 / OD 火焰踢</strong>或<strong>震地槌</strong>（注意上方向必須拉到底；若太早送按鍵容易漏成直接起跳或沒取消成功）。</li>
-<li><strong>延遲紅閃變速（第 7 幀離地後取消）</strong>：先完整輸入 <code>2369</code> 取消跳起，刻意等到角色離開地面（身上出現<strong>大跳躍起跳閃光</strong>、進入第 7 幀以上空中判定）後再補按 <code>K</code>，就會轉為<strong>空中火焰踢（<code>j.236K</code>）</strong>，用來打繞背（Cross-up）或拉慢落地時間騙對手對空。</li>
+<li><strong>貼地高速（第 2～5 幀地面取消）與「先慢後快」手感</strong>：在可大跳躍取消的拳腳（例如 <code>5HK</code>、<code>2HP</code>、<code>2MK</code>、<code>5MK</code>）命中後，切忌在第 1 幀打擊停頓（Hitstop）內就急著狂轉搖桿，否則指令容易被吃掉而變成純跳躍。職業選手的標準手感是<strong>「先慢後快」</strong>——在 <code>5HK</code> 擊中後半段刻意微頓半拍（留一小段確認間隔），再瞬間滑出 <code>2369</code> 並讓最後的 <code>9</code> 與 <code>K</code>（或 <code>OD</code> 兩顆腳鍵）在<strong>第 2～5 幀</strong>同時壓下，即可穩穩取消出<strong>地面版火焰踢 / OD 火焰踢</strong>或<strong>震地槌</strong>。</li>
+<li><strong>目視特效錨定震地槌連發</strong>：在 <code>SA1</code> 期間或連段中要接 <code>震地槌（623P）&gt; 大跳躍取消 &gt; 震地槌</code> 時，不要憑感覺盲目預輸入，而是<strong>看到地面衝擊波爆開（或聽到「砰」的命中音效）瞬間</strong>再滑出 <code>6239 + P</code>，穩定度會大幅提升。</li>
+<li><strong>延遲紅閃變速（第 7 幀離地後取消）</strong>：先完整輸入 <code>2369</code> 取消跳起，刻意等到角色離開地面（身上出現<strong>大跳躍起跳閃光</strong>、進入第 7 幀以上空中判定）後再補按 <code>K</code>，就會轉為<strong>空中火焰踢（<code>j.236K</code>）</strong>，用來接在震地槌後追打、打繞背（Cross-up）或拉慢落地時間騙對手對空。</li>
 </ul>
 <hr />
 <h2>二、必殺技與超必殺技實戰用法：火焰踢、震地槌、閃電衝擊與火力蓄存</h2>
 <h3>1. 火焰踢（Burning Kick，<code>236K</code>）＆ 空中火焰踢（<code>j.236K</code>）</h3>
-<p>深紅毒蛇的招牌火踢分為地面版、空中版與透過大跳躍取消切出的各種變速軌道：
-* <strong>地面火焰踢（<code>236LK/MK/HK</code>）</strong>：發生偏慢（23 / 25 / 27F），但<strong>不派生被防皆只有 -2 幀</strong>（安全交回回合）；<strong>OD 火焰踢（<code>236KK</code>）</strong>發生極快（<strong>8 幀</strong>），但<strong>被防為 -4 幀</strong>（貼身可被 4 幀輕拳確反）。
-* <strong>兩大耗氣派生（各消耗 1 格動力槽）</strong>：<br />
-  * <strong>二度燃燒（<code>Double Burn</code>）</strong>：發生 21 幀、<strong>被防高達 +2 幀正幀壓制</strong>！適合在對手防住火焰踢後抓他猶豫或偷搶的瞬間繼續搶攻打摔二擇；但因 21 幀發生空隙較大，太常出會被 DI 或無敵技攔截。<br />
-  * <strong>追擊拳（<code>Knuckled Pursuit</code>）</strong>：發生 12 幀、命中擊倒，但<strong>被防高達 -15 幀大破綻</strong>，原則上只用於連段確定命中追打。
-* <strong>空中火焰踢（垂直／前跳中 <code>236K</code>）與角落逃生</strong>：<br />
-  * <strong>具繞背（Cross-up）判定</strong>：L / M / H 版發生分別為 22 / 20 / 18F，被防幀數隨打點高度變化（<strong>-4～+3 幀</strong>），必須壓到接近腳尖的極限低打點才會轉為正幀；<strong>OD 空中火焰踢</strong>則無論打點高低<strong>被防必定正幀（+1～+7 幀）</strong>！<br />
-  * <strong>落地硬直懲罰細節</strong>：若飛越對手頭頂打背被防，落地硬直會額外 <strong>+1 幀</strong>（OD 版不加）；但若飛越頭頂<strong>完全揮空</strong>，落地硬直會額外暴增 <strong>+8 幀</strong>（總計 21F 硬直），揮空會直接吃大確反。<br />
-  * <strong>逃出角落神器</strong>：被壓在版邊無路可退時，可直接透過大跳躍或前跳接空中火焰踢越過對手頭頂換邊逃生。</p>
+<p>深紅毒蛇的招牌火踢分為地面版、空中版與透過大跳躍取消切出的各種變速軌道：</p>
+<ul>
+<li><strong>地面火焰踢（<code>236LK/MK/HK</code>）＆打解摔特性</strong>：發生偏慢（23 / 25 / 27F），但第 5 幀起即進入空中判定並免疫地面投技，在貼身壓起身大有利時可直接用輕火焰踢打掉對手的延遲拆投！<strong>不派生被防皆只有 -2 幀</strong>（安全交回回合）；<strong>OD 火焰踢（<code>236KK</code>）</strong>發生極快（<strong>8 幀</strong>），但<strong>被防為 -4 幀</strong>（貼身可被 4 幀輕拳確反）。</li>
+<li><strong>兩大耗氣派生（各消耗 1 格動力槽）</strong>：
+<ul>
+<li><strong>二度燃燒（<code>Double Burn</code>）</strong>：發生 21 幀、<strong>被防高達 +2 幀正幀壓制</strong>！適合在對手防住火焰踢後抓他猶豫或偷搶的瞬間繼續搶攻打摔二擇；但因 21 幀發生空隙較大，切忌連續無腦連發，否則對手看準動畫即可直接用 DI 或無敵技攔截。</li>
+<li><strong>追擊拳（<code>Knuckled Pursuit</code>）</strong>：發生 12 幀、命中擊倒，但<strong>被防高達 -15 幀大破綻</strong>，原則上只用於連段確定命中追打。</li>
+</ul>
+</li>
+<li><strong>空中火焰踢（垂直／前跳中 <code>236K</code>）與角落逃生</strong>：
+<ul>
+<li><strong>具繞背（Cross-up）與正逆變化</strong>：L / M / H 版發生分別為 22 / 20 / 18F（輕版軌跡最陡峭利於留在正面急落壓制，中／重版水平滑行更遠更容易越頂打背），被防幀數隨打點高度變化（<strong>-4～+3 幀</strong>），必須壓到接近腳尖的極限低打點才會轉為正幀；<strong>OD 空中火焰踢</strong>則無論打點高低<strong>被防必定正幀（+1～+7 幀）</strong>，是毒蛇最霸道的越過立回強制貼身手段！</li>
+<li><strong>落地硬直懲罰細節</strong>：若飛越對手頭頂打背被防，落地硬直會額外 <strong>+1 幀</strong>（OD 版不加）；但若飛越頭頂<strong>完全揮空</strong>，落地硬直會額外暴增 <strong>+8 幀</strong>（總計 21F 硬直），揮空會直接吃大確反。</li>
+<li><strong>逃出角落＆騙對空</strong>：被壓在版邊無路可退時，可直接透過大跳躍或前跳接空中火焰踢越過對手頭頂換邊逃生；在正上方利用超低空垂直跳或延遲紅閃變速也能打亂對手昇龍與對空拳腳的時機。</li>
+</ul>
+</li>
+</ul>
 <h3>2. 震地槌（Seismic Hammer，<code>623P</code>）、閃電衝擊（<code>214P</code>）＆ 火力蓄存（<code>214K</code>）</h3>
 <ul>
-<li><strong>震地槌（<code>623P</code>，俗稱地震波）</strong>：</li>
-<li>從地面震出下段衝擊波（依輕／中／重調整出現距離，但重版也打不到全畫面最遠端，且對跳起來的對手會直接揮空、遠距對波戰較吃虧）。</li>
+<li><strong>震地槌（<code>623P</code>，俗稱地震波）</strong>：
+<ul>
+<li>從地面震出下段衝擊波（依輕／中／重調整出現距離，但重版也打不到全畫面最遠端，且對跳起來的對手會直接揮空、遠距對波戰較吃虧）；具備擊潰一般單段氣功與迫使對手蹲防的特性。</li>
 <li>一般 L / M / H 版發生 <strong>24 幀</strong>（總幀長 <strong>57 幀</strong>）、<strong>被防高達 -10 幀</strong>；<strong>OD 震地槌</strong>發生 <strong>19 幀</strong>、被防在近期調整中已從 -8 強化為 <strong>-6 幀</strong>。</li>
-<li><strong>假動作誘跳與取消路線</strong>：震地槌第 11 幀可轉<strong>假動作（總長 16 幀）</strong>騙對手跳入或按 DI，對手一跳起就能立刻用重閃電衝擊對空擊落；此外震地槌可取消<strong>大跳躍</strong>與 SA，新版更強化了單發震地槌後接<strong>蹲重腳（<code>2HK</code>）</strong>的浮空追擊路線。</li>
-<li><strong>閃電衝擊（<code>214P</code>，俗稱雷拳）</strong>：</li>
-<li><strong>L / M 版</strong>：發生 17 / 16F，命中 <strong>+2 / +1</strong>，被防 <strong>-4 / -3</strong>（安全推距離或接假動作騙招）。</li>
+<li><strong>假動作條件反射與切忌無腦取消</strong>：必先用真正的震地槌讓對手產生「必須防下段或趕快前跳／Parry」的壓力後，再在第 11 幀轉<strong>假動作（總長 16 幀）</strong>釣出對手跳入並立刻用重閃電衝擊（<code>214HP</code>）對空擊落，或趁對手想蹲等 Parry 時前衝／前走投擲破防。<strong>特別注意</strong>：切忌養成「<code>2HP</code> 被防後固定取消輕震地槌（<code>623LP</code>）」的壞習慣，因中間空隙極大，熟悉對策的對手防住 <code>2HP</code> 後會直接前跳越過震地槌打滿套確反！</li>
+<li><strong>連段追擊路線</strong>：震地槌可取消<strong>大跳躍</strong>與 SA，S4 調整後更可在單發震地槌命中浮空時直接追擊<strong>蹲重腳（<code>2HK</code>）</strong>掃倒（S4 調整，建議以訓練模式實測確認）。</li>
+</ul>
+</li>
+<li><strong>閃電衝擊（<code>214P</code>，俗稱雷拳）</strong>：
+<ul>
+<li><strong>L / M 版</strong>：發生 17 / 16F，命中 <strong>+2 / +1</strong>，被防 <strong>-4 / -3</strong>（安全推距離或接重版假動作騙招）。</li>
 <li><strong>H 版（<code>214HP</code>，主力對空）</strong>：<strong>僅 7 幀發生，且第 1～9 幀對空中飛道與空中打擊無敵</strong>，可從蹲姿直接出招擊落各種跳入與指令空中技；但<strong>被防高達 -24 幀超大破綻</strong>，地面立回嚴禁盲按！</li>
-<li><strong>追跡組合技（<code>Tracer Combination</code>）</strong>：閃電衝擊命中或被防時耗 1 格動力槽派生，L / M 版被防分別為 <strong>-15 / -13 幀</strong>，僅建議確定命中或偶爾抓對手亂動時使用。</li>
-<li><strong>火力蓄存（<code>214K</code>）</strong>：</li>
+<li><strong>追跡組合技（<code>Tracer Combination</code>）</strong>：閃電衝擊命中或被防時耗 1 格動力槽派生，L / M 版被防分別為 <strong>-15 / -13 幀</strong>，僅建議確定命中或偶爾抓對手在 <code>214MP</code>（-3）後想按鍵搶招時才偶爾穿插。</li>
+</ul>
+</li>
+<li><strong>火力蓄存（<code>214K</code>）</strong>：
+<ul>
 <li><strong>直接單點（Lv1）</strong>：23 幀發生、<strong>被防 -16 幀</strong>（OD 版 20 幀、被防 -16 幀），直接壓在防禦上必吃大確反！</li>
 <li><strong>蓄力霸體與前墊步取消</strong>：按住腳鍵時，普通版第 <strong>6～59 幀</strong>（OD 版第 <strong>3～57 幀</strong>）具備 <strong>1 次全身霸體</strong>，吸收對手打擊後會自動發動反擊；蓄滿超過 59 幀（OD 57 幀）轉為 Lv3，被防 -10 幀且<strong>命中直接產生崩潰（Crumple）</strong>！霸體期間可輸入前前取消<strong>前墊步（總長 21 幀）</strong>，但要注意兩點：<strong>一、霸體怕普通投與兩段以上多段攻擊</strong>；<strong>二、前墊步取消期間全程處於懲罰反擊（Punish Counter）被擊狀態</strong>，切忌在近距離無腦長按蓄力。</li>
 </ul>
+</li>
+</ul>
 <h3>3. 防守端手段與 SA1 資源無限化機制</h3>
-<p>毒蛇在沒有無敵 OD 昇龍（<code>OD 閃電衝擊</code> 無無敵幀）的情況下，起身被壓制必須靈活運用一般防禦、動力撥擋、延遲解摔、後墊步（第 1～15 幀對投無敵）與<strong>電光反擊（動力反攻 <code>6HP+HK</code>，起身 18F／防禦 20F 無敵，但被防 -6 幀）</strong>，或是靠超必殺技反制：
-* <strong>SA1 解禁飛旋踢（<code>236236K</code>）</strong>：發生 <strong>8 幀</strong>（被防 -34），<strong>第 1～11 幀對打擊與投技無敵（但對飛道不無敵！）</strong>。最大特色是命中或發動後會開啟 <strong>700 幀計時器</strong>，期間<strong>「大跳躍」與「必殺技派生」完全不消耗動力槽</strong>（連 Burnout 狀態也能消耗計時器照常使用），且派生技命中還能<strong>回復 3000 點（約 0.3 格）動力槽</strong>！
-* <strong>SA2 任務終結（<code>214214P</code>）</strong>：發生 <strong>7 幀</strong>（被防 -29），<strong>第 1～10 幀完全無敵</strong>（唯一兩格氣全無敵凹招，注意可由 OD 閃電、OD 火焰踢與 OD 震地槌取消）。
-* <strong>SA3／CA 厄運排除者（<code>214214K</code>）</strong>：發生 <strong>10 幀</strong>（被防 -38），<strong>第 1～13 幀完全無敵</strong>（僅能由必殺技取消）。</p>
+<p>毒蛇在沒有無敵 OD 昇龍（<code>OD 閃電衝擊</code> 無無敵幀）的情況下，起身被壓制必須靈活運用一般防禦、動力撥擋、延遲解摔、後墊步（第 1～15 幀對投無敵）與<strong>電光反擊（動力反攻 <code>6HP+HK</code>，起身 18F／防禦 20F 無敵，但被防 -6 幀）</strong>，或是靠超必殺技反制：</p>
+<ul>
+<li><strong>SA1 解禁飛旋踢（<code>236236K</code>）</strong>：發生 <strong>8 幀</strong>（被防 -34），<strong>第 1～11 幀對打擊與投技無敵（但對飛道不無敵！）</strong>。最大特色是命中或發動後會開啟 <strong>700 幀計時器</strong>，期間<strong>「大跳躍」與「必殺技派生」完全不消耗動力槽</strong>（連 Burnout 狀態也能消耗計時器照常使用），且派生技命中還能<strong>回復 3000 點（約 0.3 格）動力槽</strong>！在版邊靠震地槌浮空或連段接進 SA1，能一口氣啟動低氣耗永動機並把對手關死在牆角。</li>
+<li><strong>SA2 任務終結（<code>214214P</code>）</strong>：發生 <strong>7 幀</strong>（被防 -29），<strong>第 1～10 幀完全無敵</strong>（唯一兩格氣全無敵凹招，且可由 <code>OD 閃電衝擊</code>、<code>OD 火焰踢</code> 與 <code>OD 震地槌</code> 直接取消銜接）。</li>
+<li><strong>SA3／CA 厄運排除者（<code>214214K</code>）</strong>：發生 <strong>10 幀</strong>（被防 -38），<strong>第 1～13 幀完全無敵</strong>（可由一般必殺技取消）。</li>
+</ul>
 <hr />
 <h2>三、拳腳立回與對戰節奏思路</h2>
 <ul>
-<li><strong>近身正幀核心 <code>5MP</code>（站中拳）</strong>：<strong>8 幀發生、命中 +6、被防 +1</strong>！是毒蛇極少數常態被防正幀的拳腳，壓在防禦上可接 <code>5LP / 2LP</code> 抓對手搶招，或藉 +1 優勢直接走路投、後退誘投（Shimmy）。</li>
-<li><strong>長距快攻輕腳 <code>5LK</code>（站輕腳）</strong>：攻擊距離非常遠且發生速度極快，可用於下輕拳、下輕腳連段收尾，拿來打輕攻擊連段或近距離確反對手都非常實用。</li>
-<li><strong>近距離萬用神拳 <code>2MP</code>（蹲中拳）</strong>：<strong>6 幀發生、命中 +5、被防 -2</strong>，可同時取消必殺技與大跳躍，是搶招、確認連段與綠衝（被防變 <strong>+2</strong>）的核心；高手更能透過大跳躍取消接閃電衝擊假動作把壓制轉為正幀節奏。</li>
-<li><strong>中距離牽制雙腳 <code>5MK</code> 與 <code>2MK</code></strong>：兩者同為 <strong>8 幀發生、命中 +5</strong>（近距命中可直接目押接 <code>5LP / 2LP</code> 或 <code>5LK</code>）。<strong><code>5MK</code>（被防 -3）</strong>與 <strong><code>2MK</code>（被防 -1，下段）</strong>皆<strong>無法直接取消一般必殺技與取消綠衝</strong>，必須練習接<strong>大跳躍取消</strong>才不會讓中腳打中後白白交出回合；另外可用生綠衝突襲 <code>2MK</code>（被防 <strong>+3</strong>、命中 <strong>+9</strong>）。</li>
-<li><strong>抓空揮（差返）與高爆發 <code>5HP</code>、<code>2HP</code> 與 <code>5HK</code></strong>：</li>
-<li><strong><code>5HP</code>（站重拳）</strong>：12 幀發生、被防 <strong>-2</strong> 安全，手長且適合打差返，僅能大跳躍取消。</li>
-<li><strong><code>2HP</code>（蹲重拳）</strong>：9 幀發生、強制站立、可取消必殺技與大跳躍，是起手火力核心；但<strong>被防 -5 幀</strong>，近距離若不接假動作或安全距離震地槌假動作，直接停手會有吃輕／中攻擊反打的風險。</li>
-<li><strong><code>5HK</code>（站重腳）</strong>：10 幀發生、被防 <strong>-3</strong>，擊中空中對手會彈地，<strong>懲罰反擊時更會額外獲得 +19 幀有利</strong>，大破綻確反或騙出昇龍時打這顆回報極高。</li>
-<li><strong>中段與特殊技</strong>：<strong>毒蛇肘擊（<code>6MP</code>，22F、被防 -3、16–27F 腳無敵）</strong>可安全偷下蹲防與躲低打點；<strong>兩段踢（<code>6HK</code>，11F、命中 +4、被防 -2）</strong>距離遠且被防安全，開綠衝壓制被防為 <strong>+2</strong>。</li>
+<li><strong>近身唯一常態正幀核心 <code>5MP</code>（站中拳）與 +1 幀算術</strong>：<strong>8 幀發生、命中 +6、被防 +1</strong>！這是毒蛇所有普通技中唯一常態被防正幀的招式。在 <strong>+1 幀</strong>優勢下，只有接 <strong>4F 輕拳（<code>5LP / 2LP</code>）</strong>才能構成無縫壓制（3F 空隙，必贏對手 4F 搶招）；接 5F <code>5LK</code> 會與 4F 相殺，而直接接 6F <code>2MP</code> 或 5F 普通投更會被對手最速 4F 輕拳直接打斷！因此必須先用 <code>5MP &gt; 2LK &gt; 5LP</code>（抓後退＋馴化）壓到對手不敢搶招後，再改以走路普通投或微退誘投（Shimmy，抓空揮出 <code>5HK</code> 懲罰反擊）。</li>
+<li><strong>長距快攻與反綠衝神腳 <code>5LK</code>（站輕腳）</strong>：<strong>5 幀發生</strong>、攻擊距離遠超一般輕攻擊且可取消必殺技。除了用於 <code>2LK &gt; 2LP &gt; 5LK</code> 輕攻擊連段收尾外，更是對抗對手生綠衝衝臉時的頂級截擊技（比 <code>2LP</code> 不易揮空），遠端取消 <code>214LP</code> 或 <code>214MP</code>（被防 -3）安全無確反。</li>
+<li><strong>近距離萬用神拳 <code>2MP</code>（蹲中拳）</strong>：<strong>6 幀發生、命中 +5、被防 -2</strong>，可同時取消必殺技與大跳躍，是搶招、確認連段與綠衝（被防變 <strong>+2</strong>）的核心；亦可透過大跳躍取消接重閃電假動作銜接壓制（S4 調整了相關連攜的正負幀與手感，建議以訓練模式實測確認）。</li>
+<li><strong>中距離牽制雙腳 <code>5MK</code> 與 <code>2MK</code></strong>：兩者同為 <strong>8 幀發生、命中 +5</strong>（近距命中可直接目押接 <code>5LP / 2LP</code> 或 <code>5LK</code>）。
+<ul>
+<li><strong><code>5MK</code>（被防 -3）</strong>：判定長且可避開部分低姿下段，專用於在中距離把試圖前走按 <code>2MK</code> 綠衝的對手「踢停」。</li>
+<li><strong><code>2MK</code>（被防 -1，下段）</strong>：專抓對手後退拉防露出的腳底破綻。雖<strong>無法直接取消一般必殺技或取消綠衝</strong>，但除了靠<strong>大跳躍取消</strong>接震地槌延伸進攻外，近距命中（<strong>+5 幀</strong>）後因仍在投擲射程內，還可穿插<strong>後墊步（Backdash，1–15F 對投無敵）</strong>閃開對手搶摔，隨即用 8F <code>5MK / 2MK</code>（若對手延遲拆投硬直夠大則用 <code>5HK / 2HK</code>）打空揮確反！另外亦可於壓起身時以生綠衝突襲 <code>2MK</code>（被防 <strong>+3</strong>、命中 <strong>+9</strong>）。</li>
 </ul>
+</li>
+<li><strong>抓空揮（差返）與高爆發 <code>5HP</code>、<code>2HP</code> 與 <code>5HK</code></strong>：
+<ul>
+<li><strong><code>5HP</code>（站重拳）</strong>：12 幀發生、被防 <strong>-2</strong> 安全，手長且適合打差返，僅能大跳躍取消（S4 調整了取消假動作後的壓制表現，建議以訓練模式實測確認）。</li>
+<li><strong><code>2HP</code>（蹲重拳）</strong>：9 幀發生自帶前進位移、強制站立、可取消必殺技與大跳躍，是中距離立回與起手火力核心；但<strong>被防 -5 幀</strong>，近距離若不接重閃電假動作（約 <strong>-1 幀</strong>，形成距離陷阱）或確定命中後改出 <code>214PP</code>（被防 -2 安全），直接停手會有吃反打的風險。</li>
+<li><strong><code>5HK</code>（站重腳）</strong>：10 幀發生、被防 <strong>-3</strong>，擊中空中對手會彈地，<strong>懲罰反擊時更會額外獲得 +19 幀有利</strong>，大破綻確反或騙出昇龍時打這顆回報極高。</li>
+</ul>
+</li>
+<li><strong>中段、特殊技與生綠衝的節制使用</strong>：<strong>毒蛇肘擊（<code>6MP</code>，22F、被防 -3、16–27F 腳無敵）</strong>可安全偷下蹲防與躲低打點；<strong>兩段踢（<code>6HK</code>，11F、命中 +4、被防 -2）</strong>距離遠且被防安全，開綠衝壓制被防為 <strong>+2</strong>。需留意毒蛇的<strong>生綠衝速度極慢</strong>，立回遠距生衝極易被點停，應把生綠衝留作<strong>擊倒後壓起身</strong>突襲（<code>2MK</code> 下段／<code>6MP</code> 中段），立回切入則改靠 <code>2HP + 假動作</code>、<code>震地槌</code> 與 <code>空中 OD 火焰踢</code>。</li>
+<li><strong>角落無氣 Throw Loop 與高壓殘局「原地誘騙」</strong>：將對手送入版邊後，毒蛇前投不需消耗動力槽即可透過微步前走或前墊步延遲壓起身繼續投（Throw Loop），逼出對手拆投時微退以 <code>5HK</code> 重創；而在殘血或 2000 MR 等級的高壓對局中，面對對手極易起身賭命凹無敵技、當身或指令投的時刻，最高效的做法是「走到身前按住防禦不動（或後撤）」看對方空揮再收割。</li>
+</ul>
+<h3>實戰核心連段路線速查</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th style="text-align: left;">起手情境</th>
+<th style="text-align: left;">推薦經典連段路線</th>
+<th style="text-align: center;">資源消耗</th>
+<th style="text-align: left;">實戰價值與後續壓制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>4F／5F 近身輕攻確認</strong></td>
+<td style="text-align: left;"><code>2LK &gt; 2LP &gt; 5LK &gt; 214LP</code>（或 <code>214HP</code> 擊倒）</td>
+<td style="text-align: center;">0（可選 1 格派生）</td>
+<td style="text-align: left;">打退與搶招必備；停在 <code>214LP</code>（命中 +2）維持近身壓制，資源夠可耗 1 格派生 <code>追跡組合技</code> 推進</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>5MP</code> 抓後退／亂動</strong></td>
+<td style="text-align: left;"><code>5MP &gt; 2LK &gt; 5LP &gt; 214LP / 214HP</code>（若 <code>2LK</code> 截擊命中可改接 <code>2MP &gt; 214MP/HP</code>）</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;"><code>2LK</code> 專打後退拉防；<code>2LK (CH)</code> 為 +6 剛好穩接 6F <code>2MP</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>中距離 <code>5MK / 2MK</code> 確認</strong></td>
+<td style="text-align: left;"><code>5MK / 2MK &gt; SJC（2369）&gt; 623P（震地槌）&gt; 2HK</code>（或 <code>SJC 空中火焰踢</code>）</td>
+<td style="text-align: center;">1 格動力</td>
+<td style="text-align: left;">把不可直接取消的中腳轉化為大跳躍進攻與掃倒壓起身（S4 單發震地槌接 <code>2HK</code> 強化）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>2HP</code> 中距爆發確認</strong></td>
+<td style="text-align: left;"><code>2HP &gt; 214PP（OD 閃電）&gt; SA2</code>（低氣耗確認可改 <code>2HP &gt; 623P &gt; SJC 空中火焰踢</code>）</td>
+<td style="text-align: center;">3 格動力＋SA2</td>
+<td style="text-align: left;"><code>214PP</code> 被防僅 -2 安全，命中直轉 <code>SA2</code> 打出高爆發（留意 OD 必殺技只能取消 SA2）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>大破綻懲罰反擊（<code>5HK</code>）</strong></td>
+<td style="text-align: left;"><code>5HK (PC) &gt; SJC 地面 OD 火焰踢（2369+KK）&gt; 623P &gt; SJC 空中強火焰踢（j.236HK）</code></td>
+<td style="text-align: center;">3 格動力</td>
+<td style="text-align: left;">騙出昇龍／當身揮空後的核心大確反；<code>5HK</code> 命中後半拍微頓再瞬發 <code>2369+KK</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>版邊 SA1 永動機收尾</strong></td>
+<td style="text-align: left;">角落 <code>623P</code> 浮空連段收尾帶入 <code>SA1（236236K）</code></td>
+<td style="text-align: center;">1 格動力＋SA1</td>
+<td style="text-align: left;">打高傷同時啟動 700F 免費大跳躍與必殺派生，徹底避免在版邊壓制時燒盡</td>
+</tr>
+</tbody>
+</table></div>
 <h3>對付現代模式對手的小技巧</h3>
 <p>現代模式玩家普遍習慣靠「一鍵無敵昇龍」反制跳入。打現代對手時，善用毒蛇多變的空中跳躍與空中火焰踢變速（先空跳假裝要壓、或利用大跳躍紅閃延遲改軌道）去<strong>故意騙對方按出單鍵昇龍</strong>，等他揮空落地再接 <code>5HK</code> 或大跳躍滿套連段徹底懲罰。</p>
 <hr />
@@ -99,7 +178,7 @@
 <li><strong>輔助輕連段（<code>アシスト弱</code>）</strong>：由 <strong>5 幀站輕腳（<code>5LK</code>）接中閃電衝擊（<code>214MP</code>）</strong>構成，貼身命中為 <strong>+1 幀</strong>可打摔二擇，被防到底也為 <strong>-3 幀</strong>（完全無確反但交出回合，專心轉防禦）。殘血時可自動帶入 SA3。</li>
 <li><strong>輔助中連段（<code>アシスト中</code>）</strong>：由 <strong>6 幀蹲中拳（<code>2MP</code>）</strong>起手，適合攔截對手生綠衝或當作確反起手墊步。</li>
 <li><strong>輔助強連段（<code>アシスト強</code>，主力核心）</strong>：由 <strong>9 幀蹲重拳（<code>2HP</code>，被防 -5）取消輕震地槌（<code>623LP</code>，被防 -10）</strong>構成並附帶自動命中確認！命中後會自動消耗 1 格動力做大跳躍取消接空中火焰踢（實戰傷害參考：無資源約 <strong>2,850</strong>、耗約 1.5 格動力含回復帶起攻約 <strong>3,150</strong>、耗 1 格動力＋SA3 約 <strong>5,020</strong>）。若動力槽快見底，可在震地槌出現後收手或改接一鍵閃電衝擊避免燒盡。</li>
-<li><strong>輔助強的破綻與距離控管</strong>：第 1 下 <code>2HP</code> 被防 <strong>-5</strong>、第 2 下輕震地槌被防更達 <strong>-10 幀大破綻</strong>，且貼身在 1–2 段之間甚至可能被 5 幀招插招或前跳躲過！務必控制在<strong>尖端距離</strong>出招，看到被防立即停手或改配其他安全進攻。</li>
+<li><strong>輔助強的破綻與距離控管</strong>：第 1 下 <code>2HP</code> 被防 <strong>-5</strong>、第 2 下輕震地槌被防更達 <strong>-10 幀大破綻</strong>，且貼身在 1–2 段之間不僅可能被 5 幀招插招，熟悉對策的對手甚至會在防住 <code>2HP</code> 後直接<strong>前跳越過震地槌反打滿套</strong>！務必控制在<strong>尖端距離</strong>出招；若發現對手愛搶 DI 或凹招，也可在只按第 1 下 <code>2HP</code> 後視情況停手防禦，或偶爾綠衝取消接輕攻／輔助重壓制（留意動力槽存量）。</li>
 <li><strong>跳輔助重（<code>j.アシスト強</code>）</strong>：具備<strong>逆向（Cross-up）</strong>性能，跳入打背命中後繼續連打輔助重就能直接接完一整套連段。</li>
 <li><strong>大破綻／防禦動力反攻（-6 幀）確反</strong>：先墊一發 6 幀 <code>輔助中</code> 再接 <code>輔助強</code>，整體傷害會比直接按輔助強更高。</li>
 <li><strong>生綠衝上下段壓起身（勿在立回遠距亂開）</strong>：</li>
@@ -492,10 +571,25 @@
 <hr />
 <h2>實戰情境與流派差異提醒</h2>
 <ul>
-<li><strong>已核對修正要點</strong>：本篇已依 Capcom 官方最新幀數與中文譯名校對，統一使用<strong>閃電衝擊（<code>214P</code>）</strong>、<strong>火焰踢（<code>236K</code>）</strong>、<strong>震地槌（<code>623P</code>）</strong>、<strong>火力蓄存（<code>214K</code>）</strong>、<strong>大跳躍（High Jump）</strong>等正式名稱；依據官方大跳躍規則（<strong>第 2～5 幀地面必殺取消 vs 第 7 幀起空中狀態</strong>）徹底釐清舊文「快取消與延遲取消時機衝突」，並移除與毒蛇無關的舊示範誤植及未經實證的「現代之王／5300／+7」等模糊數字。</li>
-<li><strong>版本演進對照提醒</strong>：近期平衡調整已強化<strong>站中腳（<code>5MK</code>）命中為 +5 幀</strong>、<strong>OD 震地槌被防從 -8 改善為 -6 幀</strong>，並優化了大跳躍取消手感與震地槌後追擊路線；若翻閱早期剛發售時的攻略影片看到「OD 震地槌 -8」或舊版無法銜接的連段，請以現行實機版本為準。此外，若參考 <strong>TGS 試玩時期版本</strong> 的早期報告（例如對電拳各版本穿波／安全落地／對空分歧，或 OD 震地槌在特定角度閃過對手 Parry／DI 的初期體感），亦請以現行正式定版幀數與判定為準。</li>
+<li><strong>已核對修正要點</strong>：本篇已依 Capcom 官方最新幀數與中文譯名校對，統一使用<strong>閃電衝擊（<code>214P</code>）</strong>、<strong>火焰踢（<code>236K</code>）</strong>、<strong>震地槌（<code>623P</code>）</strong>、<strong>火力蓄存（<code>214K</code>）</strong>、<strong>大跳躍（High Jump）</strong>等正式名稱；並依據官方大跳躍規則（<strong>第 2～5 幀地面必殺取消 vs 第 7 幀起空中狀態</strong>）與官方幀數區分地面／低空取消節奏（同時校正部分早期攻略將 <code>5MP</code> 的被防 <code>+1</code> 誤記為 <code>5HP</code>、或沿用舊作指令與虛構動作等落差）。</li>
+<li><strong>版本演進對照提醒</strong>：近期平衡調整已強化<strong>站中腳（<code>5MK</code>）命中為 +5 幀（可直接目押接 <code>5LK</code>／<code>2LP</code>）</strong>、<strong>OD 震地槌被防從 -8 改善為 -6 幀</strong>，並強化單發震地槌命中浮空後接<strong>蹲重腳（<code>2HK</code>）</strong>的追擊路線；此外 S4 亦調整了<strong>大跳躍取消接假動作</strong>與 <code>5HP</code> 相關取消壓制的表現（S4 調整，建議以訓練模式實測確認）。若翻閱早期攻略影片看到「OD 震地槌 -8」或試玩期舊判定，請以現行實機版本為準。</li>
 <li><strong>經典模式 vs 現代模式選擇</strong>：經典模式保留懲罰反擊高達 <strong>+19 幀</strong>的<strong>站重腳（<code>5HK</code>）</strong>與全強度手動取消彈性，爆發與上限最高；現代模式雖缺少 <code>5HK</code>，但靠著一鍵 7F 重閃電衝擊對空、一鍵空中火焰踢與自動確認輔助強連段大幅降低操作失誤率，相當適合不希望被繁複指令卡住的新手與中階玩家。</li>
-<li><strong>動力槽管理與 SA1 爆發流派</strong>：由於大跳躍、追跡組合技、追擊拳與二度燃燒每次皆需消耗 <strong>1 格動力槽</strong>，保守派會刻意減少無謂取消以免瞬間 Burnout；進攻派則常在動力槽偏低時果斷接出 <strong>SA1 解禁飛旋踢</strong>開啟 700 幀無限資源模式強攻並回復動力槽。</li>
+<li><strong>動力槽管理與 SA1 爆發流派</strong>：由於大跳躍、追跡組合技、追擊拳與二度燃燒每次皆需消耗 <strong>1 格動力槽</strong>，保守派會刻意減少無謂取消以免瞬間 Burnout；進攻派則常在動力槽偏低或進入版邊時果斷接出 <strong>SA1 解禁飛旋踢</strong>開啟 700 幀無限資源模式強攻並回復動力槽。</li>
+</ul>
+<hr />
+<h2>相關影片實戰手冊</h2>
+<p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
+<ul>
+<li><a class="xref" href="../m/1580.html">1580 快打旋風 6 大型第 4 季平衡改動的視覺化指南！</a>：整理第 4 賽季（S4）C. Viper 改動重點，包含 <code>5MK</code> 命中轉正幀接 <code>5LK</code>、震地槌浮空接 <code>2HK</code> 與大跳躍假動作調整方向。</li>
+<li><a class="xref" href="../m/435.html">435 ぷげら pugera 教你深紅毒蛇的大跳取消與低空燃燒拳技巧</a>：Pugera 親授「先慢後快」<code>5HK &gt; 地面 OD 火焰踢</code> 節奏、目視震地波特效連發及低空空中火焰踢微延遲手感。</li>
+<li><a class="xref" href="../m/429.html">429 Yoro sensei 快打6：玩深紅毒蛇之前你必學的重點，大跳取消教學</a>：拆解 <code>6239</code> 複合輸入延遲與 <code>HP+LK/MK</code> 雙鍵長按簡化假動作（並避開 <code>HP+HK</code> 誤觸 DI）的實戰秘訣。</li>
+<li><a class="xref" href="../m/426.html">426 Chris F 深紅毒蛇 101：完整完全指南</a>：系統化講解 <code>2HP</code> 假動作推進、<code>5MP +1F</code> 三擇、空中 OD 火焰踢越過立回與版邊無氣 Throw Loop／SA1 節能體系。</li>
+<li><a class="xref" href="../m/421.html">421 Broski 教你在新版本中如何對付深紅毒蛇</a>：精準點出 <code>5MP</code> 是唯一常態正幀普通技與一般假動作取消並非正幀的底層規則，藉此反推毒蛇距離陷阱的最佳距離。</li>
+<li><a class="xref" href="../m/425.html">425 VesperArcade 深紅毒蛇新手入門指南</a>：不靠複雜大跳躍取消也能上分的純通常技立回架構，包含 <code>5MK</code> 攔截、<code>2MK</code> 抓後退、<code>5LK</code> 反綠衝與基礎近身壓制迴圈。</li>
+<li><a class="xref" href="../m/422.html">422 Yoro sensei 快打6：最難的新角色也能輕鬆爬到 2000 分上傳說</a>：2000 MR 實戰覆盤，示範殘局應對對手賭命無敵凹招與當身的原地誘騙（Empty Bait）與容錯控管。</li>
+<li><a class="xref" href="../m/1797.html">1797 【SF6】眼花撩亂的招式與取消技巧！火腿、電拳、震地各種元素瘋狂襲來 ！C.Viper對策篇</a>：從正負幀與軌道角度解析輕／重假動作空隙差異、震地假動作騙 Parry 與高低空火焰踢變化。</li>
+<li><a class="xref" href="../m/1114.html">1114 現代毒蛇簡易連段與連續技教學</a>：MR 1700 現代模式核心打法，示範輔助強自動確認、<code>j.アシスト強</code> 打背、生綠衝上下段與長按 <code>前SP+弱</code> 假動作取消。</li>
+<li><a class="xref" href="../m/1874.html">1874 《快打旋風6》超新手入門 第二集：現代深紅毒蛇｜簡單操作輕鬆玩～</a>：現代超新手懶人包，整理一鍵火焰踢派生與停手防 DI 博弈、暈眩爆發及低氣量下的連段收手調整。</li>
 </ul><nav class="pager"><a href="c26.html">← C26 春麗（Chun-Li）</a><a href="../index.html">返回總覽目錄</a><a href="c28.html">C28 迪傑（Dee Jay） →</a></nav>
     </section>
   </main>

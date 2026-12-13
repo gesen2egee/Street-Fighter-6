@@ -22,9 +22,9 @@
 <div class="crumb"><a href="../index.html">單篇攻略</a> / C02 幀數與確反</div><header class="ph"><span class="pnum">C02-08</span><h1>截擊、完美撥擋與懲罰反擊增益</h1></header><p>為什麼有時候明明只多按一下，血條卻少了一大截？這篇幫你搞懂 SF6 三種最關鍵的「攻擊增益」：<strong>截擊（Counter Hit，俗稱打康）、懲罰反擊（Punish Counter，確反）、以及完美撥擋（Perfect Parry，俗稱彈反）</strong>，到底加了多少幀數、多了幾成傷害，以及實戰該怎麼把紅利吃滿。</p>
 <blockquote>
 <p><strong>⚡ 一分鐘懶人包</strong><br />
-- <strong>截擊（Counter Hit，打康）</strong>：在對手出招途中（發生階段）打中他。命中有利幀固定 <strong>額外 <code>+2</code> 幀</strong>，傷害 <strong>120%</strong>。<br />
-- <strong>懲罰反擊（Punish Counter，PC）</strong>：打中對手招式的收招硬直。一般打擊命中有利幀固定 <strong><code>+4</code> 幀</strong>，傷害 <strong>120%</strong>；部分招式另有崩潰、彈地、延長倒地等特殊效果，以各角色官方備註為準。<br />
-- <strong>懲罰反擊投</strong>：普通投（前摔／後摔）基礎傷害 <code>1200</code>，抓到懲罰反擊變成 <strong><code>2040</code></strong>，並增加 SA 量表 <code>4000</code>，對手被打成<strong>強制倒地（Hard Knockdown）</strong>，不能受身。<br />
+- <strong>截擊（Counter Hit，打康）</strong>：在對手出招途中（發生或持續階段，含同時出招相打）打中他。命中有利幀固定 <strong>額外 <code>+2</code> 幀</strong>，傷害 <strong>120%</strong>。<br />
+- <strong>懲罰反擊（Punish Counter，PC）</strong>：打中對手招式的收招硬直。一般打擊命中有利幀固定 <strong><code>+4</code> 幀</strong>，傷害 <strong>120%</strong>，並額外削減對手動力量表（具備特殊硬直的重攻擊與懲罰投約扣 <code>1</code> 格，用動力衝擊打出 PC 共扣 <code>1.5</code> 格）；部分重攻擊另有崩潰、彈地、延長倒地等特殊效果，以各角色官方備註為準。<br />
+- <strong>懲罰反擊投</strong>：普通投（前摔／後摔）基礎傷害 <code>1200</code>，抓到懲罰反擊變成 <strong><code>2040</code></strong>（+70%）、削減對手約 <code>1</code> 格動力量表、並增加 SA 量表 <code>4000</code>，對手被打成<strong>強制倒地（Hard Knockdown）</strong>，不能受身。<br />
 - <strong>動力箭步（Drive Rush，綠衝）加值</strong>：經由動力箭步發動的地面一般技／特殊技，命中與被防固定 <strong><code>+4</code> 幀</strong>。例：一般被防 <code>-1</code> 的招，搭配動力箭步被防變 <code>+3</code>；若是命中截擊再 <code>+2</code>，懲罰反擊則再 <code>+4</code>（前提：該招的基礎命中幀數請以官方數據為準）。<br />
 - <strong>完美撥擋（Perfect Parry）</strong>：打擊類完美撥擋收招硬直僅 <strong><code>1</code> 幀</strong>；之後連段傷害補正 <strong>50% 起跳</strong>，多數時候比起拚傷害，更適合用來換邊、推進角落、搶回攻勢。</p>
 </blockquote>
@@ -43,7 +43,7 @@
 <tbody>
 <tr>
 <td style="text-align: left;"><strong>截擊（CH，打康）</strong></td>
-<td style="text-align: left;">打中對手出招瞬間（發生階段）</td>
+<td style="text-align: left;">打中對手出招的發生或持續階段（含相打）</td>
 <td style="text-align: left;">命中固定 <strong><code>+2</code></strong></td>
 <td style="text-align: left;">傷害 <strong>120%</strong></td>
 <td style="text-align: left;">命中原本 <code>+4</code> 的招變 <code>+6</code>，有機會接上平常連不上的目押</td>
@@ -52,40 +52,88 @@
 <td style="text-align: left;"><strong>懲罰反擊（PC，確反）</strong></td>
 <td style="text-align: left;">打中對手招式的收招硬直</td>
 <td style="text-align: left;">一般打擊命中固定 <strong><code>+4</code></strong></td>
-<td style="text-align: left;">傷害 <strong>120%</strong>；特殊效果看各招官方備註</td>
-<td style="text-align: left;">抓到昇龍、動力衝擊等大破綻時，改用重攻擊起手打滿連段</td>
+<td style="text-align: left;">傷害 <strong>120%</strong>、扣對手動力槽；特殊效果看各招官方備註</td>
+<td style="text-align: left;">抓到昇龍、動力衝擊或空振等大破綻時，改用重攻擊起手打滿連段</td>
 </tr>
 <tr>
 <td style="text-align: left;"><strong>懲罰反擊投</strong></td>
-<td style="text-align: left;">對手有破綻時成功投到</td>
+<td style="text-align: left;">對手有破綻或撥擋時成功投到</td>
 <td style="text-align: left;">—</td>
-<td style="text-align: left;">傷害 <strong><code>2040</code></strong>、SA 量表 +<code>4000</code>、<strong>強制倒地</strong></td>
+<td style="text-align: left;">傷害 <strong><code>2040</code></strong>、扣動力槽、SA 量表 +<code>4000</code>、<strong>強制倒地</strong></td>
 <td style="text-align: left;">對手愛亂按撥擋或原地凹招時，直接投下去能拿到固定的壓起身</td>
 </tr>
 </tbody>
 </table></div>
-<h3>三個一定要知道的實戰細節</h3>
+<h3>必知的實戰系統細節</h3>
 <ol>
-<li><strong>加值疊加與 SF6 Punish Counter 的定位</strong>：動力箭步本身是命中／被防 <strong><code>+4</code></strong>。若動力箭步後的招式命中且恰好是截擊，命中有利幀就再多 <code>+2</code>；若是懲罰反擊則再多 <code>+4</code>（例如春麗站重拳原本命中 <code>+2</code>，Punish Counter 變 <code>+6</code>；隆站中拳普通命中接不到下重拳，Punish Counter 即可輕鬆目押接上）。不同於《SF5》在「發生階段」打康就會觸發 Crush Counter 導致壓起身過強，《SF6》將 Punish Counter 限制在必須打中對手的<strong>「收招硬直」</strong>階段，主要用於懲罰亂凹無敵技或空振。因此很多高手在畫面跳出 <code>COUNTER</code> 或 <code>PUNISH COUNTER</code> 時，會立刻改走傷害更高的路線。</li>
-<li><strong>被防 <code>+4</code> 同樣會影響壓制</strong>：被防後的有利幀變多，代表你的連防更緊、對手更難用 4 幀輕攻擊搶招，但也要確認該招基礎被防幀數是否夠安全。</li>
-<li><strong>無敵技（凹招）的風險回報</strong>：無敵技命中傷害有限，一旦被防住就會吃整套懲罰反擊連段；影片舉例失敗時可能損失約 <code>5500</code> 傷害與大量動力量表（數字隨角色與連段而異），風險遠大於回報。</li>
+<li><strong>招式三階段與加值疊加規則</strong>：每個招式都分為「發生（Startup）」、「持續／有效（Active）」與「收招硬直（Recovery）」三個階段。打中對手的「發生」或「持續」階段（含雙方同時出招相打）即為截擊，打中「收招硬直」（含防禦後 <code>-4</code> 幀以上的招式確反，以及誘騙拆投 Shimmy 抓空摔 <code>23</code> 幀破綻等空振懲罰）即為懲罰反擊。動力箭步本身是命中／被防 <strong><code>+4</code></strong>；若動力箭步後的招式命中且恰好是截擊，命中有利幀就再多 <code>+2</code>，若是懲罰反擊則再多 <code>+4</code>（例如春麗站重拳原本命中 <code>+2</code>，懲罰反擊變 <code>+6</code>；隆站中拳普通命中接不到下重拳，懲罰反擊即可輕鬆目押接上）。不同於《SF5》在「發生階段」打康就會觸發 Crush Counter 導致壓起身過強，《SF6》將 Punish Counter 限制在必須打中對手的<strong>「收招硬直」</strong>階段，專門用來懲罰亂凹無敵技或揮空破綻。</li>
+<li><strong>被防 <code>+4</code> 同樣會改變壓制與製造陷阱</strong>：被防後的有利幀變多，代表你的連防更緊，或能在連攜之間刻意留下 <code>1～3</code> 幀的小空隙做成「暴動壓制／框架陷阱（Frame Trap）」；只要對手不耐煩想用最速 <code>4</code> 幀輕攻擊搶動，就會直接撞上而吃下截擊。若對手改採「延遲拆投（Delay Tech）」來兼防打擊與投技，還可刻意稍微延遲 <code>4～6</code> 幀才按下中／重攻擊（延遲打擊），精準在對手拆投的發生或揮空瞬間打出截擊或懲罰反擊。出招前仍須確認該招基礎被防幀數是否夠安全。</li>
+<li><strong>懲罰反擊的額外紅利：特殊硬直、削扣動力槽與掃腿規則</strong>：
+<ul>
+<li><strong>解鎖重攻擊特殊效果</strong>：許多重攻擊（如部分角色的站重拳或站重腳）在一般命中甚至截擊時都只是普通硬直，唯獨觸發懲罰反擊時才會出現「膝蓋跪地崩潰（Crumple）」、「浮空彈起（Launcher）」或大幅延長硬直，開出平時接不到的高傷害連段。</li>
+<li><strong>強制削減對手動力槽</strong>：所有懲罰反擊打擊技都會額外扣減對手動力槽——輕／中攻擊會依招式強度扣減部分動力，具備特殊硬直的重攻擊與懲罰反擊投約扣 <code>1</code> 格，而用動力衝擊（DI）打出懲罰反擊更會一口氣扣掉 <code>1.5</code> 格。這讓殘氣凹 OD 招或揮空被抓的對手極易被直接打入燒盡（Burnout）。</li>
+<li><strong>掃腿（<code>2HK</code>）受身差異</strong>：一般命中或截擊掃倒對手時，對手可按任意兩拳或兩腳向後受身拉開距離；唯獨<strong>懲罰反擊掃腿</strong>會觸發強制原地倒地（不可後受身）且倒地時間更長，進攻方能直接貼身強行壓起身。但掃腿被防或揮空多半會吃大確反，出手前須算好距離。</li>
+<li><strong>超必殺技（SA）例外</strong>：超必殺技不會因為截擊或懲罰反擊而獲得額外的傷害加成或有利幀延長。</li>
+</ul>
+</li>
+<li><strong>無敵技（凹招）的風險回報、誘凹與屬性盲區</strong>：無敵技命中傷害有限，一旦被防住就會吃下整套懲罰反擊連段，資源充足時往往一次損失 <code>4500～6000</code> 以上的血量（即使無 SA 氣條也能穩定打出 <code>3000</code> 以上重創）與大量動力量表，風險遠大於回報；對手殘血手握無敵技時，進攻方也可主動「往前走一步再突然停步拉防」，故意引誘無敵技出招並穩穩吃下大確反。此外，多數角色的 <strong>SA1 僅具打擊與投技無敵、對飛行道具沒有無敵</strong>（不像 OD 昇龍或 SA3 具備完全無敵）；面對殘血且手握 1 格 SA 量表、愛在起身凹 SA1 的對手，拉開距離改用飛行道具壓起身就能直接打斷。</li>
 </ol>
+<h3>確反分級、Lethal 斬殺線與複合確認（OS）</h3>
+<ul>
+<li><strong>確反分級與「嚴禁用輕拳確反大破綻」鐵律</strong>：實戰確反大致分為三層——<strong>小確反</strong>（<code>-4 ～ -6</code> 幀，只能用最速輕攻擊起手）、<strong>中確反</strong>（<code>-7 ～ -15</code> 幀，改用中攻擊或長距離重攻擊起手）、<strong>大確反</strong>（<code>-20</code> 幀以上，如防住無敵昇龍或超必殺技）。防住對手無敵技時，切忌慌張連點 <code>2LP／2LK</code> 確反，輕攻擊起手會讓整套連段直接吃下 20%～30% 的初始補正，傷害從 <code>5000+</code> 暴跌到剩不到一半，等於變相鼓勵對手繼續凹招；務必把各角色「站／蹲重攻擊起手」的標準大確反練成肌肉記憶。</li>
+<li><strong>看到確反瞬間的斬殺線（Lethal）決策</strong>：懲罰反擊命中時會有明顯的慢動作停頓與提示字樣，給你充足時間判斷這套能不能直接收頭。<strong>能殺</strong>就把當回合帶不走的動力量表與 SA 全數傾瀉（下一回合動力槽會補滿，就算打進燒盡也值得）；<strong>不能殺</strong>就避免把氣槽燒乾自陷燒盡，改打省氣路線把對手推向角落、換取 <code>+42</code> 幀安全跳等有利壓起身，或利用對手硬直免費完成角色強化。</li>
+<li><strong>善用命中停頓（Hitstop）與緩衝輸入（OS）</strong>：在安全距離揮出可取消的牽制技（如 <code>2MK</code>、<code>5HP</code>）時同步預先輸入綠衝或必殺技；揮空時招式不會帶出，一旦對手往前走或出招撞上，觸發 Hitstop 就會自動取消接成完整連段。若遭遇雙方同時出招（相打 Trade）難靠肉眼確認，也可利用快節奏連按「輕腳 → 中腳」這類複合輸入，讓系統依是否相打自動分岔銜接。</li>
+</ul>
 <hr />
 <h2>二、完美撥擋（Perfect Parry）的雙面刃</h2>
 <p>完美撥擋能讓你瞬間化險為夷、反客為主，但不是「免費大禮包」：</p>
 <ul>
 <li><strong>優勢</strong>：打擊完美撥擋收招硬直僅 <strong><code>1</code> 幀</strong>，對手招式剩餘的硬直幾乎全變成你的有利幀（實際有利幀隨對手招式的收招而定）；若不繼續按住撥擋鍵，收招後還能獲得 <strong><code>5</code> 幀完全無敵</strong>。飛行道具完美撥擋收招為 <strong><code>10</code> 幀</strong>（無畫面凍結）。若覺得很難抓準行動第 1 幀，可在凍結期間先長按想出的招式按鍵。</li>
-<li><strong>代價（傷害補正）</strong>：完美撥擋後的連段 <strong>傷害補正 <code>50%</code> 起跳</strong>，這是官方規格，不是各說各話。</li>
+<li><strong>代價（傷害補正）</strong>：完美撥擋後的連段 <strong>傷害補正 <code>50%</code> 起跳</strong>，這是官方規格。</li>
 <li><strong>實戰心法</strong>：精防後如果沒有要斬殺，<strong>優先把對手推向角落或換邊</strong>（例如背投進角落），或精防動力衝擊後直接反打，比硬花 3 格動力打一套被折半的連段划算。</li>
 <li><strong>對比普通動力撥擋（Drive Parry）</strong>：一般撥擋第 1 幀啟動、最低持續 <code>12</code> 幀，放開後收招 <code>33</code> 幀且全程處於懲罰反擊狀態，<strong>亂按撥擋很容易被摔或被懲罰</strong>。</li>
 </ul>
+<h3>進階操作、陷阱與讀心反制</h3>
+<ul>
+<li><strong>預扣氣量與精防回氣差異</strong>：按下普通動力撥擋（<code>MP+MK</code>）會先預扣 <code>0.5</code> 格動力量表，接住攻擊時能把氣量回補回來且比一般防禦省氣；面對會大幅削氣的超必殺技（SA）時用撥擋甚至能保住大量動力槽並找機會反打，但頻繁「點放」空按會讓量表快速探底。相對地，<strong>完美撥擋本身完全不消耗動力量表</strong>。</li>
+<li><strong>完美撥擋複合輸入（Option Select）</strong>：在確認對手連打壓制或飛道具即將命中時按撥擋，並同步複合「前前綠衝」、跳躍或特定反擊按鍵；若只觸發普通撥擋，防禦硬直會將後續反擊按鍵吸收而不致誤出，唯獨成功觸發完美撥擋凍結時才會自動執行反攻（精防遠距飛行道具後，除了接綠衝外，也常直接接跳躍快速解除硬直並拉近距離）。若是在對手可能「沒出招」的近身猜拳點按撥擋，則可補輸入 <code>66</code>（前前）作為保險：萬一對手停手沒打，就會直接衝出生綠衝脫離原地 <code>33</code> 幀破綻，就算被抓也只吃普通投而非懲罰反擊投。</li>
+<li><strong><code>-3</code> 幀不利下的「1 幀完美撥擋陷阱」</strong>：當你出招被防處於 <code>-3</code> 幀（自身安全但讓出進攻權），若對手習慣只看幀數表就立刻按最速 <code>4</code> 幀輕拳搶動，對手攻擊落下的瞬間剛好是你恢復自由的第 1 幀。此時果斷按撥擋就有機會精準抓出完美撥擋反客為主，專門懲治無腦搶 4 幀的對手。</li>
+<li><strong>定位為「獎勵」而非主力計畫，小心被看藍光改懲罰投</strong>：連頂尖選手也無法穩定場場抓中 <code>2</code> 幀的完美撥擋，平時應以約八成的穩健拉後防禦為主，只在處理節奏固定的連打或遠距飛行道具時順手嘗試（注意改版後要觸發完美撥擋，須同時輸入對應的站／蹲與左右防禦方向；因此面對打點模糊的正逆擇跳入時，按撥擋的主要價值在於一般撥擋「兩邊都能穩穩擋住」的保底效果，而非強求完美撥擋）。反之，當你作為<strong>進攻方</strong>用輕攻擊點刺壓制時，務必留意對手身上是否閃出<strong>藍色撥擋光芒</strong>；一旦抓到對手有偷按撥擋的習慣，下一次就主動停手改出普通投，直接吃滿 <code>2040</code> 傷害＋扣氣＋強制倒地的懲罰反擊投！</li>
+</ul>
 <hr />
-<h2>實戰情境與流派差異提醒</h2>
-<p>已核對要點：<br />
-1. <strong>幀數與傷害已由官方裁決</strong>：截擊 <code>+2</code>／<code>120%</code>、懲罰反擊 <code>+4</code>／<code>120%</code>、懲罰反擊投 <code>2040</code>＋強制倒地、完美撥擋收招 <code>1</code> 幀且補正 <code>50%</code> 起跳，不再有「說法不一」。<br />
-2. <strong>特殊效果看個別招式</strong>：懲罰反擊的崩潰、彈地、延長倒地等效果隨招式不同，請查該角色官方備註與訓練模式。<br />
-3. <strong>流派取捨</strong>：完美撥擋後要「拚傷害斬殺」還是「推角落、保資源」，屬選手打法選擇；殘血時前者較佳，血量充裕時後者通常期望值更高。<br />
-4. <strong>角色連段細節</strong>：各角色截擊／懲罰反擊後能接什麼，會隨距離與版本改動，請以訓練模式實測為準。</p><nav class="pager"><a href="c02-07-drive.html">← C02-07 Drive 系統幀數影響</a><a href="../index.html">返回總覽目錄</a><a href="c02-09.html">C02-09 懲罰後傷害與連段 →</a></nav>
+<h2>三、訓練模式實戰自檢菜單</h2>
+<p>想把截擊與懲罰反擊的確認真正轉成實戰分數，進訓練模式時建議依序檢查這四項設定：</p>
+<ol>
+<li><strong>隨機反擊狀態切換連段</strong>：將假人的「Counter 設定」調為<strong>隨機（Random）</strong>，練習中距離拳腳或綠衝起手時，肉眼分辨一般命中、Counter Hit 與 Punish Counter 並即時切換對應連段。</li>
+<li><strong>用 <code>4</code> 幀反擊驗證框架陷阱</strong>：把假人設為「全部防禦」，並在「防禦後反擊動作」錄製最速 <code>4</code> 幀輕拳，測試自己的壓制連攜是否能在不吃反擊的前提下穩定打出截擊。</li>
+<li><strong>強制 Punish Counter 測試重擊性質</strong>：將狀態固定設為 <strong>Punish Counter</strong>，逐一測試自己角色所有重拳、重腳與掃腿，記下哪些招會變成跪地崩潰、浮空或強制倒地，並各準備一套「0 氣推版邊」與「滿氣斬殺」確反路線。</li>
+<li><strong>打開幀數表檢查無敵條與確反窗口</strong>：開啟畫面下方的幀數表（Frame Data Meter），確認對手各招無敵技是「全無敵」還是「打擊／投技無敵（不防飛行道具）」，並用確反窗口推算實戰應使用小、中、大哪一級起手。</li>
+</ol>
+<hr />
+<h2>四、實戰情境與流派差異提醒</h2>
+<ol>
+<li><strong>幀數與傷害以官方數據為準</strong>：截擊 <code>+2</code>／<code>120%</code>、懲罰反擊 <code>+4</code>／<code>120%</code>、懲罰反擊投 <code>2040</code>＋強制倒地、完美撥擋收招 <code>1</code> 幀且補正 <code>50%</code> 起跳。</li>
+<li><strong>特殊效果看個別招式</strong>：懲罰反擊的崩潰、彈地、延長倒地等效果隨招式不同，請查該角色官方備註與訓練模式。</li>
+<li><strong>流派取捨</strong>：完美撥擋與大確反後要「全資源拚傷害斬殺」還是「省氣推角落、搶壓起身」，屬選手打法選擇；血量進入斬殺線時前者較佳，血量充裕時後者通常期望值更高。</li>
+<li><strong>角色連段細節</strong>：各角色截擊／懲罰反擊後能接什麼，會隨距離與版本改動，請以訓練模式實測為準。</li>
+</ol>
+<hr />
+<h2>相關影片實戰手冊</h2>
+<p>想看實機示範與原片時間點拆解，可對照以下實戰手冊：</p>
+<ul>
+<li><a class="xref" href="../m/790.html">790 學習強力反擊（Punish Counter） - 快打旋風6</a>：從招式三階段切入，完整拆解 Punish Counter 的三大紅利、重攻擊崩潰效果、動力槽削扣與破防 Parry 摔。</li>
+<li><a class="xref" href="../m/1991.html">1991 快打旋風6 基礎篇：強力反擊（Counter Hit）與確反懲罰（Punish Counter）解析</a>：示範框架陷阱實戰運用，以及訓練模式「隨機反擊／防禦後 4 幀搶招」的練習菜單。</li>
+<li><a class="xref" href="../m/192.html">192 系統化入門之無敵技凹招與全角色大確反指南</a>：詳解小／中／大確反分級與不用輕拳確反無敵技的數學邏輯，並實證掃腿 PC 強制倒地與 SA1 無敵盲區。</li>
+<li><a class="xref" href="../m/410.html">410 桃子 Momochi 挑戰不看卡普空展示超大傷害連段</a>：示範頂尖選手防住無敵技瞬間心算 Lethal 斬殺線、決定是否傾瀉資源的實戰思維。</li>
+<li><a class="xref" href="../m/645.html">645 快打旋風 6 擇一技巧（Option Select）從新手到進階完整指南</a>：示範完美撥擋複合輸入（OS）、利用 Hitstop 的確反與相打確認原理。</li>
+<li><a class="xref" href="../m/862.html">862 快打旋風6進階系統解析：鬥氣機制的逆向運用與觀念</a>：解析在 <code>-3</code> 幀不利時抓準對手 <code>4</code> 幀搶招空檔開出完美撥擋的進階陷阱。</li>
+<li><a class="xref" href="../m/320.html">320 Obahan：快打 6 MR 從 1500 升到 1800 的晉級心得與心態調整</a>：講解進攻端如何觀察對手藍光偷按撥擋並即時改用懲罰反擊投的讀心閉環。</li>
+<li><a class="xref" href="../m/377.html">377 CAPCOM ASIA：快打旋風 6 完美攻略筆記 Ep.1</a>：說明普通撥擋預扣 0.5 格量表與正逆擇用法，以及將完美撥擋定位為獎勵的防守觀念。</li>
+<li><a class="xref" href="../m/622.html">622 如何讓快打旋風 6 實力突飛猛進</a>：補充撥擋超必殺技保量表、普通技取消緩衝綠衝與應對掃腿破綻的基礎觀念。</li>
+<li><a class="xref" href="../m/598.html">598 快打旋風6：新手必知的 10 項核心實戰技巧</a>：介紹重攻擊 Punish Counter 的浮空／崩倒變化與訓練模式幀數表顏色判讀。</li>
+<li><a class="xref" href="../m/336.html">336 Matoi ch：完美解析「Fuzzy 擇」、「詐欺跳」等高階玩家思考邏輯的專業術語教室</a>：說明延遲打擊破拆投、42F 安全跳與預先輸入緩衝的核心術語與幀數邏輯。</li>
+<li><a class="xref" href="../m/1166.html">1166 2024年如何提升快打旋風6實力</a>：補充 Shimmy 誘騙拆投後的懲罰反擊連段準備，以及綠衝疊加確反幀數的觀念。</li>
+</ul><nav class="pager"><a href="c02-07-drive.html">← C02-07 Drive 系統幀數影響</a><a href="../index.html">返回總覽目錄</a><a href="c02-09.html">C02-09 懲罰後傷害與連段 →</a></nav>
     </section>
   </main>
 </div>
